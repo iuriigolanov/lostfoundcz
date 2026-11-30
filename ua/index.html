@@ -167,6 +167,20 @@
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"496afae8f042d7f9b86639433bd068fe"})});</script>
 <script>(function(){try{var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Prague'}).format(new Date());if(p>='2027-01-01')document.documentElement.classList.add('xm-over')}catch(e){}})()</script>
 <style>.xm-over .xm-only{display:none!important}</style>
+<style id="chupito-css">
+.ch-wrap{width:min(500px,92vw);max-width:none;margin:0 auto 22px;padding:0}
+.ch-deal{position:relative;display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;border:1.5px solid rgba(200,85,181,.3);border-radius:18px;text-decoration:none;color:var(--ink);cursor:pointer;background:radial-gradient(130% 200% at 10% 0%,rgba(224,48,192,.17),transparent 58%),radial-gradient(130% 200% at 94% 100%,rgba(0,200,224,.15),transparent 58%),rgba(255,255,255,.015);box-shadow:0 0 36px rgba(224,48,192,.2);transition:transform .15s,box-shadow .25s}
+.ch-deal:hover{transform:translateY(-1px);box-shadow:0 0 46px rgba(224,48,192,.3)}
+.ch-glass{height:62px;width:auto;filter:drop-shadow(0 4px 16px rgba(0,200,224,.45));flex:0 0 auto}
+.ch-mid{flex:1;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.ch-ttl{font-family:'Bebas Neue';font-size:38px;line-height:.82;letter-spacing:.03em;color:#fff;text-shadow:0 0 20px rgba(224,48,192,.8)}
+.ch-price{font-family:'Bebas Neue';font-size:38px;line-height:.82;color:var(--cyan);text-shadow:0 0 20px rgba(0,200,224,.85)}
+.ch-price small{font-size:22px;letter-spacing:.04em}
+.ch-sub{display:block;width:100%;font:600 13px Inter;color:var(--ink);opacity:.86;margin-top:6px;letter-spacing:.02em}
+.ch-sub b{color:var(--violet);white-space:nowrap}
+.ch-cta{white-space:nowrap;font:700 11px Inter;letter-spacing:.06em;text-transform:uppercase;color:#001014;background:var(--cyan);padding:10px 14px;border-radius:999px;box-shadow:0 0 22px rgba(0,200,224,.5)}
+@media(max-width:560px){.ch-deal{flex-direction:column;align-items:center;text-align:center;gap:10px;padding:18px}.ch-mid{justify-content:center}.ch-ttl,.ch-price{font-size:40px}.ch-cta{align-self:stretch}}
+</style>
 </head>
 <body>
 <div id="age-gate" class="hidden" role="dialog" aria-modal="true" aria-labelledby="ag-q">
@@ -224,6 +238,12 @@
     </a>
     <a class="grp-cta" href="https://g.page/r/CRuq5bPC7DCyEBM/review" target="_blank" rel="noopener" aria-label="Написати відгук у Google">Оцінити нас</a>
   </div>
+  <div class="wrap ch-wrap xm-only"><div class="ch-deal" data-poster="/img/chupito-banner-dec.webp" role="button" tabindex="0" aria-label="Акція CHUPITO 67 Kč, від відкриття до 20:30, щодня, весь грудень — переглянути банер">
+    <img class="ch-glass" src="/img/chupito-glass.webp" alt="" width="55" height="76" loading="lazy" decoding="async">
+    <span class="ch-mid"><span class="ch-ttl">CHUPITO</span><span class="ch-price">67<small> Kč</small></span><span class="ch-sub">Від відкриття до <b>20:30</b> &middot; щодня &middot; <b>весь грудень</b></span></span>
+    <span class="ch-cta">Деталі акції &rarr;</span>
+  </div></div>
+
   <div class="upcoming" id="upcoming">
     <div class="upcoming-head">
       <span class="upcoming-kicker">Найближчі вечори 🎧</span>
