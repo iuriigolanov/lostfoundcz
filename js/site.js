@@ -34,28 +34,6 @@ document.addEventListener('click', function(e){
 });
 
 
-(function(){
-  try{
-    if(localStorage.getItem('lf_age_ok')==='1') return;
-  }catch(e){}
-  /* guests scanning the table QR are already inside the bar: no age prompt */
-  if(/[?&]utm_source=qr(&|$)/.test(location.search)) return;
-  var g=document.getElementById('age-gate');
-  if(g){g.classList.remove('hidden');document.body.style.overflow='hidden';
-    try{if(typeof gtag==='function')gtag('event','age_gate_view');}catch(e){}}
-})();
-function ageConfirm(){
-  try{localStorage.setItem('lf_age_ok','1');}catch(e){}
-  try{if(typeof gtag==='function')gtag('event','age_gate_yes');}catch(e){}
-  var g=document.getElementById('age-gate');
-  if(g){g.classList.add('hidden');document.body.style.overflow='';}
-}
-function ageDeny(){
-  var u='https://maps.app.goo.gl/pfJ5txVBgmuriNQh9',done=false;
-  function go(){if(!done){done=true;window.location.href=u;}}
-  try{if(typeof gtag==='function'){gtag('event','age_gate_no',{transport_type:'beacon',event_callback:go});setTimeout(go,600);return;}}catch(e){}
-  go();
-}
 
 
 (function(){var lb=document.getElementById("posterLB");if(!lb)return;var c=lb.querySelector(".poster-lb-close");var im=lb.querySelector(".poster-lb-img");function O(u){im.src=u;lb.classList.add("open");lb.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";}window.__lfOpen=O;function o(el){var p=el.getAttribute("data-poster");var al=el.getAttribute("aria-label");if(al)im.alt=al;if(p){O(p);}else{lb.classList.add("open");lb.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";}}function x(){lb.classList.remove("open");lb.setAttribute("aria-hidden","true");document.body.style.overflow="";}document.querySelectorAll("[data-poster]").forEach(function(el){el.addEventListener("click",function(){o(el);});el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();o(el);}});});c.addEventListener("click",x);lb.addEventListener("click",function(e){if(e.target===lb)x();});document.addEventListener("keydown",function(e){if(e.key==="Escape")x();});})();
