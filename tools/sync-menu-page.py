@@ -25,6 +25,7 @@ FEATURED = ['Ferrari', 'Lamborghini', 'Skittles', 'Killer', 'Wolf Blood', 'Crims
 
 ANCHORS = {'cat-halloween': 'halloween-specials', 'cat-signature': 'signature-cocktails', 'cat-classic': 'classic-cocktails',
            'cat-wine': 'wine-cocktails-spritz', 'cat-shots': 'special-shots', 'cat-hookah': 'hookah',
+           'cat-spirits': 'spirits', 'cat-beer': 'beer',
            'cat-nonalco': 'non-alcoholic', 'cat-food': 'food'}
 
 LANGS = {
@@ -34,10 +35,12 @@ LANGS = {
    'cat-halloween': 'Limited-time Halloween cocktails &amp; shots — available all November.',
    'cat-signature': "Exclusive creations by our bartenders — you won't find these anywhere else in Prague.",
    'cat-classic': 'All the classics: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned and more.',
-   'cat-wine': 'Spritzes, Mimosa and wine-based cocktails.',
+   'cat-wine': 'Spritzes, wine cocktails, and wine by the glass or bottle.',
    'cat-shots': 'Signature shots and shot sets for the whole table.',
+   'cat-spirits': 'Straight shots — vodka, gin, rum, tequila, whiskey and liqueurs, 4 cl.',
+   'cat-beer': 'Czech craft IPA, lagers and bottled favourites.',
    'cat-hookah': 'Premium hookah, one price for every blend. <a href="/hookah/">More about our hookah lounge →</a>',
-   'cat-nonalco': 'Alcohol-free 0.0% cocktails and homemade lemonades.',
+   'cat-nonalco': '0.0% cocktails, lemonades, soft drinks, coffee and tea.',
    'cat-food': 'Stone-baked pizza and quesadillas from our kitchen, plus nachos, nuts and chips.'},
   facts=lambda v: f'🍸 Signature cocktails from {v["s_lo"]} Kč · 🌿 Hookah {v["hook"]} Kč · 🍕 Pizza &amp; quesadillas · 0.0% alcohol-free cocktails · 💳 Card &amp; cash',
   finder='🍹 Find your drink', photos='📸 View full menu (photos)', nav_label='Menu categories',
@@ -57,10 +60,12 @@ LANGS = {
    'cat-halloween': 'Halloweenské koktejly a panáky na omezenou dobu — celý listopad.',
    'cat-signature': 'Autorské výtvory našich barmanů — jinde v Praze je neochutnáte.',
    'cat-classic': 'Všechny klasiky: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned a další.',
-   'cat-wine': 'Spritzy, Mimosa a koktejly s vínem.',
+   'cat-wine': 'Spritzy, vinné koktejly a víno rozlévané i v lahvi.',
    'cat-shots': 'Autorské panáky a sety panáků pro celý stůl.',
+   'cat-spirits': 'Panáky — vodka, gin, rum, tequila, whisky a likéry, 4 cl.',
+   'cat-beer': 'Český craft IPA, ležáky a lahvová piva.',
    'cat-hookah': 'Prémiová vodní dýmka, jedna cena za každou směs. <a href="/cs/hookah/">Více o našem hookah lounge →</a>',
-   'cat-nonalco': 'Nealkoholické koktejly 0,0 % a domácí limonády.',
+   'cat-nonalco': 'Koktejly 0,0 %, limonády, nealko nápoje, káva a čaj.',
    'cat-food': 'Pizza a quesadilly z naší kuchyně, k tomu nachos, ořechy a chipsy.'},
   facts=lambda v: f'🍸 Autorské koktejly od {v["s_lo"]} Kč · 🌿 Vodní dýmka {v["hook"]} Kč · 🍕 Pizza a quesadilly · 0,0 % nealko koktejly · 💳 Karta i hotovost',
   finder='🍹 Najít drink', photos='📸 Celé menu (fotky)', nav_label='Kategorie menu',
@@ -80,10 +85,12 @@ LANGS = {
    'cat-halloween': 'Halloween-Cocktails &amp; Shots für kurze Zeit — den ganzen November.',
    'cat-signature': 'Eigene Kreationen unserer Barkeeper — die gibt es nirgendwo sonst in Prag.',
    'cat-classic': 'Alle Klassiker: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned und mehr.',
-   'cat-wine': 'Spritz, Mimosa und Cocktails mit Wein.',
+   'cat-wine': 'Spritz, Wein-Cocktails und Wein offen oder als Flasche.',
    'cat-shots': 'Signature-Shots und Shot-Sets für den ganzen Tisch.',
+   'cat-spirits': 'Pur als Shot — Wodka, Gin, Rum, Tequila, Whisky und Liköre, 4 cl.',
+   'cat-beer': 'Tschechisches Craft-IPA, Lagerbier und Flaschenbiere.',
    'cat-hookah': 'Premium-Shisha, ein Preis für jede Sorte. <a href="/de/hookah/">Mehr über unsere Shisha-Lounge →</a>',
-   'cat-nonalco': 'Alkoholfreie 0,0-%-Cocktails und hausgemachte Limonaden.',
+   'cat-nonalco': '0,0-%-Cocktails, Limonaden, Softdrinks, Kaffee und Tee.',
    'cat-food': 'Pizza und Quesadillas aus unserer Küche, dazu Nachos, Nüsse und Chips.'},
   facts=lambda v: f'🍸 Signature-Cocktails ab {v["s_lo"]} Kč · 🌿 Shisha {v["hook"]} Kč · 🍕 Pizza &amp; Quesadillas · 0,0 % alkoholfreie Cocktails · 💳 Karte &amp; bar',
   finder='🍹 Finde deinen Drink', photos='📸 Ganze Karte (Fotos)', nav_label='Kategorien',
@@ -103,10 +110,12 @@ LANGS = {
    'cat-halloween': 'Хелловінські коктейлі та шоти на обмежений час — увесь листопад.',
    'cat-signature': 'Авторські творіння наших барменів — більше ніде в Празі.',
    'cat-classic': 'Уся класика: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned та інші.',
-   'cat-wine': 'Спритци, Mimosa та коктейлі на основі вина.',
+   'cat-wine': 'Спритци, винні коктейлі та вино на келих або пляшкою.',
    'cat-shots': 'Авторські шоти та сети шотів для всієї компанії.',
+   'cat-spirits': 'Шоти — горілка, джин, ром, текіла, віскі та лікери, 4 cl.',
+   'cat-beer': 'Чеське крафтове IPA, лагери та пляшкове пиво.',
    'cat-hookah': 'Преміальний кальян, одна ціна за будь-який мікс. <a href="/ua/hookah/">Більше про наш кальянний лаунж →</a>',
-   'cat-nonalco': 'Безалкогольні коктейлі 0,0 % та домашні лимонади.',
+   'cat-nonalco': 'Коктейлі 0,0 %, лимонади, напої, кава та чай.',
    'cat-food': 'Піца та кесадильї з нашої кухні, а також начос, горіхи й чипси.'},
   facts=lambda v: f'🍸 Авторські коктейлі від {v["s_lo"]} Kč · 🌿 Кальян {v["hook"]} Kč · 🍕 Піца та кесадильї · 0,0 % безалкогольні коктейлі · 💳 Картка й готівка',
   finder='🍹 Знайди свій напій', photos='📸 Повне меню (фото)', nav_label='Розділи меню',
@@ -147,17 +156,22 @@ def parse(src):
         flat = re.search(r'<span class="cat-flat">([^<]*)</span>', summ)
         flat = re.sub(r'\D', '', flat.group(1)) if flat else None
         items = []
-        for it in re.findall(r'<div class="mi">(.*?)\n      </div>', body, re.S):
+        grp = None; gi = -1
+        for gm in re.finditer(r'<div class="mi-group">(.*?)</div>|<div class="mi">(.*?)\n      </div>', body, re.S):
+            if gm.group(1) is not None:
+                grp = gm.group(1); gi += 1; continue
+            it = gm.group(2)
             head = re.search(r'<div class="mi-head">(.*?)</div>', it, re.S).group(1)
             name = re.search(r'<span class="mi-name">(.*?)</span>', head).group(1)
             al = re.search(r'data-tip="([^"]*)">\(([^)]*)\)', head)
             sc = re.search(r'(<span class="lf-str[^"]*" title="[^"]*">.*?</span>)', head)
             pr = re.search(r'<span class="mi-price">([^<]*)</span>', head)
-            desc = re.search(r'<div class="mi-desc">(.*?)</div>', it, re.S).group(1)
+            dm = re.search(r'<div class="mi-desc">(.*?)</div>', it, re.S)
+            desc = dm.group(1) if dm else ''
             note = re.search(r'<div class="mi-note">(.*?)</div>', it, re.S)
             items.append(dict(name=name, allerg=al.group(2) if al else None, tip=al.group(1) if al else None,
                               scale=sc.group(1) if sc else '', price=(pr.group(1) if pr else flat),
-                              desc=desc, note=note.group(1) if note else None))
+                              desc=desc, note=note.group(1) if note else None, group=grp, gi=max(gi, 0)))
         cats.append(dict(id=cid, title=title, seasonal='hw-only' in extra, items=items))
     legend = re.search(r'(<div class="lf-legend">.*?</div>)', s, re.S).group(1)
     return cats, legend
@@ -166,7 +180,7 @@ def parse(src):
 def values(cats):
     by = {c['id']: c['items'] for c in cats}
     g = lambda k: by.get(k, [])
-    sig, cla, wine, food, na_all = g('cat-signature'), g('cat-classic'), g('cat-wine'), g('cat-food'), g('cat-nonalco')
+    sig, cla, wine, food, na_all = g('cat-signature'), g('cat-classic'), [i for i in g('cat-wine') if i['gi'] == 0], g('cat-food'), g('cat-nonalco')
     na = [i for i in na_all if '0.0' in i['name'] or '0,0' in i['name']]
     lem = [i for i in na_all if re.search(r'(?i)lemonade|limonád', txt(i['name']))]
     have = [txt(i['name']) for i in sig]
@@ -215,12 +229,16 @@ def sync(L):
     # menu body
     out = ['  ' + legend]
     for c in cats:
-        lis = []
+        lis = []; prev = None
         for i in c['items']:
             al = f' <em class="al" title="{i["tip"]}">({i["allerg"]})</em>' if i['allerg'] else ''
             pr = f' <span>{i["price"]} Kč</span>' if i['price'] else ''
             note = f'<small class="note">{i["note"]}</small>' if i['note'] else ''
-            lis.append(f'    <li><b>{i["name"]}{al}{i["scale"]}{pr}</b><small>{i["desc"]}</small>{note}</li>')
+            if i['group'] and (not lis or i['group'] != prev):
+                lis.append(f'    <li class="grp">{i["group"]}</li>')
+            prev = i['group']
+            dsc = f'<small>{i["desc"]}</small>' if i['desc'] else ''
+            lis.append(f'    <li><b>{i["name"]}{al}{i["scale"]}{pr}</b>{dsc}{note}</li>')
         sec = (f'  <h2 id="{ANCHORS[c["id"]]}">{c["title"]}</h2>\n  <p>{L["intro"][c["id"]]}</p>\n'
                f'  <ul class="items">\n' + '\n'.join(lis) + '\n  </ul>')
         out.append(f'  <div class="hw-only">\n{sec}\n  </div>' if c['seasonal'] else sec)

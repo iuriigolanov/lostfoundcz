@@ -284,14 +284,14 @@
      "name": "Shrek",
      "price": "260",
      "desc": {
-      "en": "Vodka, Absinth, Malibu, Blue Curaçao, pineapple juice",
-      "cz": "Vodka, Absint, Malibu, Blue Curaçao, ananasová šťáva",
-      "de": "Wodka, Absinth, Malibu, Blue Curaçao, Ananassaft",
-      "uk": "Горілка, абсент, Malibu, Blue Curaçao, ананасовий сік"
+      "en": "Vodka, Melon liqueur, Malibu, Blue Curaçao, pineapple juice",
+      "cz": "Vodka, melounový likér, Malibu, Blue Curaçao, ananasový džus",
+      "de": "Wodka, Melonenlikör, Malibu, Blue Curaçao, Ananassaft",
+      "uk": "Горілка, динний лікер, Malibu, Blue Curaçao, ананасовий сік"
      },
      "finder": {
       "name": "Shrek",
-      "d": "Vodka, Absinth, Malibu, Blue Curaçao, pineapple",
+      "d": "Vodka, Melon liqueur, Malibu, Blue Curaçao, pineapple juice",
       "sp": "vodka",
       "fl": [
        "fruity",
@@ -692,7 +692,7 @@
     },
     {
      "name": "Porn Star Martini",
-     "price": "240",
+     "price": "235",
      "desc": {
       "en": "Vodka, lemon juice, passion fruit puree, vanilla syrup, Prosecco",
       "cz": "Vodka, citronová šťáva, pyré z marakuji, vanilkový sirup, prosecco",
@@ -1441,7 +1441,7 @@
     },
     {
      "name": "Manhattan",
-     "price": "205",
+     "price": "210",
      "desc": {
       "en": "Jameson, Martini Rosso",
       "cz": "Jameson, Martini Rosso, Angostura",
@@ -1540,10 +1540,10 @@
    "id": "cat-wine",
    "emoji": "🍷",
    "name": {
-    "en": "Wine Cocktails &amp; Spritz",
-    "cz": "Vinné koktejly &amp; Spritz",
-    "de": "Wein-Cocktails &amp; Spritz",
-    "uk": "Винні коктейлі &amp; Spritz"
+    "en": "Wine &amp; Spritz",
+    "cz": "Víno &amp; Spritz",
+    "de": "Wein &amp; Spritz",
+    "uk": "Вино &amp; Spritz"
    },
    "flat": null,
    "items": [
@@ -1578,6 +1578,12 @@
       "cz": "Svěží bublinky 🍋",
       "de": "Spritzig &amp; frisch 🍋",
       "uk": "Свіжі бульбашки 🍋"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1610,6 +1616,12 @@
       "cz": "Hořko-svěží 🧡",
       "de": "Bitter &amp; spritzig 🧡",
       "uk": "Гірко-свіжий 🧡"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1643,6 +1655,12 @@
       "cz": "Bobulové bublinky 🍓",
       "de": "Beerige Bläschen 🍓",
       "uk": "Ягідні бульбашки 🍓"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1678,11 +1696,17 @@
       "cz": "Letní klasika 🧡",
       "de": "Der Sommerklassiker 🧡",
       "uk": "Літня класика 🧡"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
      "name": "Mimosa",
-     "price": "165",
+     "price": "160",
      "desc": {
       "en": "Prosecco, orange juice",
       "cz": "Prosecco, pomerančová šťáva",
@@ -1711,6 +1735,12 @@
       "cz": "Brunch favorit 🥂",
       "de": "Brunch-Liebling 🥂",
       "uk": "Фаворит бранчу 🥂"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1743,6 +1773,12 @@
       "cz": "Bezinková svěžest 🌸",
       "de": "Holunder-frisch 🌸",
       "uk": "Бузинова свіжість 🌸"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1775,6 +1811,12 @@
       "cz": "Bobulová šumivost 🍓",
       "de": "Beeren-Prickeln 🍓",
       "uk": "Ягідна шумність 🍓"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1807,6 +1849,12 @@
       "cz": "Tropické víno 🏝️",
       "de": "Tropischer Weißwein 🏝️",
       "uk": "Тропічне вино 🏝️"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1838,6 +1886,12 @@
       "cz": "Temné ovoce 🌙",
       "de": "Dunkel &amp; fruchtig 🌙",
       "uk": "Темні фрукти 🌙"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1869,6 +1923,12 @@
       "cz": "Španělská klasika 🍷",
       "de": "Spanischer Klassiker 🍷",
       "uk": "Іспанська класика 🍷"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
     },
     {
@@ -1901,7 +1961,121 @@
       "cz": "Letní červené 🍒",
       "de": "Sommer-Rot 🍒",
       "uk": "Літнє червоне 🍒"
+     },
+     "group": {
+      "en": "Wine cocktails &amp; Spritz",
+      "cz": "Vinné koktejly &amp; Spritz",
+      "de": "Wein-Cocktails &amp; Spritz",
+      "uk": "Винні коктейлі &amp; Spritz"
      }
+    },
+    {
+     "name": "Prosecco / Red / White",
+     "price": "125",
+     "desc": {
+      "en": "Glass of Prosecco, red or white wine",
+      "cz": "Sklenka Prosecca, červeného nebo bílého vína",
+      "de": "Glas Prosecco, Rot- oder Weißwein",
+      "uk": "Келих просекко, червоного або білого вина"
+     },
+     "group": {
+      "en": "Wine by the glass · 0.15 l",
+      "cz": "Rozlévané víno · 0,15 l",
+      "de": "Wein offen · 0,15 l",
+      "uk": "Вино на келих · 0,15 л"
+     },
+     "scale": "L",
+     "allergens": "12"
+    },
+    {
+     "name": "Hot Wine",
+     "price": "130",
+     "desc": {
+      "en": "Mulled wine",
+      "cz": "Svařené víno",
+      "de": "Glühwein",
+      "uk": "Глінтвейн"
+     },
+     "group": {
+      "en": "Wine by the glass · 0.15 l",
+      "cz": "Rozlévané víno · 0,15 l",
+      "de": "Wein offen · 0,15 l",
+      "uk": "Вино на келих · 0,15 л"
+     },
+     "scale": "L",
+     "allergens": "12"
+    },
+    {
+     "name": "Prosecco Bosco",
+     "price": "755",
+     "desc": {
+      "en": "Italian sparkling wine",
+      "cz": "Italské šumivé víno",
+      "de": "Italienischer Schaumwein",
+      "uk": "Італійське ігристе вино"
+     },
+     "group": {
+      "en": "Wine by the bottle · 0.75 l",
+      "cz": "Víno v lahvi · 0,75 l",
+      "de": "Wein als Flasche · 0,75 l",
+      "uk": "Вино пляшкою · 0,75 л"
+     },
+     "scale": "L",
+     "allergens": "12"
+    },
+    {
+     "name": "Pinot Grigio",
+     "price": "545",
+     "desc": {
+      "en": "White wine",
+      "cz": "Bílé víno",
+      "de": "Weißwein",
+      "uk": "Біле вино"
+     },
+     "group": {
+      "en": "Wine by the bottle · 0.75 l",
+      "cz": "Víno v lahvi · 0,75 l",
+      "de": "Wein als Flasche · 0,75 l",
+      "uk": "Вино пляшкою · 0,75 л"
+     },
+     "scale": "L",
+     "allergens": "12"
+    },
+    {
+     "name": "Malbec",
+     "price": "545",
+     "desc": {
+      "en": "Red wine",
+      "cz": "Červené víno",
+      "de": "Rotwein",
+      "uk": "Червоне вино"
+     },
+     "group": {
+      "en": "Wine by the bottle · 0.75 l",
+      "cz": "Víno v lahvi · 0,75 l",
+      "de": "Wein als Flasche · 0,75 l",
+      "uk": "Вино пляшкою · 0,75 л"
+     },
+     "scale": "L",
+     "allergens": "12"
+    },
+    {
+     "name": "Primitivo",
+     "price": "630",
+     "desc": {
+      "en": "Red wine",
+      "cz": "Červené víno",
+      "de": "Rotwein",
+      "uk": "Червоне вино"
+     },
+     "group": {
+      "en": "Wine by the bottle · 0.75 l",
+      "cz": "Víno v lahvi · 0,75 l",
+      "de": "Wein als Flasche · 0,75 l",
+      "uk": "Вино пляшкою · 0,75 л"
+     },
+     "scale": "L",
+     "allergens": "12"
     }
    ]
   },
@@ -2054,6 +2228,816 @@
    ]
   },
   {
+   "id": "cat-spirits",
+   "emoji": "🥃",
+   "name": {
+    "en": "Spirits &amp; Shots · 4 cl",
+    "cz": "Destiláty &amp; panáky · 4 cl",
+    "de": "Spirituosen &amp; Shots · 4 cl",
+    "uk": "Міцне та шоти · 4 cl"
+   },
+   "flat": null,
+   "items": [
+    {
+     "name": "Stroh 80% 🔥",
+     "price": "140",
+     "desc": {
+      "en": "Austrian Inländer rum",
+      "cz": "Rakouský tuzemský rum",
+      "de": "Österreichischer Inländer-Rum",
+      "uk": "Австрійський ром"
+     },
+     "group": {
+      "en": "Strong spirits",
+      "cz": "Silné destiláty",
+      "de": "Starke Spirituosen",
+      "uk": "Міцні напої"
+     }
+    },
+    {
+     "name": "Absinthe 70% 🔥",
+     "price": "135",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Strong spirits",
+      "cz": "Silné destiláty",
+      "de": "Starke Spirituosen",
+      "uk": "Міцні напої"
+     }
+    },
+    {
+     "name": "Slivovice 45%",
+     "price": "95",
+     "desc": {
+      "en": "Czech plum brandy",
+      "cz": "Švestková pálenka",
+      "de": "Tschechischer Pflaumenbrand",
+      "uk": "Чеська сливовиця"
+     },
+     "group": {
+      "en": "Strong spirits",
+      "cz": "Silné destiláty",
+      "de": "Starke Spirituosen",
+      "uk": "Міцні напої"
+     }
+    },
+    {
+     "name": "Hruškovice 42%",
+     "price": "95",
+     "desc": {
+      "en": "Czech pear brandy",
+      "cz": "Hrušková pálenka",
+      "de": "Tschechischer Birnenbrand",
+      "uk": "Чеська грушівка"
+     },
+     "group": {
+      "en": "Strong spirits",
+      "cz": "Silné destiláty",
+      "de": "Starke Spirituosen",
+      "uk": "Міцні напої"
+     }
+    },
+    {
+     "name": "Absolut",
+     "price": "135",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Vodka",
+      "cz": "Vodka",
+      "de": "Wodka",
+      "uk": "Горілка"
+     }
+    },
+    {
+     "name": "Finlandia",
+     "price": "125",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Vodka",
+      "cz": "Vodka",
+      "de": "Wodka",
+      "uk": "Горілка"
+     }
+    },
+    {
+     "name": "Beluga",
+     "price": "165",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Vodka",
+      "cz": "Vodka",
+      "de": "Wodka",
+      "uk": "Горілка"
+     }
+    },
+    {
+     "name": "Grey Goose",
+     "price": "180",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Vodka",
+      "cz": "Vodka",
+      "de": "Wodka",
+      "uk": "Горілка"
+     }
+    },
+    {
+     "name": "Beefeater",
+     "price": "100",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Gin",
+      "cz": "Gin",
+      "de": "Gin",
+      "uk": "Джин"
+     }
+    },
+    {
+     "name": "Bombay Sapphire",
+     "price": "120",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Gin",
+      "cz": "Gin",
+      "de": "Gin",
+      "uk": "Джин"
+     }
+    },
+    {
+     "name": "Hendrick's",
+     "price": "140",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Gin",
+      "cz": "Gin",
+      "de": "Gin",
+      "uk": "Джин"
+     }
+    },
+    {
+     "name": "Gin Mare Premium",
+     "price": "160",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Gin",
+      "cz": "Gin",
+      "de": "Gin",
+      "uk": "Джин"
+     }
+    },
+    {
+     "name": "Portofino Premium",
+     "price": "200",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Gin",
+      "cz": "Gin",
+      "de": "Gin",
+      "uk": "Джин"
+     }
+    },
+    {
+     "name": "Monkey 47",
+     "price": "215",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Gin",
+      "cz": "Gin",
+      "de": "Gin",
+      "uk": "Джин"
+     }
+    },
+    {
+     "name": "Bacardi",
+     "price": "115",
+     "desc": {
+      "en": "Bianco, Spiced",
+      "cz": "Bianco, Spiced",
+      "de": "Bianco, Spiced",
+      "uk": "Bianco, Spiced"
+     },
+     "group": {
+      "en": "Rum",
+      "cz": "Rum",
+      "de": "Rum",
+      "uk": "Ром"
+     }
+    },
+    {
+     "name": "Kraken",
+     "price": "140",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Rum",
+      "cz": "Rum",
+      "de": "Rum",
+      "uk": "Ром"
+     }
+    },
+    {
+     "name": "Don Papa",
+     "price": "180",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Rum",
+      "cz": "Rum",
+      "de": "Rum",
+      "uk": "Ром"
+     }
+    },
+    {
+     "name": "Diplomatico",
+     "price": "185",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Rum",
+      "cz": "Rum",
+      "de": "Rum",
+      "uk": "Ром"
+     }
+    },
+    {
+     "name": "Tequila",
+     "price": "125",
+     "desc": {
+      "en": "Silver, Gold",
+      "cz": "Silver, Gold",
+      "de": "Silver, Gold",
+      "uk": "Silver, Gold"
+     },
+     "group": {
+      "en": "Tequila &amp; Mezcal",
+      "cz": "Tequila &amp; Mezcal",
+      "de": "Tequila &amp; Mezcal",
+      "uk": "Текіла та мескаль"
+     }
+    },
+    {
+     "name": "Mezcal Ojo de Tigre",
+     "price": "195",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Tequila &amp; Mezcal",
+      "cz": "Tequila &amp; Mezcal",
+      "de": "Tequila &amp; Mezcal",
+      "uk": "Текіла та мескаль"
+     }
+    },
+    {
+     "name": "Jim Beam",
+     "price": "110",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Grant's Premium",
+     "price": "125",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Jameson",
+     "price": "135",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Red Label",
+     "price": "145",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Ballantine's",
+     "price": "145",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Clan Campbell",
+     "price": "145",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Monkey Shoulder",
+     "price": "150",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Jack Daniel's",
+     "price": "155",
+     "desc": {
+      "en": "Classic, Apple, Honey, Fire",
+      "cz": "Classic, Apple, Honey, Fire",
+      "de": "Classic, Apple, Honey, Fire",
+      "uk": "Classic, Apple, Honey, Fire"
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Black Label",
+     "price": "160",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Hennessy VS",
+     "price": "165",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Chivas 12",
+     "price": "175",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Whiskey &amp; Brandy",
+      "cz": "Whisky &amp; brandy",
+      "de": "Whisky &amp; Brandy",
+      "uk": "Віскі та бренді"
+     }
+    },
+    {
+     "name": "Božkov Mint Liqueur",
+     "price": "95",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Limoncello 🍋",
+     "price": "95",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Amaretto Disaronno",
+     "price": "105",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Malibu",
+     "price": "105",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Kahlua",
+     "price": "105",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Campari",
+     "price": "105",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Fernet",
+     "price": "105",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Sambuca 🔥",
+     "price": "110",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Baileys",
+     "price": "115",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     },
+     "allergens": "7"
+    },
+    {
+     "name": "Becherovka",
+     "price": "115",
+     "desc": {
+      "en": "Original, Grapefruit, Lemond",
+      "cz": "Original, Grapefruit, Lemond",
+      "de": "Original, Grapefruit, Lemond",
+      "uk": "Original, Grapefruit, Lemond"
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Jägermeister",
+     "price": "125",
+     "desc": {
+      "en": "Original, Orange",
+      "cz": "Original, Orange",
+      "de": "Original, Orange",
+      "uk": "Original, Orange"
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Tatratea",
+     "price": "135",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Liqueurs",
+      "cz": "Likéry",
+      "de": "Liköre",
+      "uk": "Лікери"
+     }
+    },
+    {
+     "name": "Martini",
+     "price": "95",
+     "desc": {
+      "en": "Bianco, Dry, Rosso, Fiero",
+      "cz": "Bianco, Dry, Rosso, Fiero",
+      "de": "Bianco, Dry, Rosso, Fiero",
+      "uk": "Bianco, Dry, Rosso, Fiero"
+     },
+     "group": {
+      "en": "Vermouth · 0.1 l",
+      "cz": "Vermut · 0,1 l",
+      "de": "Wermut · 0,1 l",
+      "uk": "Вермут · 0,1 л"
+     },
+     "allergens": "12"
+    }
+   ]
+  },
+  {
+   "id": "cat-beer",
+   "emoji": "🍺",
+   "name": {
+    "en": "Beer",
+    "cz": "Pivo",
+    "de": "Bier",
+    "uk": "Пиво"
+   },
+   "flat": null,
+   "items": [
+    {
+     "name": "Snežka IPA 0.5",
+     "price": "95",
+     "desc": {
+      "en": "Czech craft IPA",
+      "cz": "Český craft IPA",
+      "de": "Tschechisches Craft-IPA",
+      "uk": "Чеське крафтове IPA"
+     },
+     "allergens": "1"
+    },
+    {
+     "name": "Kozel 0.5",
+     "price": "85",
+     "desc": {
+      "en": "Czech lager",
+      "cz": "Český ležák",
+      "de": "Tschechisches Lagerbier",
+      "uk": "Чеський лагер"
+     },
+     "allergens": "1"
+    },
+    {
+     "name": "Cherry Beer 0.5",
+     "price": "125",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "allergens": "1"
+    },
+    {
+     "name": "Radler 0.5",
+     "price": "125",
+     "desc": {
+      "en": "Beer with lemonade",
+      "cz": "Pivo s limonádou",
+      "de": "Bier mit Limonade",
+      "uk": "Пиво з лимонадом"
+     },
+     "allergens": "1"
+    },
+    {
+     "name": "Corona 0.33",
+     "price": "130",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "allergens": "1"
+    },
+    {
+     "name": "Blue Moon 0.33",
+     "price": "125",
+     "desc": {
+      "en": "Unfiltered wheat beer",
+      "cz": "Nefiltrované pšeničné pivo",
+      "de": "Unfiltriertes Weizenbier",
+      "uk": "Нефільтроване пшеничне пиво"
+     },
+     "allergens": "1"
+    },
+    {
+     "name": "Non-alcoholic Beer 0.33",
+     "price": "70",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "scale": "0",
+     "allergens": "1"
+    }
+   ]
+  },
+  {
    "id": "cat-hookah",
    "emoji": "🌿",
    "name": {
@@ -2165,7 +3149,13 @@
       ]
      },
      "allergens": "7",
-     "scale": "0"
+     "scale": "0",
+     "group": {
+      "en": "0.0% cocktails",
+      "cz": "Koktejly 0,0 %",
+      "de": "Cocktails 0,0 %",
+      "uk": "Коктейлі 0,0 %"
+     }
     },
     {
      "name": "Miami 0.0%",
@@ -2190,7 +3180,13 @@
        "photo"
       ]
      },
-     "scale": "0"
+     "scale": "0",
+     "group": {
+      "en": "0.0% cocktails",
+      "cz": "Koktejly 0,0 %",
+      "de": "Cocktails 0,0 %",
+      "uk": "Коктейлі 0,0 %"
+     }
     },
     {
      "name": "Flamingo 0.0%",
@@ -2215,11 +3211,17 @@
        "photo"
       ]
      },
-     "scale": "0"
+     "scale": "0",
+     "group": {
+      "en": "0.0% cocktails",
+      "cz": "Koktejly 0,0 %",
+      "de": "Cocktails 0,0 %",
+      "uk": "Коктейлі 0,0 %"
+     }
     },
     {
      "name": "Gin Tonic 0.0%",
-     "price": "175",
+     "price": "180",
      "desc": {
       "en": "🥒 Gin (Non-alco), tonic, cucumber syrup",
       "cz": "🥒 Gin (nealko), tonic, okurkový sirup",
@@ -2239,7 +3241,13 @@
        "chill"
       ]
      },
-     "scale": "0"
+     "scale": "0",
+     "group": {
+      "en": "0.0% cocktails",
+      "cz": "Koktejly 0,0 %",
+      "de": "Cocktails 0,0 %",
+      "uk": "Коктейлі 0,0 %"
+     }
     },
     {
      "name": "Cuba Libre 0.0%",
@@ -2263,7 +3271,13 @@
        "chill"
       ]
      },
-     "scale": "0"
+     "scale": "0",
+     "group": {
+      "en": "0.0% cocktails",
+      "cz": "Koktejly 0,0 %",
+      "de": "Cocktails 0,0 %",
+      "uk": "Коктейлі 0,0 %"
+     }
     },
     {
      "name": "Mojito Fruity 0.0%",
@@ -2289,7 +3303,13 @@
        "photo"
       ]
      },
-     "scale": "0"
+     "scale": "0",
+     "group": {
+      "en": "0.0% cocktails",
+      "cz": "Koktejly 0,0 %",
+      "de": "Cocktails 0,0 %",
+      "uk": "Коктейлі 0,0 %"
+     }
     },
     {
      "name": "Strawberry Boom 0.0%",
@@ -2314,7 +3334,13 @@
        "photo"
       ]
      },
-     "scale": "0"
+     "scale": "0",
+     "group": {
+      "en": "0.0% cocktails",
+      "cz": "Koktejly 0,0 %",
+      "de": "Cocktails 0,0 %",
+      "uk": "Коктейлі 0,0 %"
+     }
     },
     {
      "name": "Lemonade",
@@ -2324,6 +3350,270 @@
       "cz": "🍋 Mango, třešeň, okurka, jahoda, další",
       "de": "🍋 Mango, Kirsche, Gurke, Erdbeere, u. a.",
       "uk": "🍋 Манго, вишня, огірок, полуниця, інше"
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Water 0.33 / 0.75",
+     "price": "75 / 135",
+     "desc": {
+      "en": "Still, Sparkling",
+      "cz": "Neperlivá, perlivá",
+      "de": "Still, mit Kohlensäure",
+      "uk": "Негазована, газована"
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Pepsi 0.33",
+     "price": "75",
+     "desc": {
+      "en": "Classic, Zero sugar",
+      "cz": "Classic, bez cukru",
+      "de": "Classic, Zero Zucker",
+      "uk": "Classic, без цукру"
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Fanta / Sprite 0.33",
+     "price": "75",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Ginger Beer 0.33",
+     "price": "80",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Tonic Thomas Henry 0.2",
+     "price": "90",
+     "desc": {
+      "en": "Cherry, Botanical, Classic",
+      "cz": "Cherry, Botanical, Classic",
+      "de": "Cherry, Botanical, Classic",
+      "uk": "Cherry, Botanical, Classic"
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Juice 0.25",
+     "price": "75",
+     "desc": {
+      "en": "Apple, Orange, Grapefruit, Tomato, Pineapple, Cranberry, others",
+      "cz": "Jablko, pomeranč, grep, rajče, ananas, brusinka a další",
+      "de": "Apfel, Orange, Grapefruit, Tomate, Ananas, Cranberry u. a.",
+      "uk": "Яблуко, апельсин, грейпфрут, томат, ананас, журавлина та інші"
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Red Bull 0.25",
+     "price": "95",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Soft drinks",
+      "cz": "Nealkoholické nápoje",
+      "de": "Softdrinks",
+      "uk": "Безалкогольні напої"
+     }
+    },
+    {
+     "name": "Espresso / Lungo",
+     "price": "70 / 80",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     }
+    },
+    {
+     "name": "Double Espresso",
+     "price": "90",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     }
+    },
+    {
+     "name": "Americano",
+     "price": "80",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     }
+    },
+    {
+     "name": "Cappuccino",
+     "price": "90",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     },
+     "allergens": "7"
+    },
+    {
+     "name": "Flat White",
+     "price": "95",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     },
+     "allergens": "7"
+    },
+    {
+     "name": "Iced Coffee",
+     "price": "95",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     }
+    },
+    {
+     "name": "Hot Tea",
+     "price": "85",
+     "desc": {
+      "en": "Black, Green, Fruit",
+      "cz": "Černý, zelený, ovocný",
+      "de": "Schwarz, Grün, Frucht",
+      "uk": "Чорний, зелений, фруктовий"
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     }
+    },
+    {
+     "name": "Fresh Ginger Tea",
+     "price": "90",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
+     }
+    },
+    {
+     "name": "Extra Syrup / Honey",
+     "price": "20",
+     "desc": {
+      "en": "",
+      "cz": "",
+      "de": "",
+      "uk": ""
+     },
+     "group": {
+      "en": "Coffee &amp; tea",
+      "cz": "Káva &amp; čaj",
+      "de": "Kaffee &amp; Tee",
+      "uk": "Кава та чай"
      }
     }
    ]

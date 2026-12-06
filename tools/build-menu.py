@@ -50,14 +50,21 @@ def mi_html(item,lang):
     if sc: nm+=LF_SCALE.get(sc,'')
     head=nm+'<span class="mi-dots"></span>'
     if price not in (None,''): head+=f'<span class="mi-price">{price}</span>'
-    body=f'        <div class="mi-head">{head}</div>\n        <div class="mi-desc">{desc}</div>\n'
+    body=f'        <div class="mi-head">{head}</div>\n'
+    if desc: body+=f'        <div class="mi-desc">{desc}</div>\n'
     if note: body+=f'        <div class="mi-note">{note}</div>\n'
     return '      <div class="mi">\n'+body+'      </div>\n'
 
 def build_accordion(data,lang):
     out={}
     for c in data['categories']:
-        out[c['id']]=''.join(mi_html(it,lang) for it in c['items'])
+        html_='';grp=None
+        for it in c['items']:
+            g=it.get('group',{}).get(lang) if isinstance(it.get('group'),dict) else None
+            if g and g!=grp: html_+=f'      <div class="mi-group">{g}</div>\n'
+            grp=g
+            html_+=mi_html(it,lang)
+        out[c['id']]=html_
     return out
 
 def build_jsonld(data):
@@ -133,7 +140,7 @@ def ensure_legend(h,lang):
     # remove any existing legend, then insert before the menu-photos toggle
     h=re.sub(r'\s*<div class="lf-legend">.*?</div>','',h,flags=re.S)
     h=re.sub(r'\s*<details class="allergen-legend">.*?</details>','',h,flags=re.S)
-    m=re.search(r'\n  <details class="menu-photos-toggle"[^>]*>',h)
+    m=re.search(r'\n  <p class="age-note">',h) or re.search(r'\n  <details class="menu-photos-toggle"[^>]*>',h)
     if m:
         h=h[:m.start()]+'\n  '+leg+h[m.start():]
     return h
