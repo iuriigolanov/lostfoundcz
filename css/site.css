@@ -795,10 +795,6 @@ a[href*="firmy.cz"]::before{background-image:url('data:image/svg+xml;utf8,<svg x
 @keyframes lfOn{0%,8%{opacity:.08;filter:brightness(.4)}9%{opacity:1}11%{opacity:.2}14%,17%{opacity:1}18%{opacity:.35}22%,100%{opacity:1;filter:drop-shadow(0 0 18px rgba(224,48,192,.55))}}
 @keyframes lfBuzz{0%,91%,95%,100%{opacity:1;filter:drop-shadow(0 0 18px rgba(224,48,192,.55))}92%{opacity:.55;filter:none}94%{opacity:.85}}
 
-/* compact signature list */
-.sig-compact:not(.sig-all) .cat-items>.mi:nth-child(n+7){display:none}
-.sig-more{display:block;margin:6px auto 4px;padding:12px 20px;border-radius:999px;border:1px solid rgba(0,200,224,.5);background:rgba(0,200,224,.06);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;min-height:44px}
-.sig-more:hover{box-shadow:0 0 18px rgba(0,200,224,.3)}
 
 /* what's on */
 #whats-on .upcoming{margin-top:4px}

@@ -98,12 +98,6 @@ upd();setInterval(upd,60000);
 
 /* v2: compact signature list, gallery arrows, scroll reveal */
 (function(){
-  var sig=document.getElementById('cat-signature');
-  if(sig){var items=sig.querySelectorAll('.cat-items>.mi');
-    if(items.length>6){var b=document.createElement('button');b.type='button';b.className='sig-more';
-      b.textContent='Show all '+items.length+' signature cocktails';
-      b.addEventListener('click',function(){var all=sig.classList.toggle('sig-all');b.textContent=all?'Show fewer':'Show all '+items.length+' signature cocktails';});
-      sig.querySelector('.cat-items').appendChild(b);}}
   var g=document.getElementById('gal');
   if(g){document.querySelectorAll('.gal-nav button').forEach(function(btn){btn.addEventListener('click',function(){
     var w=g.querySelector('.gal-i');g.scrollBy({left:(w?w.offsetWidth+12:300)*(+btn.dataset.d),behavior:'smooth'});});});}
