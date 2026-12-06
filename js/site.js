@@ -95,3 +95,21 @@ upd();setInterval(upd,60000);
 
 /* logo -> home page top; if already on home, smooth-scroll to top and clear the hash */
 (function(){var a=document.querySelector(".brand-home");if(!a)return;a.addEventListener("click",function(e){var t=new URL(a.href,location.href);if(t.pathname===location.pathname){e.preventDefault();try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}window.scrollTo({top:0,behavior:"smooth"});}});})();
+
+/* v2: compact signature list, gallery arrows, scroll reveal */
+(function(){
+  var sig=document.getElementById('cat-signature');
+  if(sig){var items=sig.querySelectorAll('.cat-items>.mi');
+    if(items.length>6){var b=document.createElement('button');b.type='button';b.className='sig-more';
+      b.textContent='Show all '+items.length+' signature cocktails';
+      b.addEventListener('click',function(){var all=sig.classList.toggle('sig-all');b.textContent=all?'Show fewer':'Show all '+items.length+' signature cocktails';});
+      sig.querySelector('.cat-items').appendChild(b);}}
+  var g=document.getElementById('gal');
+  if(g){document.querySelectorAll('.gal-nav button').forEach(function(btn){btn.addEventListener('click',function(){
+    var w=g.querySelector('.gal-i');g.scrollBy({left:(w?w.offsetWidth+12:300)*(+btn.dataset.d),behavior:'smooth'});});});}
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.documentElement.classList.add('js-reveal');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+})();
