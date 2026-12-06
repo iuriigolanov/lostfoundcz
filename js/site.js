@@ -38,6 +38,8 @@ document.addEventListener('click', function(e){
   try{
     if(localStorage.getItem('lf_age_ok')==='1') return;
   }catch(e){}
+  /* guests scanning the table QR are already inside the bar: no age prompt */
+  if(/[?&]utm_source=qr(&|$)/.test(location.search)) return;
   var g=document.getElementById('age-gate');
   if(g){g.classList.remove('hidden');document.body.style.overflow='hidden';
     try{if(typeof gtag==='function')gtag('event','age_gate_view');}catch(e){}}
