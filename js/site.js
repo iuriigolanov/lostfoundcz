@@ -38,6 +38,8 @@ document.addEventListener('click', function(e){
   try{
     if(localStorage.getItem('lf_age_ok')==='1') return;
   }catch(e){}
+  /* guests scanning the table QR are already inside the bar: no age prompt */
+  if(/[?&]utm_source=qr(&|$)/.test(location.search)) return;
   var g=document.getElementById('age-gate');
   if(g){g.classList.remove('hidden');document.body.style.overflow='hidden';
     try{if(typeof gtag==='function')gtag('event','age_gate_view');}catch(e){}}
@@ -95,3 +97,15 @@ upd();setInterval(upd,60000);
 
 /* logo -> home page top; if already on home, smooth-scroll to top and clear the hash */
 (function(){var a=document.querySelector(".brand-home");if(!a)return;a.addEventListener("click",function(e){var t=new URL(a.href,location.href);if(t.pathname===location.pathname){e.preventDefault();try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}window.scrollTo({top:0,behavior:"smooth"});}});})();
+
+/* v2: compact signature list, gallery arrows, scroll reveal */
+(function(){
+  var g=document.getElementById('gal');
+  if(g){document.querySelectorAll('.gal-nav button').forEach(function(btn){btn.addEventListener('click',function(){
+    var w=g.querySelector('.gal-i');g.scrollBy({left:(w?w.offsetWidth+12:300)*(+btn.dataset.d),behavior:'smooth'});});});}
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.documentElement.classList.add('js-reveal');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+})();
