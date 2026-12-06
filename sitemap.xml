@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lostfoundcz.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -34,10 +34,16 @@
     <image:image><image:loc>https://lostfoundcz.com/img/menu-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-5.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-chupito.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-bar.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-stoplights.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-strawberry-boom.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-espresso-martini.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-board-games.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -67,10 +73,16 @@
     <image:image><image:loc>https://lostfoundcz.com/img/menu-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-5.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-chupito.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-bar.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-stoplights.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-strawberry-boom.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-espresso-martini.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-board-games.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -100,10 +112,16 @@
     <image:image><image:loc>https://lostfoundcz.com/img/menu-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-5.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-chupito.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-bar.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-stoplights.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-strawberry-boom.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-espresso-martini.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-board-games.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -133,10 +151,16 @@
     <image:image><image:loc>https://lostfoundcz.com/img/menu-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-5.jpg</image:loc></image:image>
     <image:image><image:loc>https://lostfoundcz.com/img/menu-6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-chupito.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-bar.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-stoplights.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-strawberry-boom.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-espresso-martini.webp</image:loc></image:image>
+    <image:image><image:loc>https://lostfoundcz.com/img/gal-board-games.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lostfoundcz.com/menu/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/"/>
@@ -147,7 +171,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/menu/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/"/>
@@ -158,7 +182,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/menu/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/"/>
@@ -169,7 +193,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/menu/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/"/>
@@ -180,7 +204,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/hookah/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
@@ -209,7 +233,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/hookah/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
@@ -220,7 +244,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/hookah/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
@@ -231,7 +255,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/hookah/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
