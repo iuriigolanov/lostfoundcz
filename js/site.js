@@ -121,7 +121,10 @@ upd();setInterval(upd,60000);
     cats.forEach(function(c){var vis=list.indexOf(c.id)>-1;c.hidden=!vis;c.open=vis;});
   }
   var bar=document.getElementById('mBar'), minis=bar?[].slice.call(bar.querySelectorAll('.m-mini')):[];
-  if(bar) document.body.appendChild(bar);
+  if(bar){ document.body.appendChild(bar);
+    var hdr=document.querySelector('header');
+    var fit=function(){ if(hdr) bar.style.top=Math.round(hdr.getBoundingClientRect().height)+'px'; };
+    fit(); window.addEventListener('resize',fit); }
   function pick(i,fromBar){
     var b=btns[i]; if(q&&q.value){q.value='';reset();}
     show(b);
