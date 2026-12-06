@@ -116,15 +116,29 @@ upd();setInterval(upd,60000);
   }
   function show(b){
     btns.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});
+    var bi=btns.indexOf(b); [].forEach.call(document.querySelectorAll('#mBar .m-mini'),function(m,j){m.classList.toggle('on',j===bi);});
     var list=ids(b);
     cats.forEach(function(c){var vis=list.indexOf(c.id)>-1;c.hidden=!vis;c.open=vis&&c.id===list[0];});
   }
-  btns.forEach(function(b){b.addEventListener('click',function(){
-    if(q&&q.value){q.value='';reset();}
+  var bar=document.getElementById('mBar'), minis=bar?[].slice.call(bar.querySelectorAll('.m-mini')):[];
+  if(bar) document.body.appendChild(bar);
+  function pick(i,fromBar){
+    var b=btns[i]; if(q&&q.value){q.value='';reset();}
     show(b);
-    var top=tiles.getBoundingClientRect().bottom;
-    if(top<0||top>window.innerHeight*.6) tiles.scrollIntoView({behavior:'smooth',block:'start'});
-  });});
+    minis.forEach(function(m,j){m.classList.toggle('on',j===i);});
+    /* keep the opened section right under the tiles / mini bar */
+    var first=document.getElementById(ids(b)[0]);
+    if(fromBar&&first){ first.scrollIntoView({block:'start'}); }
+    else { var r=tiles.getBoundingClientRect(); if(r.top<64||r.top>window.innerHeight*.5) window.scrollTo(0,r.top+window.pageYOffset-76); }
+  }
+  btns.forEach(function(b,i){b.addEventListener('click',function(){pick(i,false);});});
+  minis.forEach(function(m,i){m.addEventListener('click',function(){pick(i,true);});});
+  if(bar&&'IntersectionObserver' in window){
+    var tilesVis=true, menuVis=false, menu=document.getElementById('menu');
+    function upd(){var on=!tilesVis&&menuVis;bar.classList.toggle('show',on);bar.setAttribute('aria-hidden',on?'false':'true');}
+    new IntersectionObserver(function(es){tilesVis=es[0].isIntersecting;upd();},{rootMargin:'-64px 0px 0px 0px'}).observe(tiles);
+    new IntersectionObserver(function(es){menuVis=es[0].isIntersecting;upd();},{rootMargin:'-140px 0px -40% 0px'}).observe(menu);
+  }
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
   function reset(){
     [].forEach.call(document.querySelectorAll('#menu .mi, #menu .mi-group'),function(e){e.hidden=false;});

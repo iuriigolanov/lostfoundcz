@@ -905,3 +905,14 @@ a[href*="firmy.cz"]::before{background-image:url('data:image/svg+xml;utf8,<svg x
 .gal-i.gal-w{aspect-ratio:auto}
 .gal-i.gal-w img{width:auto;max-width:none}
 .gal-i img{height:100%}
+/* v3.1: sticky mini tile bar (appears when the big tiles scroll away) */
+.m-bar{position:fixed;left:0;right:0;top:64px;z-index:40;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:6px 8px;
+  background:rgba(8,8,12,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(224,48,192,.25);
+  transform:translateY(-130%);opacity:0;transition:transform .25s,opacity .25s;pointer-events:none}
+.m-bar.show{transform:none;opacity:1;pointer-events:auto}
+.m-mini{display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 2px;border-radius:10px;border:1px solid transparent;background:none;color:var(--muted);font:inherit;cursor:pointer;min-height:44px}
+.m-mini .m-ico{font-size:18px;line-height:1}
+.m-mini b{font-family:Inter,sans-serif;font-weight:600;font-size:9.5px;letter-spacing:0;line-height:1.1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.m-mini.on{color:var(--ink);background:linear-gradient(135deg,rgba(224,48,192,.32),rgba(0,200,224,.22));border-color:rgba(224,48,192,.5)}
+@media(min-width:900px){.m-bar{left:50%;right:auto;width:640px;transform:translate(-50%,-130%);border-radius:0 0 14px 14px;border:1px solid rgba(224,48,192,.25);border-top:0}.m-bar.show{transform:translate(-50%,0)}.m-mini b{font-size:11px}}
+.menu-cat{scroll-margin-top:136px}
