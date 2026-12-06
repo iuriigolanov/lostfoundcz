@@ -118,7 +118,7 @@ upd();setInterval(upd,60000);
     btns.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});
     var bi=btns.indexOf(b); [].forEach.call(document.querySelectorAll('#mBar .m-mini'),function(m,j){m.classList.toggle('on',j===bi);});
     var list=ids(b);
-    cats.forEach(function(c){var vis=list.indexOf(c.id)>-1;c.hidden=!vis;c.open=vis&&c.id===list[0];});
+    cats.forEach(function(c){var vis=list.indexOf(c.id)>-1;c.hidden=!vis;c.open=vis;});
   }
   var bar=document.getElementById('mBar'), minis=bar?[].slice.call(bar.querySelectorAll('.m-mini')):[];
   if(bar) document.body.appendChild(bar);
