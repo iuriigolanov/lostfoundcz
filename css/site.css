@@ -921,3 +921,22 @@ a[href*="firmy.cz"]::before{background-image:url('data:image/svg+xml;utf8,<svg x
 .feat{text-decoration:none!important;display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;line-height:1.2}
 .feat i{font-style:normal;font-size:16px}
 a.feat:hover{border-color:var(--cyan,#3fc5f0);box-shadow:0 0 14px rgba(0,200,224,.25)}
+/* v4: 7 tiles (4 + 3), 7-item mini bar */
+.m-tiles{grid-template-columns:repeat(12,minmax(0,1fr))!important}
+.m-tile{grid-column:span 3}
+.m-tile:nth-child(n+5){grid-column:span 4}
+.m-tile b{font-size:16px}
+@media(max-width:420px){.m-tile{min-height:76px;padding:9px 4px}.m-tile .m-ico{font-size:22px}.m-tile b{font-size:15px}}
+.m-bar{grid-template-columns:repeat(7,minmax(0,1fr))}
+/* v4: bigger menu type — the bar is dark */
+.mi-name{font-size:19px}
+.mi-price{font-size:19px}
+.mi-desc,#cat-spirits .mi-desc,#cat-beer .mi-desc{font-size:16.5px;line-height:1.45}
+.mi-note{font-size:16px}
+.mi-allerg{font-size:13px}
+.mi-x2{font-size:15px}
+.lf-str{font-size:15px}
+.cat-title{font-size:24px!important}
+.mi-group{font-size:24px}
+.mi{padding:12px 0}
+#cat-spirits .mi,#cat-beer .mi{padding:9px 0}
