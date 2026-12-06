@@ -2009,10 +2009,10 @@
      "name": "Prosecco Bosco",
      "price": "755",
      "desc": {
-      "en": "🍾 Italian sparkling wine",
-      "cz": "🍾 Italské šumivé víno",
-      "de": "🍾 Italienischer Schaumwein",
-      "uk": "🍾 Італійське ігристе вино"
+      "en": "🇮🇹 Italian sparkling wine",
+      "cz": "🇮🇹 Italské šumivé víno",
+      "de": "🇮🇹 Italienischer Schaumwein",
+      "uk": "🇮🇹 Італійське ігристе вино"
      },
      "group": {
       "en": "🍾 By the bottle · 0.75 l",
@@ -2063,10 +2063,10 @@
      "name": "Primitivo",
      "price": "630",
      "desc": {
-      "en": "🍷 Full-bodied Italian red",
-      "cz": "🍷 Plné italské červené",
-      "de": "🍷 Vollmundiger italienischer Rotwein",
-      "uk": "🍷 Повнотіле італійське червоне"
+      "en": "🇮🇹 Full-bodied Italian red",
+      "cz": "🇮🇹 Plné italské červené",
+      "de": "🇮🇹 Vollmundiger italienischer Rotwein",
+      "uk": "🇮🇹 Повнотіле італійське червоне"
      },
      "group": {
       "en": "🍾 By the bottle · 0.75 l",
@@ -2242,10 +2242,10 @@
      "name": "Stroh 80%",
      "price": "140",
      "desc": {
-      "en": "🔥 Austrian Inländer rum — the one we set alight",
-      "cz": "🔥 Rakouský tuzemský rum — ten, co zapalujeme",
-      "de": "🔥 Österreichischer Inländer-Rum — den zünden wir an",
-      "uk": "🔥 Австрійський ром — той, що ми підпалюємо"
+      "en": "🇦🇹 Austrian Inländer rum — the one we set alight",
+      "cz": "🇦🇹 Rakouský tuzemský rum — ten, co zapalujeme",
+      "de": "🇦🇹 Österreichischer Inländer-Rum — den zünden wir an",
+      "uk": "🇦🇹 Австрійський ром — той, що ми підпалюємо"
      },
      "group": {
       "en": "🔥 Strong spirits",
@@ -2274,10 +2274,10 @@
      "name": "Slivovice 45%",
      "price": "95",
      "desc": {
-      "en": "🍑 Czech plum brandy",
-      "cz": "🍑 Švestková pálenka",
-      "de": "🍑 Tschechischer Pflaumenbrand",
-      "uk": "🍑 Чеська сливовиця"
+      "en": "🇨🇿 Czech plum brandy",
+      "cz": "🇨🇿 Švestková pálenka",
+      "de": "🇨🇿 Tschechischer Pflaumenbrand",
+      "uk": "🇨🇿 Чеська сливовиця"
      },
      "group": {
       "en": "🔥 Strong spirits",
@@ -2290,10 +2290,10 @@
      "name": "Hruškovice 42%",
      "price": "95",
      "desc": {
-      "en": "🍐 Czech pear brandy",
-      "cz": "🍐 Hrušková pálenka",
-      "de": "🍐 Tschechischer Birnenbrand",
-      "uk": "🍐 Чеська грушівка"
+      "en": "🇨🇿 Czech pear brandy",
+      "cz": "🇨🇿 Hrušková pálenka",
+      "de": "🇨🇿 Tschechischer Birnenbrand",
+      "uk": "🇨🇿 Чеська грушівка"
      },
      "group": {
       "en": "🔥 Strong spirits",
@@ -2386,10 +2386,10 @@
      "name": "Bombay Sapphire",
      "price": "120",
      "desc": {
-      "en": "💙 London dry gin, 10 botanicals",
-      "cz": "💙 London dry gin, 10 bylin",
-      "de": "💙 London Dry Gin, 10 Botanicals",
-      "uk": "💙 London dry gin, 10 рослинних інгредієнтів"
+      "en": "🇬🇧 London dry gin, 10 botanicals",
+      "cz": "🇬🇧 London dry gin, 10 bylin",
+      "de": "🇬🇧 London Dry Gin, 10 Botanicals",
+      "uk": "🇬🇧 London dry gin, 10 рослинних інгредієнтів"
      },
      "group": {
       "en": "🌿 Gin",
@@ -2402,10 +2402,10 @@
      "name": "Hendrick's",
      "price": "140",
      "desc": {
-      "en": "🥒 Scottish gin with cucumber &amp; rose",
-      "cz": "🥒 Skotský gin s okurkou a růží",
-      "de": "🥒 Schottischer Gin mit Gurke &amp; Rose",
-      "uk": "🥒 Шотландський джин з огірком і трояндою"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish gin with cucumber &amp; rose",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Skotský gin s okurkou a růží",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottischer Gin mit Gurke &amp; Rose",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландський джин з огірком і трояндою"
      },
      "group": {
       "en": "🌿 Gin",
@@ -2418,10 +2418,10 @@
      "name": "Gin Mare Premium",
      "price": "160",
      "desc": {
-      "en": "🫒 Mediterranean gin: olive, rosemary, basil",
-      "cz": "🫒 Středomořský gin: oliva, rozmarýn, bazalka",
-      "de": "🫒 Mediterraner Gin: Olive, Rosmarin, Basilikum",
-      "uk": "🫒 Середземноморський джин: оливка, розмарин, базилік"
+      "en": "🇪🇸 Mediterranean gin: olive, rosemary, basil",
+      "cz": "🇪🇸 Středomořský gin: oliva, rozmarýn, bazalka",
+      "de": "🇪🇸 Mediterraner Gin: Olive, Rosmarin, Basilikum",
+      "uk": "🇪🇸 Середземноморський джин: оливка, розмарин, базилік"
      },
      "group": {
       "en": "🌿 Gin",
@@ -2450,10 +2450,10 @@
      "name": "Monkey 47",
      "price": "215",
      "desc": {
-      "en": "🐒 Black Forest gin, 47 botanicals",
-      "cz": "🐒 Gin ze Schwarzwaldu, 47 bylin",
-      "de": "🐒 Schwarzwald-Gin, 47 Botanicals",
-      "uk": "🐒 Джин зі Шварцвальду, 47 інгредієнтів"
+      "en": "🇩🇪 Black Forest gin, 47 botanicals",
+      "cz": "🇩🇪 Gin ze Schwarzwaldu, 47 bylin",
+      "de": "🇩🇪 Schwarzwald-Gin, 47 Botanicals",
+      "uk": "🇩🇪 Джин зі Шварцвальду, 47 інгредієнтів"
      },
      "group": {
       "en": "🌿 Gin",
@@ -2466,10 +2466,10 @@
      "name": "Bacardi",
      "price": "115",
      "desc": {
-      "en": "🦇 Bianco, Spiced",
-      "cz": "🦇 Bianco, Spiced",
-      "de": "🦇 Bianco, Spiced",
-      "uk": "🦇 Bianco, Spiced"
+      "en": "🇵🇷 Bianco, Spiced",
+      "cz": "🇵🇷 Bianco, Spiced",
+      "de": "🇵🇷 Bianco, Spiced",
+      "uk": "🇵🇷 Bianco, Spiced"
      },
      "group": {
       "en": "🏴‍☠️ Rum",
@@ -2482,10 +2482,10 @@
      "name": "Kraken",
      "price": "140",
      "desc": {
-      "en": "🐙 Black spiced rum",
-      "cz": "🐙 Černý kořeněný rum",
-      "de": "🐙 Schwarzer Spiced Rum",
-      "uk": "🐙 Чорний пряний ром"
+      "en": "🇹🇹 Black spiced rum",
+      "cz": "🇹🇹 Černý kořeněný rum",
+      "de": "🇹🇹 Schwarzer Spiced Rum",
+      "uk": "🇹🇹 Чорний пряний ром"
      },
      "group": {
       "en": "🏴‍☠️ Rum",
@@ -2530,10 +2530,10 @@
      "name": "Tequila",
      "price": "125",
      "desc": {
-      "en": "🌵 Silver, Gold",
-      "cz": "🌵 Silver, Gold",
-      "de": "🌵 Silver, Gold",
-      "uk": "🌵 Silver, Gold"
+      "en": "🇲🇽 Silver, Gold",
+      "cz": "🇲🇽 Silver, Gold",
+      "de": "🇲🇽 Silver, Gold",
+      "uk": "🇲🇽 Silver, Gold"
      },
      "group": {
       "en": "🌵 Tequila &amp; Mezcal",
@@ -2546,10 +2546,10 @@
      "name": "Mezcal Ojo de Tigre",
      "price": "195",
      "desc": {
-      "en": "🐯 Smoky Mexican mezcal",
-      "cz": "🐯 Kouřový mexický mezcal",
-      "de": "🐯 Rauchiger mexikanischer Mezcal",
-      "uk": "🐯 Димний мексиканський мескаль"
+      "en": "🇲🇽 Smoky Mexican mezcal",
+      "cz": "🇲🇽 Kouřový mexický mezcal",
+      "de": "🇲🇽 Rauchiger mexikanischer Mezcal",
+      "uk": "🇲🇽 Димний мексиканський мескаль"
      },
      "group": {
       "en": "🌵 Tequila &amp; Mezcal",
@@ -2578,10 +2578,10 @@
      "name": "Grant's Premium",
      "price": "125",
      "desc": {
-      "en": "🏴 Blended Scotch",
-      "cz": "🏴 Skotská blended whisky",
-      "de": "🏴 Blended Scotch",
-      "uk": "🏴 Шотландський бленд"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended Scotch",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Skotská blended whisky",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended Scotch",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландський бленд"
      },
      "group": {
       "en": "🥃 Whiskey &amp; Brandy",
@@ -2610,10 +2610,10 @@
      "name": "Red Label",
      "price": "145",
      "desc": {
-      "en": "🏴 Johnnie Walker blended Scotch",
-      "cz": "🏴 Johnnie Walker, skotská blended",
-      "de": "🏴 Johnnie Walker Blended Scotch",
-      "uk": "🏴 Johnnie Walker, шотландський бленд"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker blended Scotch",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker, skotská blended",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker Blended Scotch",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker, шотландський бленд"
      },
      "group": {
       "en": "🥃 Whiskey &amp; Brandy",
@@ -2626,10 +2626,10 @@
      "name": "Ballantine's",
      "price": "145",
      "desc": {
-      "en": "🏴 Blended Scotch",
-      "cz": "🏴 Skotská blended whisky",
-      "de": "🏴 Blended Scotch",
-      "uk": "🏴 Шотландський бленд"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended Scotch",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Skotská blended whisky",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended Scotch",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландський бленд"
      },
      "group": {
       "en": "🥃 Whiskey &amp; Brandy",
@@ -2642,10 +2642,10 @@
      "name": "Clan Campbell",
      "price": "145",
      "desc": {
-      "en": "🏴 Blended Scotch",
-      "cz": "🏴 Skotská blended whisky",
-      "de": "🏴 Blended Scotch",
-      "uk": "🏴 Шотландський бленд"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended Scotch",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Skotská blended whisky",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended Scotch",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландський бленд"
      },
      "group": {
       "en": "🥃 Whiskey &amp; Brandy",
@@ -2658,10 +2658,10 @@
      "name": "Monkey Shoulder",
      "price": "150",
      "desc": {
-      "en": "🐵 Blended malt Scotch",
-      "cz": "🐵 Skotská blended malt",
-      "de": "🐵 Blended Malt Scotch",
-      "uk": "🐵 Шотландський blended malt"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended malt Scotch",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Skotská blended malt",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Blended Malt Scotch",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландський blended malt"
      },
      "group": {
       "en": "🥃 Whiskey &amp; Brandy",
@@ -2690,10 +2690,10 @@
      "name": "Black Label",
      "price": "160",
      "desc": {
-      "en": "🖤 Johnnie Walker 12 y.o. Scotch",
-      "cz": "🖤 Johnnie Walker 12 let",
-      "de": "🖤 Johnnie Walker 12 Jahre",
-      "uk": "🖤 Johnnie Walker 12 років"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker 12 y.o. Scotch",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker 12 let",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker 12 Jahre",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Johnnie Walker 12 років"
      },
      "group": {
       "en": "🥃 Whiskey &amp; Brandy",
@@ -2722,10 +2722,10 @@
      "name": "Chivas 12",
      "price": "175",
      "desc": {
-      "en": "👑 12-year-old Scotch",
-      "cz": "👑 Skotská whisky 12 let",
-      "de": "👑 12 Jahre alter Scotch",
-      "uk": "👑 Шотландський віскі 12 років"
+      "en": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 12-year-old Scotch",
+      "cz": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Skotská whisky 12 let",
+      "de": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 12 Jahre alter Scotch",
+      "uk": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландський віскі 12 років"
      },
      "group": {
       "en": "🥃 Whiskey &amp; Brandy",
@@ -2738,10 +2738,10 @@
      "name": "Božkov Mint Liqueur",
      "price": "95",
      "desc": {
-      "en": "🌱 Czech mint liqueur",
-      "cz": "🌱 Český mátový likér",
-      "de": "🌱 Tschechischer Minzlikör",
-      "uk": "🌱 Чеський м’ятний лікер"
+      "en": "🇨🇿 Czech mint liqueur",
+      "cz": "🇨🇿 Český mátový likér",
+      "de": "🇨🇿 Tschechischer Minzlikör",
+      "uk": "🇨🇿 Чеський м’ятний лікер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2754,10 +2754,10 @@
      "name": "Limoncello",
      "price": "95",
      "desc": {
-      "en": "🍋 Italian lemon liqueur",
-      "cz": "🍋 Italský citronový likér",
-      "de": "🍋 Italienischer Zitronenlikör",
-      "uk": "🍋 Італійський лимонний лікер"
+      "en": "🇮🇹 Italian lemon liqueur",
+      "cz": "🇮🇹 Italský citronový likér",
+      "de": "🇮🇹 Italienischer Zitronenlikör",
+      "uk": "🇮🇹 Італійський лимонний лікер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2770,10 +2770,10 @@
      "name": "Amaretto Disaronno",
      "price": "105",
      "desc": {
-      "en": "🌰 Italian almond liqueur",
-      "cz": "🌰 Italský mandlový likér",
-      "de": "🌰 Italienischer Mandellikör",
-      "uk": "🌰 Італійський мигдальний лікер"
+      "en": "🇮🇹 Italian almond liqueur",
+      "cz": "🇮🇹 Italský mandlový likér",
+      "de": "🇮🇹 Italienischer Mandellikör",
+      "uk": "🇮🇹 Італійський мигдальний лікер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2786,10 +2786,10 @@
      "name": "Malibu",
      "price": "105",
      "desc": {
-      "en": "🥥 Coconut rum liqueur",
-      "cz": "🥥 Kokosový likér s rumem",
-      "de": "🥥 Kokos-Rum-Likör",
-      "uk": "🥥 Кокосовий лікер на ромі"
+      "en": "🇧🇧 Coconut rum liqueur",
+      "cz": "🇧🇧 Kokosový likér s rumem",
+      "de": "🇧🇧 Kokos-Rum-Likör",
+      "uk": "🇧🇧 Кокосовий лікер на ромі"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2802,10 +2802,10 @@
      "name": "Kahlua",
      "price": "105",
      "desc": {
-      "en": "☕ Coffee liqueur",
-      "cz": "☕ Kávový likér",
-      "de": "☕ Kaffeelikör",
-      "uk": "☕ Кавовий лікер"
+      "en": "🇲🇽 Coffee liqueur",
+      "cz": "🇲🇽 Kávový likér",
+      "de": "🇲🇽 Kaffeelikör",
+      "uk": "🇲🇽 Кавовий лікер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2818,10 +2818,10 @@
      "name": "Campari",
      "price": "105",
      "desc": {
-      "en": "🍊 Italian bitter",
-      "cz": "🍊 Italský bitter",
-      "de": "🍊 Italienischer Bitter",
-      "uk": "🍊 Італійський біттер"
+      "en": "🇮🇹 Italian bitter",
+      "cz": "🇮🇹 Italský bitter",
+      "de": "🇮🇹 Italienischer Bitter",
+      "uk": "🇮🇹 Італійський біттер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2834,10 +2834,10 @@
      "name": "Fernet",
      "price": "105",
      "desc": {
-      "en": "🌿 Czech herbal bitter",
-      "cz": "🌿 Český bylinný bitter",
-      "de": "🌿 Tschechischer Kräuterbitter",
-      "uk": "🌿 Чеський трав’яний біттер"
+      "en": "🇨🇿 Czech herbal bitter",
+      "cz": "🇨🇿 Český bylinný bitter",
+      "de": "🇨🇿 Tschechischer Kräuterbitter",
+      "uk": "🇨🇿 Чеський трав’яний біттер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2850,10 +2850,10 @@
      "name": "Sambuca",
      "price": "110",
      "desc": {
-      "en": "🔥 Anise liqueur, served flaming",
-      "cz": "🔥 Anýzový likér, podáváme hořící",
-      "de": "🔥 Anislikör, brennend serviert",
-      "uk": "🔥 Анісовий лікер, подаємо палаючим"
+      "en": "🇮🇹 Anise liqueur, served flaming",
+      "cz": "🇮🇹 Anýzový likér, podáváme hořící",
+      "de": "🇮🇹 Anislikör, brennend serviert",
+      "uk": "🇮🇹 Анісовий лікер, подаємо палаючим"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2866,10 +2866,10 @@
      "name": "Baileys",
      "price": "115",
      "desc": {
-      "en": "🥛 Irish cream",
-      "cz": "🥛 Irský krémový likér",
-      "de": "🥛 Irish Cream",
-      "uk": "🥛 Ірландський вершковий лікер"
+      "en": "🇮🇪 Irish cream",
+      "cz": "🇮🇪 Irský krémový likér",
+      "de": "🇮🇪 Irish Cream",
+      "uk": "🇮🇪 Ірландський вершковий лікер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2899,10 +2899,10 @@
      "name": "Jägermeister",
      "price": "125",
      "desc": {
-      "en": "🦌 Original, Orange",
-      "cz": "🦌 Original, Orange",
-      "de": "🦌 Original, Orange",
-      "uk": "🦌 Original, Orange"
+      "en": "🇩🇪 Original, Orange",
+      "cz": "🇩🇪 Original, Orange",
+      "de": "🇩🇪 Original, Orange",
+      "uk": "🇩🇪 Original, Orange"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2915,10 +2915,10 @@
      "name": "Tatratea",
      "price": "135",
      "desc": {
-      "en": "🏔️ Slovak tea liqueur",
-      "cz": "🏔️ Slovenský čajový likér",
-      "de": "🏔️ Slowakischer Teelikör",
-      "uk": "🏔️ Словацький чайний лікер"
+      "en": "🇸🇰 Slovak tea liqueur",
+      "cz": "🇸🇰 Slovenský čajový likér",
+      "de": "🇸🇰 Slowakischer Teelikör",
+      "uk": "🇸🇰 Словацький чайний лікер"
      },
      "group": {
       "en": "🍬 Liqueurs",
@@ -2931,10 +2931,10 @@
      "name": "Martini",
      "price": "95",
      "desc": {
-      "en": "🍸 Bianco, Dry, Rosso, Fiero",
-      "cz": "🍸 Bianco, Dry, Rosso, Fiero",
-      "de": "🍸 Bianco, Dry, Rosso, Fiero",
-      "uk": "🍸 Bianco, Dry, Rosso, Fiero"
+      "en": "🇮🇹 Bianco, Dry, Rosso, Fiero",
+      "cz": "🇮🇹 Bianco, Dry, Rosso, Fiero",
+      "de": "🇮🇹 Bianco, Dry, Rosso, Fiero",
+      "uk": "🇮🇹 Bianco, Dry, Rosso, Fiero"
      },
      "group": {
       "en": "🍸 Vermouth · 0.1 l",
@@ -2961,10 +2961,10 @@
      "name": "Snežka IPA 0.5",
      "price": "95",
      "desc": {
-      "en": "🏔️ Czech craft IPA",
-      "cz": "🏔️ Český craft IPA",
-      "de": "🏔️ Tschechisches Craft-IPA",
-      "uk": "🏔️ Чеське крафтове IPA"
+      "en": "🇨🇿 Czech craft IPA",
+      "cz": "🇨🇿 Český craft IPA",
+      "de": "🇨🇿 Tschechisches Craft-IPA",
+      "uk": "🇨🇿 Чеське крафтове IPA"
      },
      "allergens": "1"
     },
@@ -2972,10 +2972,10 @@
      "name": "Kozel 0.5 · 10° / 11° / Dark",
      "price": "85",
      "desc": {
-      "en": "🐐 Czech lager: 10° or 11° pale, or dark",
-      "cz": "🐐 Český ležák: světlá 10° nebo 11°, nebo černé",
-      "de": "🐐 Tschechisches Lager: hell 10° oder 11°, oder dunkel",
-      "uk": "🐐 Чеський лагер: світле 10° або 11°, або темне"
+      "en": "🇨🇿 Czech lager: 10° or 11° pale, or dark",
+      "cz": "🇨🇿 Český ležák: světlá 10° nebo 11°, nebo černé",
+      "de": "🇨🇿 Tschechisches Lager: hell 10° oder 11°, oder dunkel",
+      "uk": "🇨🇿 Чеський лагер: світле 10° або 11°, або темне"
      },
      "allergens": "1"
     },
@@ -3016,10 +3016,10 @@
      "name": "Blue Moon 0.33",
      "price": "125",
      "desc": {
-      "en": "🌙 Unfiltered wheat beer",
-      "cz": "🌙 Nefiltrované pšeničné pivo",
-      "de": "🌙 Unfiltriertes Weizenbier",
-      "uk": "🌙 Нефільтроване пшеничне пиво"
+      "en": "🇺🇸 Unfiltered wheat beer",
+      "cz": "🇺🇸 Nefiltrované pšeničné pivo",
+      "de": "🇺🇸 Unfiltriertes Weizenbier",
+      "uk": "🇺🇸 Нефільтроване пшеничне пиво"
      },
      "allergens": "1"
     },
