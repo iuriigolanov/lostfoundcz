@@ -2154,7 +2154,13 @@
       "de": "🍫 Stroh, Pralinen",
       "uk": "🍫 Stroh, шоколад"
      },
-     "scale": "S"
+     "scale": "S",
+     "note": {
+      "en": "Our flaming showstopper 🔥",
+      "cz": "Naše hořící show 🔥",
+      "de": "Unsere flammende Show 🔥",
+      "uk": "Наше вогняне шоу 🔥"
+     }
     },
     {
      "name": "Chupito 1+1",
