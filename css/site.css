@@ -1025,11 +1025,8 @@ body.xmas header{padding-top:24px}
 body.xmas .hero-qr{overflow:hidden}
 body.xmas .hero-qr>*{position:relative;z-index:2}
 @media(max-width:640px){body.xmas .hero-holiday{color:#ffe3ae;background:linear-gradient(90deg,rgba(160,24,42,.55),rgba(10,80,46,.55));border:1px solid rgba(255,209,102,.65);border-radius:999px;padding:8px 16px;text-shadow:0 0 14px rgba(255,180,84,.45);box-shadow:0 0 22px rgba(61,220,151,.22)}
-#xmas-snow{position:fixed;inset:0;width:100vw;height:100dvh;z-index:1;pointer-events:none}
-/* snow sits above page background but behind content */
-body.xmas main,body.xmas footer{position:relative;z-index:2}
-.xm-over .xmas-lights{display:none}
-@media (prefers-reduced-motion:reduce){
+#xmas-snow{position:fixed;inset:0;z-index:40;pointer-events:none}
+.xm-over .xmas-lights,.xm-over @media (prefers-reduced-motion:reduce){
   .xmas-lights i{animation:none}
   #xmas-snow{display:none}
 }
