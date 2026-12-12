@@ -940,3 +940,73 @@ a.feat:hover{border-color:var(--cyan,#3fc5f0);box-shadow:0 0 14px rgba(0,200,224
 .mi-group{font-size:24px}
 .mi{padding:12px 0}
 #cat-spirits .mi,#cat-beer .mi{padding:9px 0}
+
+/* site-fixes-dec2026: hero info, sticky CTA, reviews, menu readability */
+.hero-info{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-top:14px;font-size:14px;color:var(--ink)}
+.hero-holiday{margin-top:8px;text-align:center;font-size:14px;font-weight:600;color:#ffd36b}
+.hero-contact{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.hero-contact a{padding:10px 16px;border-radius:999px;border:1px solid rgba(0,200,224,.55);color:var(--ink);text-decoration:none;font-weight:600;background:rgba(0,200,224,.07)}
+.hq-reserve{background:linear-gradient(90deg,rgba(224,48,192,.22),rgba(0,200,224,.14));border:1px solid rgba(224,48,192,.6)}
+.full-menu-link{text-align:center;margin:10px 0 14px;font-weight:700}
+.reviews-grid.reviews-collapsed .review:nth-child(n+4){display:none}
+.reviews-toggle{cursor:pointer;background:none;font:inherit}
+.menu-nav{flex-wrap:wrap;overflow-x:visible}
+.mi-desc{color:#c6cbd8;font-size:13.5px}
+.mi-allerg{color:#c6cbd8;font-size:12.5px}
+.mi-note{font-size:13.5px}
+.lf-str{font-size:1em}
+.allergen-legend summary,.lf-legend{color:#c6cbd8;font-size:13.5px}
+@media(max-width:860px){.sticky-cta .sc-call{color:var(--ink);border:1px solid rgba(0,200,224,.5);background:rgba(0,200,224,.06)}
+.sticky-cta .sc-wa{color:#06280f;background:#25d366}.sticky-cta a{font-size:13px;padding:12px 4px}}
+
+
+/* Dec 2026 v3: calmer UI fonts, FAQ sections, mobile = guests already here, menu first */
+/* Bebas Neue stays for logo/headings/prices/neon titles; UI text switches to Inter */
+.hq-btn b,.faq-item summary,.cat-summary,.cat-title,.m-tile b,.m-mini b,.ev-acc summary,.badge b,.why-card h3,.faq-group{
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-weight:600;letter-spacing:.01em}
+.hq-btn b{font-size:22px;line-height:1.1}
+.cat-summary,.cat-title{font-size:19px!important;line-height:1.2}
+.m-tile b,.m-mini b{font-size:14.5px;line-height:1.15}
+.ev-acc summary{font-size:17px;line-height:1.3}
+.badge b{font-size:18px;line-height:1.2}
+.why-card h3{font-size:18px;line-height:1.3}
+.faq-item summary::after{font-family:Inter,system-ui,sans-serif;font-size:22px}
+/* FAQ: compact, grouped in sections */
+.faq-list{gap:8px}
+.faq-group{margin:20px 0 2px;font-size:14px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--cyan)}
+.faq-group:first-child{margin-top:0}
+.faq-item summary{padding:14px 48px 14px 18px;font-size:15.5px;line-height:1.35}
+.faq-a{padding:12px 18px 16px;font-size:14.5px;line-height:1.65}
+.mi-desc{font-size:15px;line-height:1.45;color:#c6cbd8}
+/* "Already here?" line: mobile only */
+.mobile-here{display:none}
+@media(max-width:860px){
+  /* hero: menu dominant, reachable in first screen */
+  .hero-qr{padding:16px 14px 18px!important;gap:10px}
+  .hq-logo{max-width:80vw}
+  .hq-eyebrow{font-size:12px}
+  .hq-actions{grid-template-columns:1fr;width:100%}
+  .hq-menu{min-height:84px;padding:18px}
+  .hq-menu b{font-size:26px}
+  .hq-reserve{min-height:54px;padding:10px 16px;opacity:.94}
+  .hq-reserve b{font-size:18px}
+  .hero-info{margin-top:4px;font-size:12.5px}
+  .hero-holiday{margin-top:2px;font-size:12.5px}
+  .hero-contact{margin-top:4px}
+  .hero-contact a{padding:9px 18px}
+  .hq-rating{display:none}
+  /* guests already here: no marketing blocks */
+  .badges,#inside{display:none!important}
+  /* electronic menu first */
+  .mobile-here{display:block;text-align:center;margin:0 0 6px;font-size:17px;font-weight:700;color:var(--ink)}
+  #menu{padding-top:18px}
+  #menu .sec-head{margin-bottom:10px}
+  .m-search input{min-height:52px;font-size:16px}
+  .m-tile{min-height:92px}
+  .menu-nav a{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px}
+  /* sticky: Menu big, then WhatsApp, Reserve smaller */
+  .sticky-cta .sc-menu{flex:1.7;color:#06060a;background:linear-gradient(90deg,var(--violet),var(--cyan));font-size:16px;padding:15px 6px}
+  .sticky-cta .sc-wa{flex:1;color:#06280f;background:#25d366}
+  .sticky-cta .sc-reserve{flex:1;color:var(--ink);background:rgba(255,255,255,.04);border:1px solid rgba(224,48,192,.55);font-size:12.5px}
+}
