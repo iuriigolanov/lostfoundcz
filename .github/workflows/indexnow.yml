@@ -1,0 +1,87 @@
+name: IndexNow ping
+
+# Notify Bing / Seznam (and other IndexNow participants) about the site's
+# URLs after every publish to main, so changed pages are recrawled sooner.
+# A failed ping must never fail the deploy — the step is continue-on-error
+# and the script itself exits 0 after logging any problem.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Submit sitemap URLs to IndexNow
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import glob
+          import json
+          import re
+          import sys
+          import urllib.error
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          HOST = "lostfoundcz.com"
+
+          # The key lives in the key file at the repo root; its file name
+          # (without .txt) and its content are the same key string.
+          key_files = [f for f in glob.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}\.txt", f)]
+          if len(key_files) != 1:
+              print(f"::warning::Expected exactly one IndexNow key file, found {key_files}; skipping ping.")
+              sys.exit(0)
+          key_file = key_files[0]
+          key = open(key_file, encoding="utf-8").read().strip()
+          if key != key_file[:-4]:
+              print("::warning::Key file content does not match its name; skipping ping.")
+              sys.exit(0)
+
+          # Collect page URLs from sitemap.xml (<loc> entries only).
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          try:
+              root = ET.parse("sitemap.xml").getroot()
+              urls = [el.text.strip() for el in root.findall(".//sm:url/sm:loc", ns) if el.text]
+          except Exception as e:
+              print(f"::warning::Could not parse sitemap.xml ({e}); skipping ping.")
+              sys.exit(0)
+          urls = [u for u in urls if u.startswith(f"https://{HOST}/")]
+          if not urls:
+              print("::warning::No URLs found in sitemap.xml; skipping ping.")
+              sys.exit(0)
+
+          payload = {
+              "host": HOST,
+              "key": key,
+              "keyLocation": f"https://{HOST}/{key_file}",
+              "urlList": urls,
+          }
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  print(f"IndexNow: submitted {len(urls)} URLs, HTTP {resp.status}")
+          except urllib.error.HTTPError as e:
+              body = e.read().decode("utf-8", "replace")[:500]
+              print(f"::warning::IndexNow returned HTTP {e.code}: {body}")
+          except Exception as e:
+              print(f"::warning::IndexNow ping failed: {e}")
+          # Never fail the workflow because of the ping.
+          sys.exit(0)
+          PY
