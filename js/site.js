@@ -47,7 +47,9 @@ document.addEventListener('click', function(e){
 /* open-now status (v1.29). Hours: Su-Tu 18-00, We-Th 17-01, Fr-Sa 17-03 (Europe/Prague) */
 (function(){try{
 var el=document.getElementById('scStatus');if(!el)return;
-var H={0:[18,24],1:[18,24],2:[18,24],3:[17,25],4:[17,25],5:[17,27],6:[17,27]};
+var HB={0:[18,24],1:[18,24],2:[18,24],3:[17,25],4:[17,25],5:[17,27],6:[17,27]};var H=HB;
+/* holiday hours 17-31 Dec 2026: open 1h earlier (Prague date) */
+function holH(){try{var q=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());return (q>='2026-12-17'&&q<='2026-12-31')?{0:[17,24],1:[17,24],2:[17,24],3:[16,25],4:[16,25],5:[16,27],6:[16,27]}:null;}catch(e){return null;}}
 var L=(document.documentElement.lang||'en').slice(0,2);
 var T={en:{o:'Open now · till ',s:'Closing soon · till ',c:'Closed · opens ',t:'today ',m:'tomorrow '},
 cs:{o:'Otevřeno · do ',s:'Brzy zavíráme · do ',c:'Zavřeno · otevíráme ',t:'dnes v ',m:'zítra v '},
@@ -60,6 +62,7 @@ function upd(){
  var g={};p.forEach(function(x){g[x.type]=x.value;});
  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g.weekday),t=(+g.hour%24)+(+g.minute)/60;
  var y=(d+6)%7,cls,txt,cl=null;
+ H=holH()||HB; /* during 17-31 Dec all shifts open 1h earlier; after-midnight tail on 1 Jan keeps normal close, opening side unaffected */
  if(t<H[y][1]-24){cl=H[y][1];}            /* after midnight, still yesterday's shift */
  else if(t>=H[d][0]){cl=H[d][1];}
  if(cl!==null){var left=(cl>=24&&t<H[d][0]?cl-24:cl)-t;cls=left<=1?'soon':'open';txt=(left<=1?T.s:T.o)+hh(cl);}
@@ -182,3 +185,10 @@ upd();setInterval(upd,60000);
   cats.forEach(function(c){c.hidden=false;c.open=(c.id==='cat-signature');});
   setActive(0);
 })();
+
+/* holiday hours block: visible only 12-31 Dec 2026 (Europe/Prague) */
+(function(){try{
+var el=document.querySelector('.holiday-hours');if(!el)return;
+var q=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+if(q>='2026-12-12'&&q<='2026-12-31')el.classList.add('on');
+}catch(e){}})();

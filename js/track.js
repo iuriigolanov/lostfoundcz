@@ -108,28 +108,71 @@
 })();
 
 
-/* Christmas snow — homepages only (body.xmas), respects reduced motion */
+/* Christmas snow — homepages only (body.xmas), crystalline flakes,
+   respects reduced motion, pauses when tab hidden, off after 2027-01-01 (xm-over) */
 (function(){
   if(!document.body||!document.body.classList.contains('xmas'))return;
   if(document.documentElement.classList.contains('xm-over'))return;
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var c=document.createElement('canvas');c.id='xmas-snow';c.setAttribute('aria-hidden','true');
   document.body.appendChild(c);
-  var x=c.getContext('2d'),W,H,flakes=[],N=Math.min(110,Math.max(70,Math.floor(window.innerWidth/11)||90));
+  var x=c.getContext('2d'),W=0,H=0,flakes=[],N=70,running=true,raf=0,last=0;
   function size(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
-  size();window.addEventListener('resize',size);
-  for(var i=0;i<N;i++)flakes.push({x:Math.random()*2000,y:Math.random()*1200,r:1.5+Math.random()*2.5,o:.5+Math.random()*.45,s:.4+Math.random()*.9,ph:Math.random()*6.28,sw:.3+Math.random()*.8});
-  var t=0,running=true;
-  document.addEventListener('visibilitychange',function(){running=!document.hidden;if(running)requestAnimationFrame(draw);});
-  function draw(){
-    if(!running)return;
-    t+=.008;x.clearRect(0,0,W,H);x.shadowColor='rgba(255,255,255,.8)';x.shadowBlur=4;
-    for(var i=0;i<flakes.length;i++){var f=flakes[i];
-      f.y+=f.s;f.x+=Math.sin(t*2+f.ph)*f.sw*.3;
-      if(f.y>H+4){f.y=-4;f.x=Math.random()*W;}
-      if(f.x>W+4)f.x=-4; if(f.x<-4)f.x=W+4;
-      x.fillStyle='rgba(255,255,255,'+f.o+')';x.beginPath();x.arc(f.x% (W+8),f.y,f.r,0,6.283);x.fill();}
-    requestAnimationFrame(draw);
+  size();
+  var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(size,150);});
+  function spawn(top){
+    var r=3+Math.random()*5; /* radius 3-8px => flake 6-16px across */
+    return {x:Math.random()*W,y:top?-20:Math.random()*H,r:r,
+      o:.45+Math.random()*.5,               /* opacity */
+      vy:.35+r*.09+Math.random()*.35,       /* fall speed, bigger = faster */
+      ph:Math.random()*6.283,               /* sway phase */
+      sw:.4+Math.random()*.9,               /* sway amplitude */
+      rot:Math.random()*6.283,              /* rotation */
+      vr:(Math.random()-.5)*.012};          /* rotation speed */
   }
-  requestAnimationFrame(draw);
+  for(var i=0;i<N;i++)flakes.push(spawn(false));
+  /* one 6-arm crystalline flake: main arms, side branches, centre dot */
+  function flake(f){
+    x.save();x.translate(f.x,f.y);x.rotate(f.rot);
+    x.strokeStyle='rgba(255,255,255,'+f.o+')';
+    x.lineWidth=Math.max(.7,f.r*.16);x.lineCap='round';
+    x.shadowColor='rgba(255,255,255,.55)';x.shadowBlur=3;
+    x.beginPath();
+    for(var a=0;a<6;a++){
+      var ang=a*Math.PI/3,dx=Math.cos(ang),dy=Math.sin(ang);
+      x.moveTo(0,0);x.lineTo(dx*f.r,dy*f.r);
+      /* two pairs of side branches along each arm */
+      for(var b=0;b<2;b++){
+        var d=f.r*(.45+b*.3),bl=f.r*(.42-b*.14),bx=dx*d,by=dy*d;
+        for(var sgn=-1;sgn<=1;sgn+=2){
+          var ba=ang+sgn*.7;
+          x.moveTo(bx,by);x.lineTo(bx+Math.cos(ba)*bl,by+Math.sin(ba)*bl);
+        }
+      }
+    }
+    x.stroke();
+    x.fillStyle='rgba(255,255,255,'+f.o+')';
+    x.beginPath();x.arc(0,0,Math.max(.8,f.r*.14),0,6.283);x.fill();
+    x.restore();
+  }
+  function draw(ts){
+    if(!running)return;
+    var dt=Math.min(50,ts-(last||ts));last=ts;
+    x.clearRect(0,0,W,H);
+    for(var i=0;i<flakes.length;i++){var f=flakes[i];
+      f.ph+=.008*dt/16.7;
+      f.y+=f.vy*dt/16.7;
+      f.x+=Math.sin(f.ph)*f.sw*.35*dt/16.7;
+      f.rot+=f.vr*dt/16.7;
+      if(f.y>H+20){flakes[i]=spawn(true);continue;}
+      if(f.x>W+20)f.x=-20; else if(f.x<-20)f.x=W+20;
+      flake(f);
+    }
+    raf=requestAnimationFrame(draw);
+  }
+  document.addEventListener('visibilitychange',function(){
+    running=!document.hidden;last=0;
+    if(running)raf=requestAnimationFrame(draw);else cancelAnimationFrame(raf);
+  });
+  raf=requestAnimationFrame(draw);
 })();
