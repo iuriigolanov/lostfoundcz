@@ -13,7 +13,7 @@ Regenerated in each menu page (between <!-- menu:...:start/end --> markers):
   * every category list (names, 💪 strength, allergens, prices, ingredients, notes);
     seasonal categories (hw-only) keep their auto-hide class
   * FAQ + FAQPage JSON-LD (prices/counts computed from the menu)
-  * Menu JSON-LD, lead/meta counts ("60 cocktails from 165 Kč")
+  * Menu JSON-LD, lead/meta counts ("60 cocktails from 160 Kč")
 Idempotent: running it twice gives the same file.
 """
 import re, json, html, os
@@ -272,7 +272,12 @@ def sync(L):
         for i in c['items']:
             d = {"@type": "MenuItem", "name": txt(i['name']), "description": txt(i['desc'])}
             if i['price']:
-                d["offers"] = {"@type": "Offer", "price": txt(i['price']), "priceCurrency": "CZK"}
+                _m = re.fullmatch(r'\s*([0-9]+)\s*/\s*([0-9]+)\s*', txt(i['price']))
+                if _m:  # variant price "175 / 195" -> PriceSpecification range
+                    d["offers"] = {"@type": "Offer", "priceSpecification": {"@type": "PriceSpecification",
+                                   "minPrice": _m.group(1), "maxPrice": _m.group(2), "priceCurrency": "CZK"}}
+                else:
+                    d["offers"] = {"@type": "Offer", "price": txt(i['price']), "priceCurrency": "CZK"}
             its.append(d)
         secs.append({"@type": "MenuSection", "name": re.sub(r'^[^\w]+', '', txt(c['title'])), "hasMenuItem": its})
     menu_ld = json.dumps({"@context": "https://schema.org", "@type": "Menu", "name": "Lost & Found Bar Prague — Menu",

@@ -67,6 +67,15 @@ def build_accordion(data,lang):
         out[c['id']]=html_
     return out
 
+def offer(price):
+    # "175 / 195" style variant prices are not a valid Offer.price;
+    # express them as a PriceSpecification range instead.
+    m = re.fullmatch(r'\s*([0-9]+)\s*/\s*([0-9]+)\s*', str(price or ''))
+    if m:
+        return {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification",
+                "minPrice":m.group(1),"maxPrice":m.group(2),"priceCurrency":"CZK"}}
+    return {"@type":"Offer","price":price,"priceCurrency":"CZK"}
+
 def build_jsonld(data):
     secs=[]
     for c in data['categories']:
@@ -77,7 +86,7 @@ def build_jsonld(data):
                 price=re.sub(r'[^0-9]','',c['flat'])  # hookah flat -> number
             mis.append({"@type":"MenuItem","name":esc_plain(it['name']),
                         "description":esc_plain(it['desc']['en']),
-                        "offers":{"@type":"Offer","price":price,"priceCurrency":"CZK"}})
+                        "offers":offer(price)})
         secs.append({"@type":"MenuSection","name":esc_plain(c['name']['en']),"hasMenuItem":mis})
     menu={"@context":"https://schema.org","@type":"Menu","name":"Lost & Found Bar Prague — Full Menu",
           "inLanguage":"en","hasMenuSection":secs,"url":"https://lostfoundcz.com/#menu"}
