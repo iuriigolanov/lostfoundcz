@@ -220,12 +220,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lostfoundcz.com/halloween/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://lostfoundcz.com/catering-calculator/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -263,5 +257,59 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lostfoundcz.com/de/hookah/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://lostfoundcz.com/ua/hookah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/hookah/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/private-events/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/private-events/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/private-events/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/private-events/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/cs/private-events/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/private-events/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/private-events/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/private-events/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/new-years-eve/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/new-years-eve/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/new-years-eve/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/new-years-eve/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/cs/new-years-eve/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/new-years-eve/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/new-years-eve/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/new-years-eve/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/group-dinner/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/group-dinner/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/group-dinner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/group-dinner/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/cs/group-dinner/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/group-dinner/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/group-dinner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/group-dinner/"/>
   </url>
 </urlset>
