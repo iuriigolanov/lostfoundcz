@@ -115,16 +115,19 @@
   if(document.documentElement.classList.contains('xm-over'))return;
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var c=document.createElement('canvas');c.id='xmas-snow';c.setAttribute('aria-hidden','true');
+  /* inline styles: canvas must stay viewport-fixed even if site.css is cached old
+     (otherwise it sits in flow at the end of the page on desktop) */
+  c.style.cssText='position:fixed;inset:0;width:100vw;height:100dvh;z-index:1;pointer-events:none';
   document.body.appendChild(c);
-  var x=c.getContext('2d'),W=0,H=0,flakes=[],N=70,running=true,raf=0,last=0;
+  var x=c.getContext('2d'),W=0,H=0,flakes=[],N=45,running=true,raf=0,last=0;
   function size(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
   size();
   var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(size,150);});
   function spawn(top){
-    var r=3+Math.random()*5; /* radius 3-8px => flake 6-16px across */
+    var r=2.5+Math.random()*3.5; /* radius 2.5-6px => flake 5-12px across */
     return {x:Math.random()*W,y:top?-20:Math.random()*H,r:r,
-      o:.45+Math.random()*.5,               /* opacity */
-      vy:.35+r*.09+Math.random()*.35,       /* fall speed, bigger = faster */
+      o:.18+Math.random()*.27,               /* opacity */
+      vy:.22+r*.06+Math.random()*.22,       /* fall speed, bigger = faster */
       ph:Math.random()*6.283,               /* sway phase */
       sw:.4+Math.random()*.9,               /* sway amplitude */
       rot:Math.random()*6.283,              /* rotation */
@@ -136,7 +139,7 @@
     x.save();x.translate(f.x,f.y);x.rotate(f.rot);
     x.strokeStyle='rgba(255,255,255,'+f.o+')';
     x.lineWidth=Math.max(.7,f.r*.16);x.lineCap='round';
-    x.shadowColor='rgba(255,255,255,.55)';x.shadowBlur=3;
+    x.shadowColor='rgba(255,255,255,.5)';x.shadowBlur=6; /* soft/blurred, easy on reading */
     x.beginPath();
     for(var a=0;a<6;a++){
       var ang=a*Math.PI/3,dx=Math.cos(ang),dy=Math.sin(ang);
@@ -159,6 +162,7 @@
     if(!running)return;
     var dt=Math.min(50,ts-(last||ts));last=ts;
     x.clearRect(0,0,W,H);
+    if('filter' in x)x.filter='blur(1.5px)';
     for(var i=0;i<flakes.length;i++){var f=flakes[i];
       f.ph+=.008*dt/16.7;
       f.y+=f.vy*dt/16.7;
