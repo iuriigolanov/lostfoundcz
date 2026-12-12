@@ -1060,3 +1060,32 @@ footer,.site-footer{font-size:13.5px;line-height:1.7}
 .hq-rating .grp-num{font-size:30px}
 .hq-rating .grp-count{font-size:13px;font-weight:600;color:var(--ink);letter-spacing:.01em}
 @media(max-width:860px){.hq-rating{display:inline-flex!important;margin:10px auto 2px;padding:8px 16px 8px 12px}.hq-rating .grp-num{font-size:26px}.hq-rating .grp-count{font-size:12px}}
+
+
+/* Dec 2026 owner fixes: purple Reserve, event cards, holiday hours */
+/* Reserve = solid violet primary CTA (hero, sticky, nav) */
+.hq-reserve{background:linear-gradient(90deg,var(--violet),var(--magenta));color:#fff;border:1px solid rgba(255,255,255,.25);box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 8px 30px rgba(224,48,192,.5)}
+.hq-reserve b,.hq-reserve small{color:#fff}
+.hq-reserve small{opacity:.92}
+.hq-reserve:hover{box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 10px 38px rgba(224,48,192,.7)}
+.nav-cta:not(.nav-cta-menu){background:linear-gradient(90deg,var(--violet),var(--magenta));color:#fff!important;box-shadow:0 0 18px rgba(224,48,192,.5)}
+@media(max-width:860px){
+  .sticky-cta .sc-reserve{color:#fff;background:linear-gradient(90deg,var(--violet),var(--magenta));border:1px solid rgba(255,255,255,.25);box-shadow:0 4px 18px rgba(224,48,192,.55);font-weight:700}
+  .hq-reserve{opacity:1}
+}
+/* Events: 3 link cards under intro */
+.ev-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px auto 8px;max-width:980px;text-align:left}
+.ev-card{display:flex;flex-direction:column;gap:6px;padding:20px 20px 16px;border-radius:18px;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.03);border:1px solid rgba(200,85,181,.35);transition:transform .18s,box-shadow .25s,border-color .25s}
+.ev-card:hover,.ev-card:focus-visible{transform:translateY(-3px);border-color:rgba(224,48,192,.75);box-shadow:0 10px 32px rgba(224,48,192,.32)}
+.ev-card b{font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.ev-card span{font-size:14px;line-height:1.55;color:var(--muted)}
+.ev-card .ev-arrow{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:var(--magenta)}
+@media(max-width:760px){.ev-cards{grid-template-columns:1fr;max-width:520px}}
+/* Holiday hours block (JS shows 12-31 Dec 2026 only) */
+.holiday-hours{display:none;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,211,107,.55);background:linear-gradient(135deg,rgba(160,24,42,.28),rgba(10,80,46,.28));box-shadow:0 0 18px rgba(255,209,102,.15)}
+.holiday-hours.on{display:block}
+.holiday-hours .hh-title{font-weight:700;font-size:14px;color:#ffd36b;margin-bottom:6px}
+.holiday-hours .hours-row{display:flex;align-items:baseline;gap:8px;font-size:13.5px;padding:2px 0;white-space:nowrap}
+.holiday-hours .d{color:var(--ink);font-weight:600;min-width:70px}
+.holiday-hours .t{color:#ffe3ae;white-space:nowrap}
+.holiday-hours .hh-note{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.5}
