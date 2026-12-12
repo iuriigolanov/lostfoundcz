@@ -26,7 +26,7 @@
 <style>
 :root{--bg:#000;--ink:#f4eef6;--muted:#9aa0b5;--violet:#C855B5;--cyan:#00C8E0;--magenta:#E030C0;--line:rgba(200,85,181,.18);--card:rgba(255,255,255,.03)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:var(--cyan)}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line);padding:14px 0}
@@ -36,7 +36,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14px;margin-left:16px;opac
 nav a:hover,nav a[aria-current]{color:var(--magenta);opacity:1}
 .crumbs{font-size:13px;color:var(--muted);margin:22px 0 6px}
 .crumbs a{color:var(--muted)}
-h1,h2{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05}
+h1,h2{font-family:'Bebas Neue','Arial Narrow',sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05}
 h1{font-size:clamp(40px,8vw,64px);margin:6px 0 14px;text-shadow:0 0 24px rgba(224,48,192,.45)}
 h2{font-size:clamp(28px,5vw,38px);margin:40px 0 14px;color:var(--violet)}
 p{margin:0 0 14px;color:#ddd6e2}
@@ -73,6 +73,21 @@ footer a{color:var(--muted)}
   gtag('config', 'G-RN92YY342H');
 </script>
 <script defer src="/js/track.js?v=1"></script>
+<style id="lf-type">/* typography harmonization Dec 2026 */
+body{font-size:16px;line-height:1.65;letter-spacing:-.006em;text-rendering:optimizeLegibility}
+h1{letter-spacing:.015em;line-height:1.02}
+h2{letter-spacing:.02em;line-height:1.08}
+h3{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+p,li,dd{line-height:1.65}
+.lead{line-height:1.55;letter-spacing:-.01em}
+nav a{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.crumbs{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.facts li{font-size:13.5px;font-weight:500;letter-spacing:.01em}
+.btn{font-weight:600;letter-spacing:.02em}
+.faq dt{font-size:16px;letter-spacing:-.01em}
+footer{font-size:13px;line-height:1.7}
+strong,b{font-weight:600}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -83,7 +98,7 @@ footer a{color:var(--muted)}
   <div class="crumbs"><a href="/cs/">Lost &amp; Found</a> › Večeře pro skupiny</div>
   <h1>Večeře pro skupiny a catering v Praze</h1>
   <p class="lead">Většina barů vám skupinovou večeři objedná z rozvozu. My ji uvaříme. Lost &amp; Found Bar Prague má vlastní kuchyni a catering přímo v Žitné ulici, takže si skupina může nejdřív sednout k večeři a pak zůstat na koktejly, vodní dýmku a DJ — všechno na jednom místě, pět minut od Václavského náměstí.</p>
-  <ul class="facts"><li>🍽️ Vlastní kuchyně v podniku</li><li>👥 Skupiny až 80 hostů</li><li>🍕 Pizza a quesadilly po celý večer</li><li>🍸 Koktejly od 160 Kč</li><li>⭐ 4,9, 1 480+ recenzí</li><li>📍 Žitná 11, Praha 1</li></ul>
+  <ul class="facts"><li>🍽️ Vlastní kuchyně v podniku</li><li>👥 Skupiny až 80 hostů</li><li>🍕 Pizza a quesadilly po celý večer</li><li>🍸 Koktejly od 160 Kč</li><li>⭐ 4,9, 1 485+ recenzí</li><li>📍 Žitná 11, Praha 1</li></ul>
   <div class="btns top-cta"><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a><a class="btn btn-g" href="/catering-calculator/" target="_blank" rel="noopener">🧮 Kalkulačka akce</a><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Rezervovat stůl</a></div>
   <h2>Večeře pro skupiny na objednávku</h2>
   <p>Napište nám termín, kolik vás je, jakou večeři si představujete a případná dietní omezení — zorganizujeme ji předem a při vašem příchodu bude připravená. Dlouhá tabule v hlavním sále zhruba pro 25 hostů, nebo sklepní lounge s vlastním barem pro 50+. Po večeři se nikdo nemusí přesouvat: koktejly, vodní dýmka i hry už tam jsou.</p>
