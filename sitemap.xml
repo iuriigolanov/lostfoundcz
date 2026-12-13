@@ -450,4 +450,102 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/non-alcoholic/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/menu/non-alcoholic/"/>
   </url>
+  <url>
+    <loc>https://lostfoundcz.com/cocktail-bar-prague/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/cocktail-bar-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/koktejlovy-bar-praha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/cocktail-bar-prague/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/cs/koktejlovy-bar-praha/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/cocktail-bar-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/koktejlovy-bar-praha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/cocktail-bar-prague/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/hookah-lounge-prague/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah-lounge-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/shisha-bar-praha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/hookah-lounge-prague/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/cs/shisha-bar-praha/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah-lounge-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/shisha-bar-praha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/hookah-lounge-prague/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/guides/shisha-hookah-prague/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/shisha-hookah-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/guides/vodni-dymka-praha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/guides/shisha-hookah-prague/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/cs/guides/vodni-dymka-praha/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/shisha-hookah-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/guides/vodni-dymka-praha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/guides/shisha-hookah-prague/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/de/guides/best-cocktail-bars-prague-1/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lostfoundcz.com/de/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lostfoundcz.com/ua/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/ua/guides/best-cocktail-bars-prague-1/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lostfoundcz.com/de/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lostfoundcz.com/ua/guides/best-cocktail-bars-prague-1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/de/guides/new-years-eve-prague/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lostfoundcz.com/de/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lostfoundcz.com/ua/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
+  </url>
+  <url>
+    <loc>https://lostfoundcz.com/ua/guides/new-years-eve-prague/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://lostfoundcz.com/cs/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lostfoundcz.com/de/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lostfoundcz.com/ua/guides/new-years-eve-prague/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
+  </url>
 </urlset>
