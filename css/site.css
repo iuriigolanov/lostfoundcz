@@ -1122,3 +1122,14 @@ footer,.site-footer{font-size:13.5px;line-height:1.7}
   .xm-over body.xmas::after{display:none}
 }
 @media (prefers-reduced-motion:reduce){body.xmas::after{animation:none}}
+
+/* Dec 2026 opt: visible hero WhatsApp + sticky Reserve emphasis */
+.hero-contact{margin-top:14px}
+.hero-contact .hero-wa{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;background:#25d366;color:#06280f;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.45);border:1px solid rgba(255,255,255,.35)}
+.hero-contact .hero-wa:hover{filter:brightness(1.07)}
+@media(max-width:860px){
+  .sticky-cta a{min-height:48px;display:flex;align-items:center;justify-content:center}
+  .sticky-cta .sc-reserve{flex:1.35;font-size:14px;padding:14px 6px}
+  .sticky-cta .sc-menu{flex:1.35}
+  .sticky-cta .sc-wa{flex:1.1;font-size:13.5px}
+}
