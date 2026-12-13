@@ -108,16 +108,21 @@
 })();
 
 
-/* Christmas snow — homepages only (body.xmas), crystalline flakes,
-   respects reduced motion, pauses when tab hidden, off after 2027-01-01 (xm-over) */
+/* Christmas snow — homepages only (body.xmas), DESKTOP ONLY: mobile (<=860px
+   or coarse pointer on a small screen) gets no canvas at all (perf/readability).
+   Cheap desktop version: 35 flakes, no shadowBlur, DPR capped at 1.
+   Respects reduced motion, pauses when tab hidden, off after 2027-01-01 (xm-over) */
 (function(){
   if(!document.body||!document.body.classList.contains('xmas'))return;
   if(document.documentElement.classList.contains('xm-over'))return;
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(window.innerWidth<=860)return;
+  if(window.matchMedia&&(window.matchMedia('(max-width:860px)').matches||
+     (window.matchMedia('(pointer:coarse)').matches&&window.innerWidth<=1024)))return;
   var c=document.createElement('canvas');c.id='xmas-snow';c.setAttribute('aria-hidden','true');
   document.body.appendChild(c);
-  var x=c.getContext('2d'),W=0,H=0,flakes=[],N=70,running=true,raf=0,last=0;
-  function size(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
+  var x=c.getContext('2d'),W=0,H=0,flakes=[],N=35,running=true,raf=0,last=0;
+  function size(){var d=Math.min(1,window.devicePixelRatio||1);W=window.innerWidth;H=window.innerHeight;c.width=W*d;c.height=H*d;c.style.width=W+'px';c.style.height=H+'px';}
   size();
   var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(size,150);});
   function spawn(top){
@@ -136,7 +141,6 @@
     x.save();x.translate(f.x,f.y);x.rotate(f.rot);
     x.strokeStyle='rgba(255,255,255,'+f.o+')';
     x.lineWidth=Math.max(.7,f.r*.16);x.lineCap='round';
-    x.shadowColor='rgba(255,255,255,.55)';x.shadowBlur=3;
     x.beginPath();
     for(var a=0;a<6;a++){
       var ang=a*Math.PI/3,dx=Math.cos(ang),dy=Math.sin(ang);
