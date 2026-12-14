@@ -138,7 +138,17 @@ strong,b{font-weight:600}
     <fieldset class="nyc-opts" id="nyc-opts"></fieldset>
     <div class="nyc-row" id="nyc-trow" hidden style="margin-top:12px"><label for="nyc-t">Vstupenka</label><select id="nyc-t" onchange="nycRender()"><option value="presale">Předprodej do 28. 12. — 500 Kč</option><option value="door">Na místě do půlnoci — 650 Kč</option><option value="late">Po půlnoci — 400 Kč</option></select></div>
     <div class="nyc-res" aria-live="polite"><div id="nyc-c" style="color:var(--muted);font-size:14px"></div><div class="nyc-total" id="nyc-tot"></div><div id="nyc-pp" style="color:var(--muted);font-size:14px"></div><ul id="nyc-inc"></ul>
-      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Rezervace přes WhatsApp</a></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">Stoly na Silvestra rezervujeme <b>pouze přes WhatsApp</b>: pošlete nám zprávu se jménem a počtem hostů, potvrdíme stůl a pošleme údaje k záloze. Stůl držíme po připsání zálohy 50 %.</p></div>
+      <style>.nyf{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:14px}.nyf label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}.nyf input,.nyf select,.nyf textarea{background:#000;color:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:15px;font-family:inherit}.nyf textarea{min-height:70px}.nyf .full{grid-column:1/-1}.nyf .bad{border-color:#ff5c8a}</style>
+      <h3 style="margin:18px 0 0;font-size:18px">Poptávka rezervace</h3>
+      <form class="nyf" id="nyf" onsubmit="return false" novalidate>
+        <label>Jméno *<input id="nyf-name" autocomplete="name" required></label>
+        <label>Telefon (WhatsApp) *<input id="nyf-phone" type="tel" autocomplete="tel" required></label>
+        <label>E-mail<input id="nyf-email" type="email" autocomplete="email"></label>
+        <label>Čas příchodu<select id="nyf-arr"><option>20:00</option><option>21:00</option><option>22:00</option><option>23:00</option><option>později</option></select></label>
+        <label class="full">Příležitost nebo přání<textarea id="nyf-wish"></textarea></label>
+      </form>
+      <p id="nyf-err" style="display:none;color:#ff5c8a;font-size:14px;margin:8px 0 0">Vyplňte prosím jméno a telefon.</p>
+      <div class="btns" style="margin:14px 0 0"><button type="button" class="btn btn-p" style="border:0;cursor:pointer" onclick="nycSend('wa')">💬 Odeslat přes WhatsApp</button><button type="button" class="btn btn-g" style="background:none;cursor:pointer" onclick="nycSend('mail')">✉️ Odeslat e-mailem</button></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">Online rezervace na 31. 12. není možná. Pošlete poptávku přes WhatsApp nebo e-mail — potvrdíme stůl a pošleme údaje k záloze. Stůl držíme po připsání zálohy 50 %.</p></div>
   </div>
   <script>
   (function(){
@@ -160,7 +170,19 @@ strong,b{font-weight:600}
       var inc=r.w?T.incl[r.t]:r.duo?T.incl.duo:T.incl[lvl].slice();if(!r.w&&!r.duo&&r.e)inc=inc.concat([T.incl.extra]);
       document.getElementById('nyc-inc').innerHTML=inc.map(function(x){return '<li>✓ '+x+'</li>';}).join('');
       var line=T.msg+': '+n+' · '+txt+' · '+fm(r.total);
-      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line+'\nJméno: ');
+      window.nycLine=n+' · '+txt+' · '+fm(r.total);window.nycSum={g:n,p:txt,t:fm(r.total)};
+    };
+    window.nycSend=function(ch){
+      var v=function(id){return (document.getElementById(id).value||'').trim();};
+      var nm=v('nyf-name'),ph=v('nyf-phone');
+      document.getElementById('nyf-name').classList.toggle('bad',!nm);document.getElementById('nyf-phone').classList.toggle('bad',!ph);
+      document.getElementById('nyf-err').style.display=(nm&&ph)?'none':'block';
+      if(!nm||!ph)return;
+      var S=window.nycSum,F={'hd':'Silvestr 2026 — poptávka rezervace','lg':'Hostů','pk':'Balíček','tot':'Celkem','name':'Jméno','phone':'Telefon (WhatsApp)','email':'E-mail','arr':'Čas příchodu','wish':'Příležitost nebo přání'};
+      var msg=[F.hd,'',F.name+': '+nm,F.phone+': '+ph,F.email+': '+(v('nyf-email')||'-'),F.lg+': '+S.g,F.pk+': '+S.p,F.tot+': '+S.t,F.arr+': '+v('nyf-arr'),F.wish+': '+(v('nyf-wish')||'-')].join('\n');
+      if(typeof gtag==='function')gtag('event','nye_request',{channel:ch});
+      if(ch==='wa')window.open('https://wa.me/420724188537?text='+encodeURIComponent(msg),'_blank','noopener');
+      else location.href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent('Silvestr 2026 — poptávka'+' — '+nm)+'&body='+encodeURIComponent(msg);
     };
     nycRender();
   })();

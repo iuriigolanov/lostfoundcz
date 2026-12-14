@@ -138,7 +138,17 @@ strong,b{font-weight:600}
     <fieldset class="nyc-opts" id="nyc-opts"></fieldset>
     <div class="nyc-row" id="nyc-trow" hidden style="margin-top:12px"><label for="nyc-t">Ticket</label><select id="nyc-t" onchange="nycRender()"><option value="presale">Pre-sale until 28 Dec — 500 Kč</option><option value="door">At the door until midnight — 650 Kč</option><option value="late">After midnight — 400 Kč</option></select></div>
     <div class="nyc-res" aria-live="polite"><div id="nyc-c" style="color:var(--muted);font-size:14px"></div><div class="nyc-total" id="nyc-tot"></div><div id="nyc-pp" style="color:var(--muted);font-size:14px"></div><ul id="nyc-inc"></ul>
-      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Book via WhatsApp</a></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">New Year's Eve tables are booked <b>only via WhatsApp</b>: send us the message with your name and group size, we confirm the table and send deposit details. The table is held once the 50% deposit arrives.</p></div>
+      <style>.nyf{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:14px}.nyf label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}.nyf input,.nyf select,.nyf textarea{background:#000;color:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:15px;font-family:inherit}.nyf textarea{min-height:70px}.nyf .full{grid-column:1/-1}.nyf .bad{border-color:#ff5c8a}</style>
+      <h3 style="margin:18px 0 0;font-size:18px">Booking request</h3>
+      <form class="nyf" id="nyf" onsubmit="return false" novalidate>
+        <label>Name *<input id="nyf-name" autocomplete="name" required></label>
+        <label>Phone (WhatsApp) *<input id="nyf-phone" type="tel" autocomplete="tel" required></label>
+        <label>Email<input id="nyf-email" type="email" autocomplete="email"></label>
+        <label>Arrival time<select id="nyf-arr"><option>20:00</option><option>21:00</option><option>22:00</option><option>23:00</option><option>later</option></select></label>
+        <label class="full">Occasion or wishes<textarea id="nyf-wish"></textarea></label>
+      </form>
+      <p id="nyf-err" style="display:none;color:#ff5c8a;font-size:14px;margin:8px 0 0">Please fill in your name and phone.</p>
+      <div class="btns" style="margin:14px 0 0"><button type="button" class="btn btn-p" style="border:0;cursor:pointer" onclick="nycSend('wa')">💬 Send via WhatsApp</button><button type="button" class="btn btn-g" style="background:none;cursor:pointer" onclick="nycSend('mail')">✉️ Send by email</button></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">Online booking is not available for 31 December. Send the request via WhatsApp or email — we confirm the table and send deposit details. The table is held once the 50% deposit arrives.</p></div>
   </div>
   <script>
   (function(){
@@ -160,7 +170,19 @@ strong,b{font-weight:600}
       var inc=r.w?T.incl[r.t]:r.duo?T.incl.duo:T.incl[lvl].slice();if(!r.w&&!r.duo&&r.e)inc=inc.concat([T.incl.extra]);
       document.getElementById('nyc-inc').innerHTML=inc.map(function(x){return '<li>✓ '+x+'</li>';}).join('');
       var line=T.msg+': '+n+' · '+txt+' · '+fm(r.total);
-      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line+'\nName: ');
+      window.nycLine=n+' · '+txt+' · '+fm(r.total);window.nycSum={g:n,p:txt,t:fm(r.total)};
+    };
+    window.nycSend=function(ch){
+      var v=function(id){return (document.getElementById(id).value||'').trim();};
+      var nm=v('nyf-name'),ph=v('nyf-phone');
+      document.getElementById('nyf-name').classList.toggle('bad',!nm);document.getElementById('nyf-phone').classList.toggle('bad',!ph);
+      document.getElementById('nyf-err').style.display=(nm&&ph)?'none':'block';
+      if(!nm||!ph)return;
+      var S=window.nycSum,F={'hd':"New Year's Eve 2026 — booking request",'lg':'Guests','pk':'Package','tot':'Total','name':'Name','phone':'Phone (WhatsApp)','email':'Email','arr':'Arrival time','wish':'Occasion or wishes'};
+      var msg=[F.hd,'',F.name+': '+nm,F.phone+': '+ph,F.email+': '+(v('nyf-email')||'-'),F.lg+': '+S.g,F.pk+': '+S.p,F.tot+': '+S.t,F.arr+': '+v('nyf-arr'),F.wish+': '+(v('nyf-wish')||'-')].join('\n');
+      if(typeof gtag==='function')gtag('event','nye_request',{channel:ch});
+      if(ch==='wa')window.open('https://wa.me/420724188537?text='+encodeURIComponent(msg),'_blank','noopener');
+      else location.href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent('NYE 2026 booking request'+' — '+nm)+'&body='+encodeURIComponent(msg);
     };
     nycRender();
   })();
