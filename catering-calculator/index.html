@@ -1449,6 +1449,7 @@
         email: document.getElementById('contact-email').value.trim(),
         eventDate: document.getElementById('contact-date').value,
         wishes: document.getElementById('contact-wishes').value.trim(),
+        nyeRequest: window.nyeLastRequest || null,
         language: currentLang,
         submittedAt: new Date().toISOString(),
       };
@@ -1687,7 +1688,7 @@
     function nyeRequest() {
       var T = nyeT(), s = nyeSummary();
       var d = document.getElementById('contact-date'); if (d) d.value = '2026-12-31';
-      var w = document.getElementById('contact-wishes'); if (w) w.value = T.msg + ': ' + s.n + ' · ' + s.text + ' · ' + nyeFmt(s.r.total);
+      window.nyeLastRequest = 'NYE 2026: ' + s.n + ' guests · ' + s.text + ' · ' + nyeFmt(s.r.total); var w = document.getElementById('contact-wishes'); if (w) w.value = T.msg + ': ' + s.n + ' · ' + s.text + ' · ' + nyeFmt(s.r.total);
       var h = document.getElementById('contact-heading'); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
       var nm = document.getElementById('contact-name'); if (nm) setTimeout(function () { nm.focus({ preventScroll: true }); }, 600);
     }
