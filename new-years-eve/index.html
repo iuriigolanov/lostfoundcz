@@ -101,7 +101,7 @@ strong,b{font-weight:600}
   <div class="crumbs"><a href="/">Lost &amp; Found</a> › New Year's Eve</div>
   <h1>New Year's Eve in Prague</h1>
   <p class="lead">Ring in 2027 at Lost &amp; Found Bar Prague — a DJ party in the heart of Prague 1 with signature cocktails, premium hookah and the warmest crowd in town. We open an hour earlier through the holidays, so on 31 December the doors open at 16:00 and the night is yours.</p>
-  <ul class="facts"><li>🎄 31 Dec open from 16:00</li><li>🎉 Party 20:00 – 05:00+ · <a href="/catering-calculator/?lang=en#nye">table packages</a></li><li>🎧 DJ party</li><li>🍸 Cocktails from 160 Kč</li><li>🌿 Hookah 535 Kč</li><li>⭐ 4.9, 1,490+ reviews</li><li>📍 Žitná 11, Prague 1</li></ul>
+  <ul class="facts"><li>🎄 31 Dec open from 16:00</li><li>🎉 Party 20:00 – 05:00+ · <a href="#nye-calc">table packages</a></li><li>🎧 DJ party</li><li>🍸 Cocktails from 160 Kč</li><li>🌿 Hookah 535 Kč</li><li>⭐ 4.9, 1,490+ reviews</li><li>📍 Žitná 11, Prague 1</li></ul>
   <div class="btns top-cta"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Reserve a table</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
   <style>.nye-t{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 8px}.nye-t th,.nye-t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}.nye-t th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.nye-t td.n,.nye-t th.n{text-align:right;white-space:nowrap}.nye-wrap{overflow-x:auto}.nye-note{font-size:14px;color:var(--muted)}</style>
   <section id="nye-2026">
@@ -115,12 +115,63 @@ strong,b{font-weight:600}
   <h2 style="font-size:28px;margin-top:22px">Price for your group</h2>
   <div class="nye-wrap"><table class="nye-t"><thead><tr><th>Guests</th><th>You book</th><th class="n">Classic</th><th class="n">Premium</th><th class="n">VIP</th></tr></thead><tbody><tr><td><b>3</b></td><td>1 package</td><td class="n">4,650</td><td class="n">5,950</td><td class="n">7,950</td></tr><tr><td><b>4</b></td><td>1 package + extra guest</td><td class="n">6,150</td><td class="n">7,900</td><td class="n">10,600</td></tr><tr><td><b>5–6</b></td><td>2 packages</td><td class="n">9,300</td><td class="n">11,900</td><td class="n">15,900</td></tr><tr><td><b>7</b></td><td>2 packages + extra guest</td><td class="n">10,800</td><td class="n">13,850</td><td class="n">18,550</td></tr><tr><td><b>8–9</b></td><td>3 packages</td><td class="n">13,950</td><td class="n">17,850</td><td class="n">23,850</td></tr><tr><td><b>10</b></td><td>3 packages + extra guest</td><td class="n">15,450</td><td class="n">19,800</td><td class="n">26,500</td></tr><tr><td><b>11–12</b></td><td>4 packages</td><td class="n">18,600</td><td class="n">23,800</td><td class="n">31,800</td></tr></tbody></table></div>
   <p class="nye-note">Extra guest: 1,500 / 1,950 / 2,650 Kč — welcome drink, 2 cocktails and prosecco at midnight. 13+ guests: one more package per 3 guests. Prices in Kč.</p>
+  <style>
+.nyc{margin:18px 0 10px;padding:20px;border:1px solid rgba(0,200,224,.45);border-radius:16px;background:radial-gradient(ellipse at 50% 0%,#1e0338 0%,#000 75%)}
+.nyc-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:6px 0 14px}.nyc-row[hidden]{display:none}
+.nyc-step{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.nyc-step button{width:44px;height:44px;background:#121215;color:#fff;border:0;font-size:20px;cursor:pointer}
+.nyc-step input{width:56px;height:44px;text-align:center;background:#000;color:#fff;border:0;font-weight:600;font-size:16px}
+.nyc-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;border:0;padding:0;margin:0}
+.nyc-opt{display:block;cursor:pointer;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.nyc-opt input{position:absolute;opacity:0}.nyc-opt b{display:block}.nyc-opt span{display:block;color:var(--cyan);font-weight:600}
+.nyc-opt small{display:block;color:#c6cbd8;font-size:13px;margin-top:4px}
+.nyc-opt:has(input:checked){border-color:var(--magenta);box-shadow:0 0 0 1px var(--magenta),0 0 16px rgba(224,48,192,.3)}
+.nyc-opt:has(input:focus-visible){outline:2px solid var(--cyan);outline-offset:2px}
+.nyc select{height:44px;background:#000;color:#fff;border:1px solid var(--line);border-radius:10px;padding:0 10px;font-size:15px}
+.nyc-res{margin-top:14px;padding:16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.nyc-total{font-size:32px;font-weight:700;color:var(--magenta);line-height:1.2}
+.nyc-res ul{list-style:none;margin:10px 0 0;padding:0;font-size:15px}
+</style>
+  <h2 id="nye-calc" style="font-size:28px;margin-top:22px">Calculate your price</h2>
+  <div class="nyc">
+    <div class="nyc-row"><label for="nyc-g">Number of guests</label><div class="nyc-step"><button type="button" aria-label="−" onclick="nycStep(-1)">−</button><input type="number" id="nyc-g" min="1" max="40" value="4" inputmode="numeric" oninput="nycRender()"><button type="button" aria-label="+" onclick="nycStep(1)">+</button></div></div>
+    <fieldset class="nyc-opts" id="nyc-opts"></fieldset>
+    <div class="nyc-row" id="nyc-trow" hidden style="margin-top:12px"><label for="nyc-t">Ticket</label><select id="nyc-t" onchange="nycRender()"><option value="presale">Pre-sale until 28 Dec — 500 Kč</option><option value="door">At the door until midnight — 650 Kč</option><option value="late">After midnight — 400 Kč</option></select></div>
+    <div class="nyc-res" aria-live="polite"><div id="nyc-c" style="color:var(--muted);font-size:14px"></div><div class="nyc-total" id="nyc-tot"></div><div id="nyc-pp" style="color:var(--muted);font-size:14px"></div><ul id="nyc-inc"></ul>
+      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-mail" href="mailto:info@lostfoundcz.com">Send request by email</a><a class="btn btn-g" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a><a class="btn btn-g" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website-nye" target="_blank" rel="noopener">Reserve a table</a></div></div>
+  </div>
+  <script>
+  (function(){
+    var T={"h": "Calculate your price", "guests": "Number of guests", "walkin": "No package — walk-in", "walkinSub": "from 500 Kč per person", "walkinNote": "Bar and dance floor, no seat guaranteed", "perPkg": "per package", "ticket": "Ticket", "tPresale": "Pre-sale until 28 Dec — 500 Kč", "tDoor": "At the door until midnight — 650 Kč", "tLate": "After midnight — 400 Kč", "pkg1": "package", "pkgN": "packages", "extra": "extra guest", "duo": "DUO for two", "tickets": "tickets", "perGuest": "per guest", "mail": "Send request by email", "reserve": "Reserve a table", "subj": "New Year's Eve 2026 request", "msg": "Hi! I'd like to book for New Year's Eve 2026", "name": "Name:", "phone": "Phone:", "incl": {"classic": ["1 l Finlandia, Jameson or Captain Morgan", "6 mixers (0.5 l)", "Cheese 300 g, nachos, fruit 300 g", "A glass of prosecco per guest at midnight"], "premium": ["1 l Absolut, Jack Daniel's, Bacardi or Havana Club", "7 mixers (0.5 l)", "Cheese 250 g, cured meats 250 g, nachos, fruit 300 g", "A glass of prosecco per guest at midnight"], "vip": ["1 l Grey Goose, Chivas Regal 12 or Diplomático Reserva Exclusiva", "8 mixers (0.5 l)", "Grand Mix board 600 g, nachos, fruit 400 g", "A bottle of prosecco for the table", "Best tables by the DJ"], "duo": ["A bottle of prosecco", "4 cocktails", "Cheese board"], "extra": "Extra guest: welcome drink, 2 cocktails, prosecco at midnight", "presale": ["Entry", "Welcome drink", "A glass of prosecco at midnight"], "door": ["Entry", "Welcome drink", "A glass of prosecco at midnight"], "late": ["Entry", "Welcome drink (chupito)"]}, "loc": "en-US"};
+    var LV={classic:{pkg:4650,extra:1500,n:'Classic'},premium:{pkg:5950,extra:1950,n:'Premium'},vip:{pkg:7950,extra:2650,n:'VIP'}},DUO=3350,TK={presale:500,door:650,late:400},lvl='classic';
+    function fm(n){return n.toLocaleString(T.loc).replace(/\u202f|\u00a0/g,' ')+' Kč';}
+    function g(){var n=parseInt(document.getElementById('nyc-g').value,10);return isNaN(n)||n<1?1:Math.min(n,40);}
+    window.nycStep=function(d){document.getElementById('nyc-g').value=Math.min(40,Math.max(1,g()+d));nycRender();};
+    function calc(n){if(lvl==='walkin'){var t=document.getElementById('nyc-t').value;return{w:1,t:t,total:n*TK[t]};}var L=LV[lvl];if(n===2&&lvl==='classic')return{duo:1,total:DUO};var p,e=0;if(n<=3)p=1;else{p=Math.floor(n/3);var r=n%3;if(r===2)p++;if(r===1)e=1;}return{p:p,e:e,total:p*L.pkg+e*L.extra};}
+    var opts=document.getElementById('nyc-opts');
+    opts.innerHTML=[['classic','Classic',fm(4650)+' '+T.perPkg,T.incl.classic[0]],['premium','Premium',fm(5950)+' '+T.perPkg,T.incl.premium[0]],['vip','VIP',fm(7950)+' '+T.perPkg,T.incl.vip[0]],['walkin',T.walkin,T.walkinSub,T.walkinNote]].map(function(o){return '<label class="nyc-opt"><input type="radio" name="nyc-l" value="'+o[0]+'"'+(o[0]===lvl?' checked':'')+'><b>'+o[1]+'</b><span>'+o[2]+'</span><small>'+o[3]+'</small></label>';}).join('');
+    opts.addEventListener('change',function(e){lvl=e.target.value;nycRender();});
+    window.nycRender=function(){var n=g(),r=calc(n),txt;
+      if(r.w)txt=n+' × '+T.tickets;else if(r.duo)txt=T.duo;else{txt=r.p+' × '+LV[lvl].n+' '+(r.p===1?T.pkg1:T.pkgN);if(r.e)txt+=' + 1 '+T.extra;}
+      document.getElementById('nyc-trow').hidden=lvl!=='walkin';
+      document.getElementById('nyc-c').textContent=n+' · '+txt;
+      document.getElementById('nyc-tot').textContent=fm(r.total);
+      document.getElementById('nyc-pp').textContent='≈ '+fm(Math.round(r.total/n))+' '+T.perGuest;
+      var inc=r.w?T.incl[r.t]:r.duo?T.incl.duo:T.incl[lvl].slice();if(!r.w&&!r.duo&&r.e)inc=inc.concat([T.incl.extra]);
+      document.getElementById('nyc-inc').innerHTML=inc.map(function(x){return '<li>✓ '+x+'</li>';}).join('');
+      var line=T.msg+': '+n+' · '+txt+' · '+fm(r.total);
+      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line);
+      document.getElementById('nyc-mail').href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent(T.subj)+'&body='+encodeURIComponent(line+'\n\n'+T.name+' \n'+T.phone+' \n');
+    };
+    nycRender();
+  })();
+  </script>
   <h2 style="font-size:28px;margin-top:22px">No table? Walk-in tickets</h2>
   <ul class="items"><li><b>Pre-sale until 28 Dec <span>500 Kč</span></b><small>entry, welcome drink, a glass of prosecco at midnight</small></li><li><b>At the door until midnight <span>650 Kč</span></b><small>entry, welcome drink, a glass of prosecco at midnight</small></li><li><b>After midnight <span>400 Kč</span></b><small>entry and a welcome chupito</small></li></ul>
   <p class="nye-note" style="margin-top:8px">Tickets are limited and do not include a seat.</p>
   <h2 style="font-size:28px;margin-top:22px">Booking terms</h2>
   <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li>Your table is confirmed with a 50% deposit paid within 24 hours; the rest is paid on the night.</li><li>Bookings made from 28 December are paid in full in advance.</li><li>Hookahs, cocktails and anything beyond the package are charged per the menu. Unused package items are not refunded.</li><li>Special requests? WhatsApp or Telegram +420 724 188 537, or info@lostfoundcz.com.</li></ul>
-  <div class="btns"><a class="btn btn-p" href="/catering-calculator/?lang=en#nye">Calculate your price &amp; request</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns"><a class="btn btn-p" href="#nye-calc">Calculate your price &amp; request</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
   </section>
   <h2>The night</h2>
   <p>DJ on the decks, flaming signature cocktails at the bar, darts and table football in the basement lounge, board games on the main floor. Three spaces to drift between — the bar counter for the show, the main floor for your group, the vaulted basement when the party gets loud.</p>
