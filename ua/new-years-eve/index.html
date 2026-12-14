@@ -102,7 +102,7 @@ strong,b{font-weight:600}
   <h1>Новий рік у Празі</h1>
   <p class="lead">Зустрічайте 2027 рік у Lost &amp; Found Bar Prague — DJ-вечірка в серці Праги 1 із фірмовими коктейлями, преміальним кальяном і найтеплішою компанією в місті. У свята ми відкриваємося на годину раніше, тож 31 грудня двері відчиняються о 16:00 — і ніч ваша.</p>
   <ul class="facts"><li>🎄 31 грудня відкрито з 16:00</li><li>🎉 Вечірка 20:00 – 05:00+ · <a href="#nye-calc">пакети за столом</a></li><li>🎧 DJ-вечірка</li><li>🍸 Коктейлі від 160 Kč</li><li>🌿 Кальян 535 Kč</li><li>⭐ 4,9, 1 490+ відгуків</li><li>📍 Žitná 11, Прага 1</li></ul>
-  <div class="btns top-cta"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Забронювати столик</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns top-cta"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Бронювання у WhatsApp</a></div>
   <style>.nye-t{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 8px}.nye-t th,.nye-t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}.nye-t th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.nye-t td.n,.nye-t th.n{text-align:right;white-space:nowrap}.nye-wrap{overflow-x:auto}.nye-note{font-size:14px;color:var(--muted)}</style>
   <section id="nye-2026">
   <h2>Новий рік 2026: програма та пакети</h2>
@@ -138,7 +138,7 @@ strong,b{font-weight:600}
     <fieldset class="nyc-opts" id="nyc-opts"></fieldset>
     <div class="nyc-row" id="nyc-trow" hidden style="margin-top:12px"><label for="nyc-t">Квиток</label><select id="nyc-t" onchange="nycRender()"><option value="presale">Передпродаж до 28.12 — 500 Kč</option><option value="door">На вході до опівночі — 650 Kč</option><option value="late">Після опівночі — 400 Kč</option></select></div>
     <div class="nyc-res" aria-live="polite"><div id="nyc-c" style="color:var(--muted);font-size:14px"></div><div class="nyc-total" id="nyc-tot"></div><div id="nyc-pp" style="color:var(--muted);font-size:14px"></div><ul id="nyc-inc"></ul>
-      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-mail" href="mailto:info@lostfoundcz.com">Надіслати запит на e-mail</a><a class="btn btn-g" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a><a class="btn btn-g" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website-nye" target="_blank" rel="noopener">Забронювати стіл</a></div></div>
+      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Бронювання у WhatsApp</a></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">Столи на Новий рік бронюємо <b>тільки через WhatsApp</b>: надішліть повідомлення з іменем і кількістю гостей, ми підтвердимо стіл і надішлемо дані для передоплати. Стіл закріплюється після передоплати 50 %.</p></div>
   </div>
   <script>
   (function(){
@@ -160,8 +160,7 @@ strong,b{font-weight:600}
       var inc=r.w?T.incl[r.t]:r.duo?T.incl.duo:T.incl[lvl].slice();if(!r.w&&!r.duo&&r.e)inc=inc.concat([T.incl.extra]);
       document.getElementById('nyc-inc').innerHTML=inc.map(function(x){return '<li>✓ '+x+'</li>';}).join('');
       var line=T.msg+': '+n+' · '+txt+' · '+fm(r.total);
-      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line);
-      document.getElementById('nyc-mail').href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent(T.subj)+'&body='+encodeURIComponent(line+'\n\n'+T.name+' \n'+T.phone+' \n');
+      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line+'\nІм'я: ');
     };
     nycRender();
   })();
@@ -170,8 +169,8 @@ strong,b{font-weight:600}
   <ul class="items"><li><b>Передпродаж до 28.12 <span>500 Kč</span></b><small>вхід, welcome drink, келих просекко опівночі</small></li><li><b>На вході до опівночі <span>650 Kč</span></b><small>вхід, welcome drink, келих просекко опівночі</small></li><li><b>Після опівночі <span>400 Kč</span></b><small>вхід і welcome chupito</small></li></ul>
   <p class="nye-note" style="margin-top:8px">Кількість квитків обмежена, місце для сидіння не гарантоване.</p>
   <h2 style="font-size:28px;margin-top:22px">Умови бронювання</h2>
-  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li>Стіл підтверджуємо після передоплати 50 % протягом 24 годин, решта — на місці.</li><li>Бронювання з 28.12 оплачуються повністю наперед.</li><li>Кальяни, коктейлі та все понад пакет — за меню. Невикористане не повертається.</li><li>Особливі побажання? WhatsApp або Telegram +420 724 188 537, або info@lostfoundcz.com.</li></ul>
-  <div class="btns"><a class="btn btn-p" href="#nye-calc">Розрахувати ціну та надіслати запит</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li><b>Бронювання тільки через WhatsApp +420 724 188 537 — онлайн-резервації на 31.12 немає.</b></li><li>Стіл підтверджуємо після передоплати 50 % протягом 24 годин, решта — на місці.</li><li>Бронювання з 28.12 оплачуються повністю наперед.</li><li>Кальяни, коктейлі та все понад пакет — за меню. Невикористане не повертається.</li><li>Особливі побажання? WhatsApp або Telegram +420 724 188 537, або info@lostfoundcz.com.</li></ul>
+  <div class="btns"><a class="btn btn-p" href="#nye-calc">Розрахувати ціну та надіслати запит</a><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Бронювання у WhatsApp</a></div>
   </section>
   <h2>Ніч</h2>
   <p>DJ за пультами, палаючі фірмові коктейлі біля бару, дартс і настільний футбол у підвальному лаунжі, настільні ігри в основному залі. Три простори, між якими можна блукати, — барна стійка для шоу, основний зал для вашої групи, склепінчастий підвал, коли вечірка стає гучною.</p>
@@ -185,7 +184,7 @@ strong,b{font-weight:600}
   <h2>Групи та вечеря перед північчю</h2>
   <p>Приходите групою? У нас власна кухня та кейтеринг, тож можемо організувати <a href="/ua/group-dinner/">вечерю заздалегідь</a> для вашої групи перед початком вечірки — напишіть, скільки вас, яку вечерю хочете та чи є дієтичні вимоги, і ми все складемо. Для більших планів дивіться <a href="/ua/private-events/">приватні заходи</a> — підвальний лаунж вміщує 50+ гостей.</p>
   <h2>Забронюйте столик</h2>
-  <p>Новорічна ніч у центрі розбирається швидко. Забронюйте столик онлайн або напишіть нам у WhatsApp розмір групи та час прибуття — підтвердимо, що зможемо для вас тримати. Гості без броні вітаються, поки є місце, але лише бронь дає впевненість.</p>
+  <p>Столи на Новий рік бронюємо тільки через WhatsApp (+420 724 188 537). Напишіть ім'я, кількість гостей і пакет — ми підтвердимо наявність і надішлемо дані для передоплати. Стіл закріплюється після оплати 50 %; бронювання з 28.12 оплачуються повністю. Без столу можна прийти з квитком, поки є місця.</p>
   <div class="posters" style="margin:26px 0"><img src="/img/gal-bar.webp" alt="Бар Lost &amp; Found у Празі" loading="lazy" decoding="async"><img src="/img/people-hookah.webp" alt="Кальян у Lost &amp; Found Bar Prague" loading="lazy" decoding="async"><img src="/img/cellar-hw.webp" alt="Підвальний лаунж із неоновим світлом" loading="lazy" decoding="async"></div>
   <h2>FAQ</h2>
   <dl class="faq">
@@ -196,7 +195,7 @@ strong,b{font-weight:600}
     <dt>Де розташований бар?</dt><dd>Žitná 1764/11, Nové Město, Прага 1 — близько 5 хвилин пішки від Вацлавської площі. Найближче метро: Karlovo náměstí (лінія B), I. P. Pavlova (лінія C) і Muzeum (лінія A).</dd>
     <dt>Які звичайні години роботи?</dt><dd>Неділя–вівторок 18:00–00:00, середа–четвер 17:00–01:00, п&#x27;ятниця–субота 17:00–03:00. З 17 до 31 грудня відкриваємося щодня на годину раніше.</dd>
   </dl>
-  <div class="btns"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Забронювати столик</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Бронювання у WhatsApp</a></div>
 </main>
 <footer><div class="wrap">
   Lost &amp; Found Bar Prague — коктейль-бар і кальянний лаунж<br>

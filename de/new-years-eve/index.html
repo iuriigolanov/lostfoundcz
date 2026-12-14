@@ -102,7 +102,7 @@ strong,b{font-weight:600}
   <h1>Silvester in Prag</h1>
   <p class="lead">Begrüßt 2027 in der Lost &amp; Found Bar Prague — eine DJ-Party im Herzen von Prag 1 mit Signature-Cocktails, Premium-Shisha und dem herzlichsten Publikum der Stadt. Über die Feiertage öffnen wir eine Stunde früher, am 31. Dezember also schon um 16:00 Uhr — die Nacht gehört euch.</p>
   <ul class="facts"><li>🎄 31. Dez. ab 16:00 geöffnet</li><li>🎉 Party 20:00 – 05:00+ · <a href="#nye-calc">Tischpakete</a></li><li>🎧 DJ-Party</li><li>🍸 Cocktails ab 160 Kč</li><li>🌿 Shisha 535 Kč</li><li>⭐ 4,9, 1.490+ Bewertungen</li><li>📍 Žitná 11, Prag 1</li></ul>
-  <div class="btns top-cta"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Tisch reservieren</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns top-cta"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Buchen per WhatsApp</a></div>
   <style>.nye-t{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 8px}.nye-t th,.nye-t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}.nye-t th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.nye-t td.n,.nye-t th.n{text-align:right;white-space:nowrap}.nye-wrap{overflow-x:auto}.nye-note{font-size:14px;color:var(--muted)}</style>
   <section id="nye-2026">
   <h2>Silvester 2026: Programm &amp; Pakete</h2>
@@ -138,7 +138,7 @@ strong,b{font-weight:600}
     <fieldset class="nyc-opts" id="nyc-opts"></fieldset>
     <div class="nyc-row" id="nyc-trow" hidden style="margin-top:12px"><label for="nyc-t">Ticket</label><select id="nyc-t" onchange="nycRender()"><option value="presale">Vorverkauf bis 28.12. — 500 Kč</option><option value="door">Abendkasse bis Mitternacht — 650 Kč</option><option value="late">Nach Mitternacht — 400 Kč</option></select></div>
     <div class="nyc-res" aria-live="polite"><div id="nyc-c" style="color:var(--muted);font-size:14px"></div><div class="nyc-total" id="nyc-tot"></div><div id="nyc-pp" style="color:var(--muted);font-size:14px"></div><ul id="nyc-inc"></ul>
-      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-mail" href="mailto:info@lostfoundcz.com">Anfrage per E-Mail senden</a><a class="btn btn-g" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a><a class="btn btn-g" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website-nye" target="_blank" rel="noopener">Tisch reservieren</a></div></div>
+      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Buchen per WhatsApp</a></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">Silvester-Tische buchen wir <b>nur per WhatsApp</b>: schick uns die Nachricht mit Name und Gruppengröße, wir bestätigen den Tisch und senden die Anzahlungsdaten. Der Tisch ist reserviert, sobald die 50 % Anzahlung eingegangen ist.</p></div>
   </div>
   <script>
   (function(){
@@ -160,8 +160,7 @@ strong,b{font-weight:600}
       var inc=r.w?T.incl[r.t]:r.duo?T.incl.duo:T.incl[lvl].slice();if(!r.w&&!r.duo&&r.e)inc=inc.concat([T.incl.extra]);
       document.getElementById('nyc-inc').innerHTML=inc.map(function(x){return '<li>✓ '+x+'</li>';}).join('');
       var line=T.msg+': '+n+' · '+txt+' · '+fm(r.total);
-      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line);
-      document.getElementById('nyc-mail').href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent(T.subj)+'&body='+encodeURIComponent(line+'\n\n'+T.name+' \n'+T.phone+' \n');
+      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line+'\nName: ');
     };
     nycRender();
   })();
@@ -170,8 +169,8 @@ strong,b{font-weight:600}
   <ul class="items"><li><b>Vorverkauf bis 28.12. <span>500 Kč</span></b><small>Eintritt, Welcome Drink, ein Glas Prosecco um Mitternacht</small></li><li><b>Abendkasse bis Mitternacht <span>650 Kč</span></b><small>Eintritt, Welcome Drink, ein Glas Prosecco um Mitternacht</small></li><li><b>Nach Mitternacht <span>400 Kč</span></b><small>Eintritt und ein Welcome Chupito</small></li></ul>
   <p class="nye-note" style="margin-top:8px">Begrenzte Tickets, kein Sitzplatz garantiert.</p>
   <h2 style="font-size:28px;margin-top:22px">Buchungsbedingungen</h2>
-  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li>Dein Tisch ist mit 50 % Anzahlung innerhalb von 24 Stunden bestätigt; der Rest wird vor Ort bezahlt.</li><li>Buchungen ab 28.12. werden vorab voll bezahlt.</li><li>Shisha, Cocktails und alles über das Paket hinaus laut Karte. Nicht genutzte Leistungen werden nicht erstattet.</li><li>Sonderwünsche? WhatsApp oder Telegram +420 724 188 537 oder info@lostfoundcz.com.</li></ul>
-  <div class="btns"><a class="btn btn-p" href="#nye-calc">Preis berechnen &amp; anfragen</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li><b>Buchung nur per WhatsApp +420 724 188 537 — für den 31.12. gibt es keine Online-Reservierung.</b></li><li>Dein Tisch ist mit 50 % Anzahlung innerhalb von 24 Stunden bestätigt; der Rest wird vor Ort bezahlt.</li><li>Buchungen ab 28.12. werden vorab voll bezahlt.</li><li>Shisha, Cocktails und alles über das Paket hinaus laut Karte. Nicht genutzte Leistungen werden nicht erstattet.</li><li>Sonderwünsche? WhatsApp oder Telegram +420 724 188 537 oder info@lostfoundcz.com.</li></ul>
+  <div class="btns"><a class="btn btn-p" href="#nye-calc">Preis berechnen &amp; anfragen</a><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Buchen per WhatsApp</a></div>
   </section>
   <h2>Die Nacht</h2>
   <p>DJ an den Decks, flammende Signature-Cocktails an der Bar, Darts und Tischfußball in der Keller-Lounge, Brettspiele im Hauptraum. Drei Räume zum Durchstreifen — die Bartheke für die Show, der Hauptraum für eure Gruppe, der gewölbte Keller, wenn die Party laut wird.</p>
@@ -185,7 +184,7 @@ strong,b{font-weight:600}
   <h2>Gruppen und Dinner vor Mitternacht</h2>
   <p>Ihr kommt als Gruppe? Wir haben eine eigene Küche und Catering und können ein <a href="/de/group-dinner/">Dinner im Voraus</a> für eure Gruppe organisieren, bevor die Party beginnt — sagt uns, wie viele ihr seid, welche Art von Dinner ihr wollt und ob es Ernährungsanforderungen gibt, und wir stellen es zusammen. Für größere Pläne schaut euch <a href="/de/private-events/">Private Events</a> an — die Keller-Lounge fasst 50+ Gäste.</p>
   <h2>Bucht euren Tisch</h2>
-  <p>Silvester im Zentrum ist schnell ausgebucht. Reserviert einen Tisch online oder schreibt uns per WhatsApp mit Gruppengröße und Ankunftszeit, und wir bestätigen, was wir für euch halten können. Walk-ins sind willkommen, solange Platz ist, aber nur eine Buchung gibt Sicherheit.</p>
+  <p>Silvester-Tische buchen wir nur per WhatsApp (+420 724 188 537). Schreib uns Name, Gruppengröße und Paket — wir bestätigen die Verfügbarkeit und senden die Anzahlungsdaten. Der Tisch ist reserviert, sobald die 50 % Anzahlung bezahlt ist; Buchungen ab 28.12. werden voll bezahlt. Ohne Tisch bist du mit Ticket willkommen, solange Platz ist.</p>
   <div class="posters" style="margin:26px 0"><img src="/img/gal-bar.webp" alt="Die Bar der Lost &amp; Found Prag" loading="lazy" decoding="async"><img src="/img/people-hookah.webp" alt="Shisha in der Lost &amp; Found Bar Prague" loading="lazy" decoding="async"><img src="/img/cellar-hw.webp" alt="Keller-Lounge mit Neonlicht" loading="lazy" decoding="async"></div>
   <h2>FAQ</h2>
   <dl class="faq">
@@ -196,7 +195,7 @@ strong,b{font-weight:600}
     <dt>Wo ist die Bar?</dt><dd>Žitná 1764/11, Nové Město, Prag 1 — etwa 5 Gehminuten vom Wenzelsplatz. Nächste Metro: Karlovo náměstí (Linie B), I. P. Pavlova (Linie C) und Muzeum (Linie A).</dd>
     <dt>Was sind die üblichen Öffnungszeiten?</dt><dd>Sonntag–Dienstag 18:00–00:00, Mittwoch–Donnerstag 17:00–01:00, Freitag–Samstag 17:00–03:00. Vom 17. bis 31. Dezember öffnen wir jeden Tag eine Stunde früher.</dd>
   </dl>
-  <div class="btns"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Tisch reservieren</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Buchen per WhatsApp</a></div>
 </main>
 <footer><div class="wrap">
   Lost &amp; Found Bar Prag — Cocktailbar &amp; Shisha-Lounge<br>

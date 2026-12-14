@@ -102,7 +102,7 @@ strong,b{font-weight:600}
   <h1>New Year's Eve in Prague</h1>
   <p class="lead">Ring in 2027 at Lost &amp; Found Bar Prague — a DJ party in the heart of Prague 1 with signature cocktails, premium hookah and the warmest crowd in town. We open an hour earlier through the holidays, so on 31 December the doors open at 16:00 and the night is yours.</p>
   <ul class="facts"><li>🎄 31 Dec open from 16:00</li><li>🎉 Party 20:00 – 05:00+ · <a href="#nye-calc">table packages</a></li><li>🎧 DJ party</li><li>🍸 Cocktails from 160 Kč</li><li>🌿 Hookah 535 Kč</li><li>⭐ 4.9, 1,490+ reviews</li><li>📍 Žitná 11, Prague 1</li></ul>
-  <div class="btns top-cta"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Reserve a table</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns top-cta"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Book via WhatsApp</a></div>
   <style>.nye-t{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 8px}.nye-t th,.nye-t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}.nye-t th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.nye-t td.n,.nye-t th.n{text-align:right;white-space:nowrap}.nye-wrap{overflow-x:auto}.nye-note{font-size:14px;color:var(--muted)}</style>
   <section id="nye-2026">
   <h2>New Year's Eve 2026: programme &amp; packages</h2>
@@ -138,7 +138,7 @@ strong,b{font-weight:600}
     <fieldset class="nyc-opts" id="nyc-opts"></fieldset>
     <div class="nyc-row" id="nyc-trow" hidden style="margin-top:12px"><label for="nyc-t">Ticket</label><select id="nyc-t" onchange="nycRender()"><option value="presale">Pre-sale until 28 Dec — 500 Kč</option><option value="door">At the door until midnight — 650 Kč</option><option value="late">After midnight — 400 Kč</option></select></div>
     <div class="nyc-res" aria-live="polite"><div id="nyc-c" style="color:var(--muted);font-size:14px"></div><div class="nyc-total" id="nyc-tot"></div><div id="nyc-pp" style="color:var(--muted);font-size:14px"></div><ul id="nyc-inc"></ul>
-      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-mail" href="mailto:info@lostfoundcz.com">Send request by email</a><a class="btn btn-g" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a><a class="btn btn-g" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website-nye" target="_blank" rel="noopener">Reserve a table</a></div></div>
+      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Book via WhatsApp</a></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">New Year's Eve tables are booked <b>only via WhatsApp</b>: send us the message with your name and group size, we confirm the table and send deposit details. The table is held once the 50% deposit arrives.</p></div>
   </div>
   <script>
   (function(){
@@ -160,8 +160,7 @@ strong,b{font-weight:600}
       var inc=r.w?T.incl[r.t]:r.duo?T.incl.duo:T.incl[lvl].slice();if(!r.w&&!r.duo&&r.e)inc=inc.concat([T.incl.extra]);
       document.getElementById('nyc-inc').innerHTML=inc.map(function(x){return '<li>✓ '+x+'</li>';}).join('');
       var line=T.msg+': '+n+' · '+txt+' · '+fm(r.total);
-      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line);
-      document.getElementById('nyc-mail').href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent(T.subj)+'&body='+encodeURIComponent(line+'\n\n'+T.name+' \n'+T.phone+' \n');
+      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line+'\nName: ');
     };
     nycRender();
   })();
@@ -170,8 +169,8 @@ strong,b{font-weight:600}
   <ul class="items"><li><b>Pre-sale until 28 Dec <span>500 Kč</span></b><small>entry, welcome drink, a glass of prosecco at midnight</small></li><li><b>At the door until midnight <span>650 Kč</span></b><small>entry, welcome drink, a glass of prosecco at midnight</small></li><li><b>After midnight <span>400 Kč</span></b><small>entry and a welcome chupito</small></li></ul>
   <p class="nye-note" style="margin-top:8px">Tickets are limited and do not include a seat.</p>
   <h2 style="font-size:28px;margin-top:22px">Booking terms</h2>
-  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li>Your table is confirmed with a 50% deposit paid within 24 hours; the rest is paid on the night.</li><li>Bookings made from 28 December are paid in full in advance.</li><li>Hookahs, cocktails and anything beyond the package are charged per the menu. Unused package items are not refunded.</li><li>Special requests? WhatsApp or Telegram +420 724 188 537, or info@lostfoundcz.com.</li></ul>
-  <div class="btns"><a class="btn btn-p" href="#nye-calc">Calculate your price &amp; request</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li><b>Booking only via WhatsApp +420 724 188 537 — online reservations are not available for 31 December.</b></li><li>Your table is confirmed with a 50% deposit paid within 24 hours; the rest is paid on the night.</li><li>Bookings made from 28 December are paid in full in advance.</li><li>Hookahs, cocktails and anything beyond the package are charged per the menu. Unused package items are not refunded.</li><li>Special requests? WhatsApp or Telegram +420 724 188 537, or info@lostfoundcz.com.</li></ul>
+  <div class="btns"><a class="btn btn-p" href="#nye-calc">Calculate your price &amp; request</a><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Book via WhatsApp</a></div>
   </section>
   <h2>The night</h2>
   <p>DJ on the decks, flaming signature cocktails at the bar, darts and table football in the basement lounge, board games on the main floor. Three spaces to drift between — the bar counter for the show, the main floor for your group, the vaulted basement when the party gets loud.</p>
@@ -185,7 +184,7 @@ strong,b{font-weight:600}
   <h2>Groups and dinner before midnight</h2>
   <p>Coming with a group? We have our own kitchen and catering, so we can organise a <a href="/group-dinner/">dinner in advance</a> for your group before the party starts — tell us how many you are, what kind of dinner you want and any dietary requirements, and we will put it together. For bigger plans, see <a href="/private-events/">private events</a> — the basement lounge takes 50+ guests.</p>
   <h2>Book your table</h2>
-  <p>New Year's Eve fills up fast in the centre. Reserve a table online, or message us on WhatsApp with your group size and arrival time and we will confirm what we can hold for you. Walk-ins are welcome while there is space, but a booking is the only way to be sure.</p>
+  <p>New Year's Eve tables are booked only via WhatsApp (+420 724 188 537). Tell us your name, group size and package — we confirm availability and send the deposit details. Your table is held once the 50% deposit is paid; bookings from 28 December are paid in full. Walk-ins are welcome with a ticket while there is space.</p>
   <div class="posters" style="margin:26px 0"><img src="/img/gal-bar.webp" alt="The bar at Lost &amp; Found Prague" loading="lazy" decoding="async"><img src="/img/people-hookah.webp" alt="Hookah at Lost &amp; Found Bar Prague" loading="lazy" decoding="async"><img src="/img/cellar-hw.webp" alt="Basement lounge with neon lights" loading="lazy" decoding="async"></div>
   <h2>FAQ</h2>
   <dl class="faq">
@@ -196,7 +195,7 @@ strong,b{font-weight:600}
     <dt>Where is the bar?</dt><dd>Žitná 1764/11, Nové Město, Prague 1 — about a 5-minute walk from Wenceslas Square. Nearest metro: Karlovo náměstí (line B), I. P. Pavlova (line C) and Muzeum (line A).</dd>
     <dt>What are the usual opening hours?</dt><dd>Sunday–Tuesday 18:00–00:00, Wednesday–Thursday 17:00–01:00, Friday–Saturday 17:00–03:00. From 17 to 31 December we open one hour earlier every day.</dd>
   </dl>
-  <div class="btns"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Reserve a table</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Book via WhatsApp</a></div>
 </main>
 <footer><div class="wrap">
   Lost &amp; Found Bar Prague — Cocktail Bar &amp; Hookah Lounge<br>

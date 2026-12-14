@@ -102,7 +102,7 @@ strong,b{font-weight:600}
   <h1>Silvestr v Praze</h1>
   <p class="lead">Přivítejte rok 2027 v Lost &amp; Found Bar Prague — DJ párty v srdci Prahy 1 s autorskými koktejly, prémiovou vodní dýmkou a nejvřelejší partou ve městě. Přes svátky otevíráme o hodinu dříve, takže 31. prosince se dveře otevírají už v 16:00 a noc je vaše.</p>
   <ul class="facts"><li>🎄 31. 12. otevřeno od 16:00</li><li>🎉 Párty 20:00 – 05:00+ · <a href="#nye-calc">balíčky ke stolu</a></li><li>🎧 DJ párty</li><li>🍸 Koktejly od 160 Kč</li><li>🌿 Vodní dýmka 535 Kč</li><li>⭐ 4,9, 1 490+ recenzí</li><li>📍 Žitná 11, Praha 1</li></ul>
-  <div class="btns top-cta"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Rezervovat stůl</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns top-cta"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Rezervace přes WhatsApp</a></div>
   <style>.nye-t{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 8px}.nye-t th,.nye-t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}.nye-t th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.nye-t td.n,.nye-t th.n{text-align:right;white-space:nowrap}.nye-wrap{overflow-x:auto}.nye-note{font-size:14px;color:var(--muted)}</style>
   <section id="nye-2026">
   <h2>Silvestr 2026: program a balíčky</h2>
@@ -138,7 +138,7 @@ strong,b{font-weight:600}
     <fieldset class="nyc-opts" id="nyc-opts"></fieldset>
     <div class="nyc-row" id="nyc-trow" hidden style="margin-top:12px"><label for="nyc-t">Vstupenka</label><select id="nyc-t" onchange="nycRender()"><option value="presale">Předprodej do 28. 12. — 500 Kč</option><option value="door">Na místě do půlnoci — 650 Kč</option><option value="late">Po půlnoci — 400 Kč</option></select></div>
     <div class="nyc-res" aria-live="polite"><div id="nyc-c" style="color:var(--muted);font-size:14px"></div><div class="nyc-total" id="nyc-tot"></div><div id="nyc-pp" style="color:var(--muted);font-size:14px"></div><ul id="nyc-inc"></ul>
-      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-mail" href="mailto:info@lostfoundcz.com">Poslat poptávku e-mailem</a><a class="btn btn-g" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a><a class="btn btn-g" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website-nye" target="_blank" rel="noopener">Rezervovat stůl</a></div></div>
+      <div class="btns" style="margin:14px 0 0"><a class="btn btn-p" id="nyc-wa" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Rezervace přes WhatsApp</a></div><p style="font-size:14px;color:var(--muted);margin:12px 0 0">Stoly na Silvestra rezervujeme <b>pouze přes WhatsApp</b>: pošlete nám zprávu se jménem a počtem hostů, potvrdíme stůl a pošleme údaje k záloze. Stůl držíme po připsání zálohy 50 %.</p></div>
   </div>
   <script>
   (function(){
@@ -160,8 +160,7 @@ strong,b{font-weight:600}
       var inc=r.w?T.incl[r.t]:r.duo?T.incl.duo:T.incl[lvl].slice();if(!r.w&&!r.duo&&r.e)inc=inc.concat([T.incl.extra]);
       document.getElementById('nyc-inc').innerHTML=inc.map(function(x){return '<li>✓ '+x+'</li>';}).join('');
       var line=T.msg+': '+n+' · '+txt+' · '+fm(r.total);
-      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line);
-      document.getElementById('nyc-mail').href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent(T.subj)+'&body='+encodeURIComponent(line+'\n\n'+T.name+' \n'+T.phone+' \n');
+      document.getElementById('nyc-wa').href='https://wa.me/420724188537?text='+encodeURIComponent(line+'\nJméno: ');
     };
     nycRender();
   })();
@@ -170,8 +169,8 @@ strong,b{font-weight:600}
   <ul class="items"><li><b>Předprodej do 28. 12. <span>500 Kč</span></b><small>vstup, welcome drink, sklenka prosecca o půlnoci</small></li><li><b>Na místě do půlnoci <span>650 Kč</span></b><small>vstup, welcome drink, sklenka prosecca o půlnoci</small></li><li><b>Po půlnoci <span>400 Kč</span></b><small>vstup a welcome chupito</small></li></ul>
   <p class="nye-note" style="margin-top:8px">Počet vstupenek je omezený, vstupenka nezaručuje místo k sezení.</p>
   <h2 style="font-size:28px;margin-top:22px">Podmínky rezervace</h2>
-  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li>Stůl potvrzujeme po zaplacení zálohy 50 % do 24 hodin, zbytek se platí na místě.</li><li>Rezervace od 28. 12. se platí předem v plné výši.</li><li>Vodní dýmky, koktejly a vše nad rámec balíčku dle menu. Nevyčerpané položky se nevracejí.</li><li>Zvláštní přání? WhatsApp nebo Telegram +420 724 188 537, nebo info@lostfoundcz.com.</li></ul>
-  <div class="btns"><a class="btn btn-p" href="#nye-calc">Spočítat cenu a poslat poptávku</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <ul style="margin:0 0 14px 20px;color:#ddd6e2"><li><b>Rezervace pouze přes WhatsApp +420 724 188 537 — online rezervace na 31. 12. nejsou k dispozici.</b></li><li>Stůl potvrzujeme po zaplacení zálohy 50 % do 24 hodin, zbytek se platí na místě.</li><li>Rezervace od 28. 12. se platí předem v plné výši.</li><li>Vodní dýmky, koktejly a vše nad rámec balíčku dle menu. Nevyčerpané položky se nevracejí.</li><li>Zvláštní přání? WhatsApp nebo Telegram +420 724 188 537, nebo info@lostfoundcz.com.</li></ul>
+  <div class="btns"><a class="btn btn-p" href="#nye-calc">Spočítat cenu a poslat poptávku</a><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Rezervace přes WhatsApp</a></div>
   </section>
   <h2>Jak bude noc vypadat</h2>
   <p>DJ za pultem, hořící autorské koktejly na baru, šipky a stolní fotbal ve sklepním lounge, deskové hry v hlavním sále. Tři prostory, mezi kterými můžete volně přecházet — barový pult pro show, hlavní sál pro vaši partu a klenutý sklep, až párty zesílí.</p>
@@ -185,7 +184,7 @@ strong,b{font-weight:600}
   <h2>Skupiny a večeře před půlnocí</h2>
   <p>Jdete ve větší partě? Máme vlastní kuchyni a catering, takže pro vaši skupinu umíme předem zorganizovat <a href="/cs/group-dinner/">večeři</a>, než párty začne — napište nám, kolik vás je, jakou večeři si představujete a případná dietní omezení, a poskládáme to. Pro větší plány mrkněte na <a href="/cs/private-events/">soukromé akce</a> — sklepní lounge pojme 50+ hostů.</p>
   <h2>Rezervujte si stůl</h2>
-  <p>Silvestr v centru se plní rychle. Rezervujte stůl online, nebo nám napište na WhatsApp počet hostů a čas příchodu a potvrdíme, co pro vás umíme podržet. Bez rezervace jste vítáni, dokud je místo, ale jistotu dá jen booking.</p>
+  <p>Stoly na Silvestra rezervujeme pouze přes WhatsApp (+420 724 188 537). Napište jméno, počet hostů a balíček — potvrdíme volný stůl a pošleme údaje k záloze. Stůl držíme po zaplacení zálohy 50 %; rezervace od 28. 12. se platí v plné výši. Bez rezervace můžete přijít se vstupenkou, dokud je místo.</p>
   <div class="posters" style="margin:26px 0"><img src="/img/gal-bar.webp" alt="Bar v Lost &amp; Found Prague" loading="lazy" decoding="async"><img src="/img/people-hookah.webp" alt="Vodní dýmka v Lost &amp; Found Bar Prague" loading="lazy" decoding="async"><img src="/img/cellar-hw.webp" alt="Sklepní lounge s neony" loading="lazy" decoding="async"></div>
   <h2>Časté dotazy</h2>
   <dl class="faq">
@@ -196,7 +195,7 @@ strong,b{font-weight:600}
     <dt>Kde bar najdete?</dt><dd>Žitná 1764/11, Nové Město, Praha 1 — asi 5 minut pěšky od Václavského náměstí. Nejbližší metro: Karlovo náměstí (linka B), I. P. Pavlova (linka C) a Muzeum (linka A).</dd>
     <dt>Jaká je běžná otevírací doba?</dt><dd>Neděle–úterý 18:00–00:00, středa–čtvrtek 17:00–01:00, pátek–sobota 17:00–03:00. Od 17. do 31. prosince otevíráme každý den o hodinu dříve.</dd>
   </dl>
-  <div class="btns"><a class="btn btn-p" href="https://app.resmio.com/lost-and-found-bar-prague/widget?source=website" target="_blank" rel="noopener">Rezervovat stůl</a><a class="btn btn-g" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  <div class="btns"><a class="btn btn-p" href="https://wa.me/420724188537" target="_blank" rel="noopener">💬 Rezervace přes WhatsApp</a></div>
 </main>
 <footer><div class="wrap">
   Lost &amp; Found Bar Praha — koktejlový bar a vodní dýmka<br>
