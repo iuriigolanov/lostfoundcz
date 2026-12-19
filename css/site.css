@@ -1133,3 +1133,6 @@ footer,.site-footer{font-size:13.5px;line-height:1.7}
   .sticky-cta .sc-menu{flex:1.35}
   .sticky-cta .sc-wa{flex:1.1;font-size:13.5px}
 }
+.past-thumb{width:168px;height:59px;object-fit:cover;object-position:right center;border-radius:10px;border:1px solid rgba(255,255,255,.08);cursor:pointer;flex:0 0 auto;transition:transform .2s,box-shadow .2s}
+.past-thumb:hover{transform:scale(1.03);box-shadow:0 0 18px rgba(121,194,245,.35)}
+@media(max-width:560px){.past-thumb{width:112px;height:40px}}
