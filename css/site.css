@@ -1136,3 +1136,10 @@ footer,.site-footer{font-size:13.5px;line-height:1.7}
 .past-thumb{width:168px;height:59px;object-fit:cover;object-position:right center;border-radius:10px;border:1px solid rgba(255,255,255,.08);cursor:pointer;flex:0 0 auto;transition:transform .2s,box-shadow .2s}
 .past-thumb:hover{transform:scale(1.03);box-shadow:0 0 18px rgba(121,194,245,.35)}
 @media(max-width:560px){.past-thumb{width:112px;height:40px}}
+/* hero rating pill: read reviews + Review us CTA */
+.hq-rate-read{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.hq-rate-cta{margin-left:6px;padding:7px 14px;border-radius:999px;background:#FFC107;color:#000;font-weight:700;font-size:13px;white-space:nowrap;text-decoration:none;box-shadow:0 0 16px rgba(255,193,7,.35);transition:transform .15s,box-shadow .2s}
+.hq-rate-cta:hover{transform:scale(1.05);box-shadow:0 0 24px rgba(255,193,7,.55)}
+@media(max-width:480px){.hq-rate-cta{padding:6px 10px;font-size:12px;margin-left:2px}}
+@media(max-width:860px){.hq-rating .hq-rate-read{flex-direction:row!important;gap:8px}.hq-rating .grp-stars{text-align:left}}
+@media(max-width:860px){.hq-rating .grp-rating-row{justify-content:flex-start}}
