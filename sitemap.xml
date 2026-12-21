@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lostfoundcz.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/"/>
@@ -205,7 +205,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/hookah/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
@@ -216,19 +216,19 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cocktails/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://lostfoundcz.com/catering-calculator/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/hookah/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
@@ -239,7 +239,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/hookah/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
@@ -250,7 +250,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/hookah/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah/"/>
@@ -261,7 +261,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/private-events/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/private-events/"/>
@@ -272,7 +272,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/private-events/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/private-events/"/>
@@ -283,7 +283,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/new-years-eve/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/new-years-eve/"/>
@@ -294,7 +294,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/new-years-eve/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/new-years-eve/"/>
@@ -305,7 +305,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/group-dinner/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/group-dinner/"/>
@@ -316,7 +316,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/group-dinner/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/group-dinner/"/>
@@ -327,7 +327,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/private-events/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/private-events/"/>
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/private-events/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/private-events/"/>
@@ -349,7 +349,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/new-years-eve/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/new-years-eve/"/>
@@ -360,7 +360,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/new-years-eve/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/new-years-eve/"/>
@@ -371,7 +371,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/group-dinner/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/group-dinner/"/>
@@ -382,7 +382,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/group-dinner/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/group-dinner/"/>
@@ -393,7 +393,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
@@ -402,7 +402,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/guides/best-cocktail-bars-prague-1/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
@@ -411,7 +411,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/guides/new-years-eve-prague/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
@@ -420,7 +420,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/guides/new-years-eve-prague/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
@@ -429,7 +429,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/menu/signature-cocktails/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/signature-cocktails/"/>
@@ -437,7 +437,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/menu/spritz/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/spritz/"/>
@@ -445,7 +445,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/menu/non-alcoholic/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/menu/non-alcoholic/"/>
@@ -453,7 +453,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cocktail-bar-prague/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/cocktail-bar-prague/"/>
@@ -462,7 +462,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/koktejlovy-bar-praha/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/cocktail-bar-prague/"/>
@@ -471,7 +471,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/hookah-lounge-prague/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah-lounge-prague/"/>
@@ -480,7 +480,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/shisha-bar-praha/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/hookah-lounge-prague/"/>
@@ -489,7 +489,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/guides/shisha-hookah-prague/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/shisha-hookah-prague/"/>
@@ -498,7 +498,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/cs/guides/vodni-dymka-praha/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/shisha-hookah-prague/"/>
@@ -507,7 +507,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/guides/best-cocktail-bars-prague-1/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
@@ -518,7 +518,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/guides/best-cocktail-bars-prague-1/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/best-cocktail-bars-prague-1/"/>
@@ -529,7 +529,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/de/guides/new-years-eve-prague/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
@@ -540,7 +540,7 @@
   </url>
   <url>
     <loc>https://lostfoundcz.com/ua/guides/new-years-eve-prague/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lostfoundcz.com/guides/new-years-eve-prague/"/>
