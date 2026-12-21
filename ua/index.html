@@ -383,6 +383,7 @@
 </style>
 <script>(function(){try{var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Prague'}).format(new Date());if(p>'2026-12-20')document.documentElement.classList.add('eb-over')}catch(e){}})()</script>
 <style>.eb-old{text-decoration:line-through;opacity:.55;font-weight:400}.eb-new{color:#7CF2A0}.eb-tag{display:inline-block;background:#7CF2A0;color:#000;font-weight:700;border-radius:999px;padding:3px 10px;font-size:13px;letter-spacing:.02em}.eb-over .eb-new,.eb-over .eb-only{display:none!important}.eb-over .eb-old{text-decoration:none;opacity:1;font-weight:inherit}</style>
+<style>.xm-past{display:none!important}.xm-over .xm-past{display:flex!important}.xm-over .xm-past-b{display:block!important}.xm-over .xm-only{display:none!important}</style>
 </head>
 <body class="xmas">
 <div class="xmas-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -436,7 +437,7 @@
   </div>
   
   <div class="hero-info"><span>🕒 Нд–Вт 18:00–00:00 · Ср–Чт 17:00–01:00 · Пт–Сб 17:00–03:00</span></div>
-  <p class="hero-holiday">🎄 17–31 грудня: відкриваємося на годину раніше — Нд–Вт з 17:00, Ср–Сб з 16:00</p>
+  <p class="hero-holiday xm-only">🎄 17–31 грудня: відкриваємося на годину раніше — Нд–Вт з 17:00, Ср–Сб з 16:00</p>
 </section>
 
 
@@ -459,7 +460,7 @@
 .nyh-garland{position:absolute;left:0;right:0;top:0;height:14px;background:radial-gradient(circle,#FF5C8A 3px,transparent 4px) 0 4px/48px 14px,radial-gradient(circle,#FFE27A 3px,transparent 4px) 16px 4px/48px 14px,radial-gradient(circle,#96E0E3 3px,transparent 4px) 32px 4px/48px 14px;opacity:.85}
 @media(max-width:560px){.nyh-tree{width:38px;height:54px}}
 </style>
-<section id="nye" class="wrap"><a class="nyh" href="/ua/new-years-eve/"><span class="nyh-garland" aria-hidden="true"></span>
+<section id="nye" class="wrap xm-only"><a class="nyh" href="/ua/new-years-eve/"><span class="nyh-garland" aria-hidden="true"></span>
   <span class="nyh-k">31 грудня 2026 · вечірка 20:00 – 05:00+</span>
   <span class="eb-only" style="display:block;margin:8px 0 2px"><span class="eb-tag">🎁 −10% на пакети до 20.12</span></span>
   <span class="nyh-row"><svg class="nyh-tree" viewBox="0 0 150 210" aria-hidden="true"><g fill="none" stroke="#7CF2A0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M75 22 L118 92 H96 L132 152 H18 L54 92 H32 Z"/><path d="M66 152 V184 H84 V152"/></g><path d="M75 4 L79 15 L91 15 L81 22 L85 33 L75 26 L65 33 L69 22 L59 15 L71 15 Z" fill="#FFE27A"/><circle cx="62" cy="70" r="6" fill="#96E0E3"/><circle cx="92" cy="84" r="6" fill="#FF5C8A"/><circle cx="52" cy="122" r="6" fill="#FFE27A"/><circle cx="86" cy="116" r="6" fill="#79C2F5"/><circle cx="108" cy="138" r="6" fill="#96E0E3"/><circle cx="38" cy="142" r="6" fill="#FF5C8A"/></svg><span class="nyh-t">Новий рік у Празі</span><svg class="nyh-tree" viewBox="0 0 150 210" aria-hidden="true"><g fill="none" stroke="#7CF2A0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M75 22 L118 92 H96 L132 152 H18 L54 92 H32 Z"/><path d="M66 152 V184 H84 V152"/></g><path d="M75 4 L79 15 L91 15 L81 22 L85 33 L75 26 L65 33 L69 22 L59 15 L71 15 Z" fill="#FFE27A"/><circle cx="62" cy="70" r="6" fill="#96E0E3"/><circle cx="92" cy="84" r="6" fill="#FF5C8A"/><circle cx="52" cy="122" r="6" fill="#FFE27A"/><circle cx="86" cy="116" r="6" fill="#79C2F5"/><circle cx="108" cy="138" r="6" fill="#96E0E3"/><circle cx="38" cy="142" r="6" fill="#FF5C8A"/></svg></span>
@@ -1356,6 +1357,11 @@
     <details class="past-events" id="past-events">
     <summary>Минулі події</summary>
     <div class="past-list" id="pastList">
+      <div class="past-item xm-past">
+        <div class="past-date">31.12</div>
+        <div class="past-info"><div class="past-name past-link" data-poster="/img/nye-2026-og.jpg" role="button" tabindex="0">НОВИЙ РІК 2026</div><div class="past-desc">Вечірка 20:00 – 05:00 · дякуємо всім! До зустрічі на Новий рік 2027</div></div>
+        <img class="past-thumb" src="/img/nye-2026-og.jpg" data-poster="/img/nye-2026-og.jpg" role="button" tabindex="0" alt="" width="168" height="59" loading="lazy">
+      </div>
       <div class="past-item">
         <div class="past-date">18.12</div>
         <div class="past-info"><div class="past-name past-link" data-poster="/img/events/ufuq-1812.webp" role="button" tabindex="0">DJ UFUQADELIC</div><div class="past-desc">Make Prague rave · до останнього втомленого танцюриста</div></div>
