@@ -1,6 +1,295 @@
 {
  "categories": [
   {
+   "id": "cat-christmas",
+   "emoji": "🎄",
+   "name": {
+    "en": "Christmas Menu",
+    "cz": "Vánoční menu",
+    "de": "Weihnachtsmenü",
+    "uk": "Різдвяне меню"
+   },
+   "flat": null,
+   "items": [
+    {
+     "name": "Krampus Old Fashioned",
+     "price": "280",
+     "desc": {
+      "en": "Jack Daniel's Honey, Becherovka, bitters, orange",
+      "cz": "Jack Daniel's Honey, Becherovka, bitters, pomeranč",
+      "de": "Jack Daniel's Honey, Becherovka, Bitters, Orange",
+      "uk": "Jack Daniel's Honey, Becherovka, бітер, апельсин"
+     },
+     "scale": "S",
+     "group": {
+      "en": "🎄 Christmas cocktails",
+      "cz": "🎄 Vánoční koktejly",
+      "de": "🎄 Weihnachts-Cocktails",
+      "uk": "🎄 Різдвяні коктейлі"
+     },
+     "note": {
+      "en": "Tennessee meets Karlovy Vary. Naughty list approved 🎄",
+      "cz": "Tennessee potkává Karlovy Vary. Schváleno pro zlobivé 🎄",
+      "de": "Tennessee trifft Karlsbad. Für die Unartigen genehmigt 🎄",
+      "uk": "Теннессі зустрічає Карлові Вари. Для неслухняних схвалено 🎄"
+     }
+    },
+    {
+     "name": "Mulled Negroni",
+     "price": "275",
+     "desc": {
+      "en": "Bombay Sapphire, Campari, Martini Rosso, mulled wine",
+      "cz": "Bombay Sapphire, Campari, Martini Rosso, svařené víno",
+      "de": "Bombay Sapphire, Campari, Martini Rosso, Glühwein",
+      "uk": "Bombay Sapphire, Campari, Martini Rosso, глінтвейн"
+     },
+     "scale": "S",
+     "group": {
+      "en": "🎄 Christmas cocktails",
+      "cz": "🎄 Vánoční koktejly",
+      "de": "🎄 Weihnachts-Cocktails",
+      "uk": "🎄 Різдвяні коктейлі"
+     },
+     "note": {
+      "en": "The Negroni went to a Christmas market and came back different 🎄",
+      "cz": "Negroni si odskočilo na vánoční trhy a vrátilo se jiné 🎄",
+      "de": "Der Negroni war auf dem Weihnachtsmarkt und kam anders zurück 🎄",
+      "uk": "Негроні сходив на різдвяний ярмарок і повернувся іншим 🎄"
+     }
+    },
+    {
+     "name": "Lost Sleigh Espresso Martini",
+     "price": "295",
+     "desc": {
+      "en": "Kraken, Kahlúa, espresso, vanilla, cinnamon",
+      "cz": "Kraken, Kahlúa, espresso, vanilka, skořice",
+      "de": "Kraken, Kahlúa, Espresso, Vanille, Zimt",
+      "uk": "Kraken, Kahlúa, еспресо, ваніль, кориця"
+     },
+     "scale": "M",
+     "group": {
+      "en": "🎄 Christmas cocktails",
+      "cz": "🎄 Vánoční koktejly",
+      "de": "🎄 Weihnachts-Cocktails",
+      "uk": "🎄 Різдвяні коктейлі"
+     },
+     "note": {
+      "en": "Fuel for the night before Christmas 🛷",
+      "cz": "Palivo na Štědrou noc 🛷",
+      "de": "Treibstoff für die Nacht vor Weihnachten 🛷",
+      "uk": "Паливо на ніч перед Різдвом 🛷"
+     }
+    },
+    {
+     "name": "Hot Wine · red / white",
+     "price": "165",
+     "desc": {
+      "en": "Hot spiced red or white wine",
+      "cz": "Horké kořeněné červené nebo bílé víno",
+      "de": "Heißer gewürzter Rot- oder Weißwein",
+      "uk": "Гаряче пряне червоне або біле вино"
+     },
+     "scale": "L",
+     "group": {
+      "en": "🎄 Christmas cocktails",
+      "cz": "🎄 Vánoční koktejly",
+      "de": "🎄 Weihnachts-Cocktails",
+      "uk": "🎄 Різдвяні коктейлі"
+     },
+     "note": {
+      "en": "Our Christmas-market classic 🍷",
+      "cz": "Naše klasika z vánočních trhů 🍷",
+      "de": "Unser Weihnachtsmarkt-Klassiker 🍷",
+      "uk": "Наша класика з різдвяного ярмарку 🍷"
+     }
+    },
+    {
+     "name": "Cranberry Mule",
+     "price": "260",
+     "desc": {
+      "en": "Vodka, cranberry, lime, ginger beer",
+      "cz": "Vodka, brusinky, limetka, ginger beer",
+      "de": "Wodka, Cranberry, Limette, Ginger Beer",
+      "uk": "Горілка, журавлина, лайм, імбирне пиво"
+     },
+     "scale": "M",
+     "group": {
+      "en": "🎄 Christmas cocktails",
+      "cz": "🎄 Vánoční koktejly",
+      "de": "🎄 Weihnachts-Cocktails",
+      "uk": "🎄 Різдвяні коктейлі"
+     },
+     "note": {
+      "en": "Moscow Mule in a Christmas sweater 🎄",
+      "cz": "Moscow Mule ve vánočním svetru 🎄",
+      "de": "Moscow Mule im Weihnachtspullover 🎄",
+      "uk": "Moscow Mule у різдвяному светрі 🎄"
+     }
+    },
+    {
+     "name": "Warm Welcome · hot",
+     "price": "245",
+     "desc": {
+      "en": "Bacardi Spiced, hot apple, honey, lemon, spices",
+      "cz": "Bacardi Spiced, horké jablko, med, citron, koření",
+      "de": "Bacardi Spiced, heißer Apfel, Honig, Zitrone, Gewürze",
+      "uk": "Bacardi Spiced, гаряче яблуко, мед, лимон, спеції"
+     },
+     "scale": "L",
+     "group": {
+      "en": "🎄 Christmas cocktails",
+      "cz": "🎄 Vánoční koktejly",
+      "de": "🎄 Weihnachts-Cocktails",
+      "uk": "🎄 Різдвяні коктейлі"
+     },
+     "note": {
+      "en": "Hot, spiced, rum. Hugs on request 🤗",
+      "cz": "Horké, kořeněné, s rumem. Objetí na požádání 🤗",
+      "de": "Heiß, gewürzt, Rum. Umarmungen auf Anfrage 🤗",
+      "uk": "Гаряче, пряне, з ромом. Обійми за запитом 🤗"
+     }
+    },
+    {
+     "name": "Mistletoe Spritz",
+     "price": "235",
+     "desc": {
+      "en": "Aperol, cranberry, Prosecco, soda, orange",
+      "cz": "Aperol, brusinky, Prosecco, soda, pomeranč",
+      "de": "Aperol, Cranberry, Prosecco, Soda, Orange",
+      "uk": "Aperol, журавлина, Prosecco, содова, апельсин"
+     },
+     "scale": "L",
+     "group": {
+      "en": "🎄 Christmas cocktails",
+      "cz": "🎄 Vánoční koktejly",
+      "de": "🎄 Weihnachts-Cocktails",
+      "uk": "🎄 Різдвяні коктейлі"
+     },
+     "note": {
+      "en": "Kiss under it. Or just drink it 💋",
+      "cz": "Pod jmelím se líbá. Nebo se prostě pije 💋",
+      "de": "Darunter küsst man sich. Oder man trinkt ihn einfach 💋",
+      "uk": "Під омелою цілуються. Або просто п'ють 💋"
+     }
+    },
+    {
+     "name": "Christmas Lights",
+     "price": "165",
+     "desc": {
+      "en": "Grenadine, Božkov Mint, vodka — layered",
+      "cz": "Grenadina, Božkov Mint, vodka — vrstvené",
+      "de": "Grenadine, Božkov Mint, Wodka — geschichtet",
+      "uk": "Гренадин, Božkov Mint, горілка — шарами"
+     },
+     "scale": "M",
+     "group": {
+      "en": "🥃 Christmas shots",
+      "cz": "🥃 Vánoční panáky",
+      "de": "🥃 Weihnachts-Shots",
+      "uk": "🥃 Різдвяні шоти"
+     },
+     "note": {
+      "en": "Christmas lights in layers ✨",
+      "cz": "Vánoční světýlka ve vrstvách ✨",
+      "de": "Weihnachtslichter in Schichten ✨",
+      "uk": "Різдвяні вогники шарами ✨"
+     }
+    },
+    {
+     "name": "Burning Rudolph",
+     "price": "185",
+     "desc": {
+      "en": "Jägermeister Orange, Stroh 80 — flaming, cinnamon sparks",
+      "cz": "Jägermeister Orange, Stroh 80 — hořící, skořicové jiskry",
+      "de": "Jägermeister Orange, Stroh 80 — flambiert, Zimtfunken",
+      "uk": "Jägermeister Orange, Stroh 80 — палає, іскри кориці"
+     },
+     "scale": "S",
+     "group": {
+      "en": "🥃 Christmas shots",
+      "cz": "🥃 Vánoční panáky",
+      "de": "🥃 Weihnachts-Shots",
+      "uk": "🥃 Різдвяні шоти"
+     },
+     "note": {
+      "en": "It burns and sparkles 🔥",
+      "cz": "Hoří a jiskří 🔥",
+      "de": "Er brennt und funkelt 🔥",
+      "uk": "Горить і іскрить 🔥"
+     }
+    },
+    {
+     "name": "Czech Christmas",
+     "price": "165",
+     "desc": {
+      "en": "Becherovka, apple, cinnamon-sugar rim",
+      "cz": "Becherovka, jablko, skořicovo-cukrový okraj",
+      "de": "Becherovka, Apfel, Zimt-Zucker-Rand",
+      "uk": "Becherovka, яблуко, край із кориці й цукру"
+     },
+     "scale": "M",
+     "group": {
+      "en": "🥃 Christmas shots",
+      "cz": "🥃 Vánoční panáky",
+      "de": "🥃 Weihnachts-Shots",
+      "uk": "🥃 Різдвяні шоти"
+     },
+     "note": {
+      "en": "Christmas, Czech style 🇨🇿",
+      "cz": "Vánoce po česku 🇨🇿",
+      "de": "Weihnachten auf Tschechisch 🇨🇿",
+      "uk": "Різдво по-чеськи 🇨🇿"
+     }
+    },
+    {
+     "name": "Mulled Apple · hot 0.0%",
+     "price": "180",
+     "desc": {
+      "en": "Apple, cranberry, Christmas spices, orange",
+      "cz": "Jablko, brusinky, vánoční koření, pomeranč",
+      "de": "Apfel, Cranberry, Weihnachtsgewürze, Orange",
+      "uk": "Яблуко, журавлина, різдвяні спеції, апельсин"
+     },
+     "scale": "0",
+     "group": {
+      "en": "🍹 0.0% Christmas",
+      "cz": "🍹 Vánoční 0,0 %",
+      "de": "🍹 Weihnachten 0,0 %",
+      "uk": "🍹 Різдво 0,0 %"
+     },
+     "note": {
+      "en": "All the Christmas warmth, no alcohol 🍎",
+      "cz": "Všechno vánoční teplo, žádný alkohol 🍎",
+      "de": "Alle Weihnachtswärme, kein Alkohol 🍎",
+      "uk": "Усе різдвяне тепло, без алкоголю 🍎"
+     }
+    },
+    {
+     "name": "Cranberry Ginger Fizz 0.0%",
+     "price": "175",
+     "desc": {
+      "en": "Cranberry, lime, cherry, ginger beer",
+      "cz": "Brusinky, limetka, třešeň, ginger beer",
+      "de": "Cranberry, Limette, Kirsche, Ginger Beer",
+      "uk": "Журавлина, лайм, вишня, імбирне пиво"
+     },
+     "scale": "0",
+     "group": {
+      "en": "🍹 0.0% Christmas",
+      "cz": "🍹 Vánoční 0,0 %",
+      "de": "🍹 Weihnachten 0,0 %",
+      "uk": "🍹 Різдво 0,0 %"
+     },
+     "note": {
+      "en": "Festive fizz, zero proof ✨",
+      "cz": "Sváteční perlení bez alkoholu ✨",
+      "de": "Festliches Prickeln, null Promille ✨",
+      "uk": "Святкове ігристе, нуль градусів ✨"
+     }
+    }
+   ]
+  },
+  {
    "id": "cat-signature",
    "emoji": "🍸",
    "name": {

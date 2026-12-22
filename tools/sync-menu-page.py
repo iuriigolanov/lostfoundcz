@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # featured signature cocktails named in the FAQ (edit order here)
 FEATURED = ['Ferrari', 'Lamborghini', 'Skittles', 'Killer', 'Wolf Blood', 'Crimson Kiss', 'Panagel Tonic']
 
-ANCHORS = {'cat-halloween': 'halloween-specials', 'cat-signature': 'signature-cocktails', 'cat-classic': 'classic-cocktails',
+ANCHORS = {'cat-christmas': 'christmas-menu', 'cat-halloween': 'halloween-specials', 'cat-signature': 'signature-cocktails', 'cat-classic': 'classic-cocktails',
            'cat-wine': 'wine-cocktails-spritz', 'cat-shots': 'special-shots', 'cat-hookah': 'hookah',
            'cat-spirits': 'spirits', 'cat-beer': 'beer',
            'cat-nonalco': 'non-alcoholic', 'cat-food': 'food'}
@@ -32,6 +32,7 @@ LANGS = {
  'en': dict(
   src='index.html', dst='menu/index.html', home='/', url='https://lostfoundcz.com/menu/', inlang='en',
   intro={
+   'cat-christmas': 'Limited-time Christmas menu — cocktails, shots and 0.0% drinks until 31 December. Lost your Christmas spirit? We found it.',
    'cat-halloween': 'Limited-time Halloween cocktails &amp; shots — available all November.',
    'cat-signature': "Exclusive creations by our bartenders — you won't find these anywhere else in Prague.",
    'cat-classic': 'All the classics: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned and more.',
@@ -57,6 +58,7 @@ LANGS = {
  'cz': dict(
   src='cs/index.html', dst='cs/menu/index.html', home='/cs/', url='https://lostfoundcz.com/cs/menu/', inlang='cs',
   intro={
+   'cat-christmas': 'Vánoční menu na omezenou dobu — koktejly, panáky i nealko do 31. prosince. Ztratili jste vánoční náladu? Našli jsme ji.',
    'cat-halloween': 'Halloweenské koktejly a panáky na omezenou dobu — celý listopad.',
    'cat-signature': 'Autorské výtvory našich barmanů — jinde v Praze je neochutnáte.',
    'cat-classic': 'Všechny klasiky: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned a další.',
@@ -82,6 +84,7 @@ LANGS = {
  'de': dict(
   src='de/index.html', dst='de/menu/index.html', home='/de/', url='https://lostfoundcz.com/de/menu/', inlang='de',
   intro={
+   'cat-christmas': 'Weihnachtsmenü für kurze Zeit — Cocktails, Shots und 0,0 % bis 31. Dezember.',
    'cat-halloween': 'Halloween-Cocktails &amp; Shots für kurze Zeit — den ganzen November.',
    'cat-signature': 'Eigene Kreationen unserer Barkeeper — die gibt es nirgendwo sonst in Prag.',
    'cat-classic': 'Alle Klassiker: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned und mehr.',
@@ -107,6 +110,7 @@ LANGS = {
  'uk': dict(
   src='ua/index.html', dst='ua/menu/index.html', home='/ua/', url='https://lostfoundcz.com/ua/menu/', inlang='uk',
   intro={
+   'cat-christmas': 'Різдвяне меню на обмежений час — коктейлі, шоти та 0,0 % до 31 грудня.',
    'cat-halloween': 'Хелловінські коктейлі та шоти на обмежений час — увесь листопад.',
    'cat-signature': 'Авторські творіння наших барменів — більше ніде в Празі.',
    'cat-classic': 'Уся класика: Espresso Martini, Negroni, Mojito, Mai Tai, Margarita, Old Fashioned та інші.',
@@ -172,7 +176,7 @@ def parse(src):
             items.append(dict(name=name, allerg=al.group(2) if al else None, tip=al.group(1) if al else None,
                               scale=sc.group(1) if sc else '', price=(pr.group(1) if pr else flat),
                               desc=desc, note=note.group(1) if note else None, group=grp, gi=max(gi, 0)))
-        cats.append(dict(id=cid, title=title, seasonal='hw-only' in extra, items=items))
+        cats.append(dict(id=cid, title=title, seasonal=('hw-only' in extra or 'xm-only' in extra), items=items))
     legend = re.search(r'(<div class="lf-legend">.*?</div>)', s, re.S).group(1)
     return cats, legend
 
@@ -211,9 +215,15 @@ def sync(L):
     dst = os.path.join(ROOT, L['dst'])
     p = open(dst, encoding='utf-8').read()
 
+    if 'xm-over' not in p:
+        xm = ("<script>(function(){try{var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Prague'}).format(new Date());"
+              "if(p>='2027-01-01')document.documentElement.classList.add('xm-over')}catch(e){}})()</script>"
+              "<style>.xm-over .xm-only{display:none!important}</style>")
+        p = p.replace('</head>', xm + '</head>', 1)
     # top block: facts line + buttons + sticky category bar
-    links = ''.join((f'<a class="hw-only" href="#{ANCHORS[c["id"]]}">' if c['seasonal'] else f'<a href="#{ANCHORS[c["id"]]}">') + c['title'] + '</a>' for c in cats)
-    top = (f'  <p class="facts-line">{L["facts"](v)}</p>\n'
+    links = ''.join((f'<a class="xm-only" href="#{ANCHORS[c["id"]]}">' if c['seasonal'] else f'<a href="#{ANCHORS[c["id"]]}">') + c['title'] + '</a>' for c in cats)
+    _cta = re.search(r'  <div class="btns top-cta">.*?</div>\n', p)
+    top = (f'  <p class="facts-line">{L["facts"](v)}</p>\n' + (_cta.group(0) if _cta else '') +
            f'  <div class="btns menu-links"><a class="btn btn-p" href="{L["home"]}#finder">{L["finder"]}</a>'
            f'<a class="btn btn-g" href="{L["home"]}#menu-photos">{L["photos"]}</a></div>\n'
            f'  <nav class="cat-nav" aria-label="{L["nav_label"]}">{links}</nav>')
@@ -241,7 +251,7 @@ def sync(L):
             lis.append(f'    <li><b>{i["name"]}{al}{i["scale"]}{pr}</b>{dsc}{note}</li>')
         sec = (f'  <h2 id="{ANCHORS[c["id"]]}">{c["title"]}</h2>\n  <p>{L["intro"][c["id"]]}</p>\n'
                f'  <ul class="items">\n' + '\n'.join(lis) + '\n  </ul>')
-        out.append(f'  <div class="hw-only">\n{sec}\n  </div>' if c['seasonal'] else sec)
+        out.append(f'  <div class="xm-only">\n{sec}\n  </div>' if c['seasonal'] else sec)
 
     def body_fb(p):
         f = p.index('<!-- menu:top:end -->')
