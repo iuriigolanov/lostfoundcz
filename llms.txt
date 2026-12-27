@@ -55,9 +55,9 @@ Lost & Found is LGBTQ+ friendly and an official partner of Prague Pride and ESN 
 - [Průvodce: vodní dýmka v Praze](https://lostfoundcz.com/cs/guides/vodni-dymka-praha/)
 - [Guide (DE): beste Cocktailbars in Prag 1](https://lostfoundcz.com/de/guides/best-cocktail-bars-prague-1/) · [Silvester in Prag](https://lostfoundcz.com/de/guides/new-years-eve-prague/)
 - [Гід (UA): найкращі коктейльні бари в Празі 1](https://lostfoundcz.com/ua/guides/best-cocktail-bars-prague-1/) · [Новий рік у Празі](https://lostfoundcz.com/ua/guides/new-years-eve-prague/)
-- [Signature cocktails menu](https://lostfoundcz.com/menu/signature-cocktails/): 20 house signatures with prices, 200–395 Kč
-- [Spritz menu](https://lostfoundcz.com/menu/spritz/): spritz & wine cocktails with prices, from 160 Kč
-- [Non-alcoholic menu](https://lostfoundcz.com/menu/non-alcoholic/): 0.0% cocktails, lemonades, coffee & tea with prices
+- [Signature cocktails menu](https://lostfoundcz.com/menu/#signature-cocktails): 20 house signatures with prices, 200–395 Kč
+- [Spritz menu](https://lostfoundcz.com/menu/#wine-cocktails-spritz): spritz & wine cocktails with prices, from 160 Kč
+- [Non-alcoholic menu](https://lostfoundcz.com/menu/#non-alcoholic): 0.0% cocktails, lemonades, coffee & tea with prices
 
 - Christmas Weekend 24–26 Dec 2026: DJ SHØGUN from 21:00, bar open from 16:00 all 3 days — https://lostfoundcz.com/#whats-on
 
