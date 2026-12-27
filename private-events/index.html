@@ -121,6 +121,72 @@ strong,b{font-weight:600}
   <h2>Pricing built around your night</h2>
   <p>There is no fixed package, because no two events are the same. Cost depends on the day, group size, which spaces you need and whether you want food. Use the <a href="/catering-calculator/">event &amp; catering calculator</a> for an instant estimate, check the <a href="/menu/">menu and prices</a>, or message us with your date and group size and we will come back with a clear quote — no obligation.</p>
   <div class="posters" style="margin:26px 0"><img src="/img/bar-sign.webp" alt="Bar counter with neon Lost &amp; Found sign" loading="lazy" decoding="async"><img src="/img/bar-2.webp" alt="Main floor and bar of Lost &amp; Found" loading="lazy" decoding="async"><img src="/img/cellar-hw.webp" alt="Vaulted basement lounge with neon lights" loading="lazy" decoding="async"></div>
+
+  <!-- lf-enquiry:start -->
+  <style>
+.lf-enquiry{margin:34px 0;padding:26px;border:1px solid var(--line,rgba(200,85,181,.25));border-radius:18px;background:rgba(255,255,255,.02)}
+.lf-enquiry p{color:var(--muted,#9aa0b5)}
+.lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.lf-grid label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.lf-grid .full{grid-column:1/-1}
+.lf-grid input,.lf-grid select,.lf-grid textarea{background:#0b0714;color:inherit;border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:11px 12px;font:inherit;font-weight:400;width:100%}
+.lf-grid input:focus,.lf-grid select:focus,.lf-grid textarea:focus{outline:2px solid var(--cyan,#00C8E0);outline-offset:1px}
+.lf-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.lf-actions button{cursor:pointer;border:0;font:inherit}
+.lf-err{color:#ff8fa3;min-height:1.4em;margin-top:10px}
+.lf-note{font-size:12.5px;margin-top:8px}
+@media(max-width:640px){.lf-grid{grid-template-columns:1fr}.lf-enquiry{padding:20px 16px}}
+</style>
+  <section class="lf-enquiry" id="enquiry">
+    <h2>Private event enquiry</h2>
+    <p>Tell us the essentials — we reply with availability and a clear quote. The form opens WhatsApp (or your email app) with everything pre-filled; nothing is stored on this website.</p>
+    <form class="lf-grid" id="lf-enquiry-form" novalidate>
+      <label>Event date *<input type="date" name="date" required></label>
+      <label>Group size (guests) *<input type="number" name="size" min="1" max="200" inputmode="numeric" required></label>
+      <label>Space<select name="space"><option>Whole bar (up to ~80)</option><option>Basement lounge (50+)</option><option>Main floor (~25)</option><option>Table / bar counter</option><option>Not sure yet</option></select></label>
+      <label>Food<select name="food"><option>No food</option><option>Snacks / canapés</option><option>Seated group dinner</option><option>Catering all evening</option><option>Not sure yet</option></select></label>
+      <label>Budget (total)<select name="budget"><option>Under 10,000 Kč</option><option>10,000–25,000 Kč</option><option>25,000–50,000 Kč</option><option>50,000+ Kč</option><option>Not sure yet</option></select></label>
+      <label>Your name *<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email"></label>
+      <label>Phone / WhatsApp<input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="full">Allergies / dietary needs<input type="text" name="allergies"></label>
+      <label class="full">Message (occasion, timing, DJ, anything else)<textarea name="message" rows="4"></textarea></label>
+      <div class="lf-actions full">
+        <button type="submit" class="btn btn-p" data-method="whatsapp">💬 Send via WhatsApp</button>
+        <button type="submit" class="btn btn-g" data-method="email">✉️ Send by email</button>
+      </div>
+      <p class="lf-err full" id="lf-enquiry-err" role="alert" aria-live="polite"></p>
+      <p class="lf-note full">By sending you share these details with us via WhatsApp/email. See <a href="/privacy.html">Privacy Policy</a>.</p>
+    </form>
+  </section>
+  <script>
+  (function(){
+    var D={"intro": "Hi Lost & Found! Private event enquiry:", "labels": ["Date", "Guests", "Space", "Food", "Budget", "Name", "Email", "Phone", "Allergies", "Message", "Source"], "subject": "Private event enquiry — Lost & Found Bar Prague", "req": "Please fill the date, group size and your name, plus email or phone.", "lang": "en"},f=document.getElementById('lf-enquiry-form');if(!f)return;
+    var dateEl=f.elements.date;dateEl.min=new Date().toISOString().slice(0,10);
+    var method='whatsapp';
+    f.addEventListener('click',function(e){var b=e.target.closest('button[data-method]');if(b)method=b.dataset.method;});
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var v=function(n){return (f.elements[n].value||'').trim();};
+      var err=document.getElementById('lf-enquiry-err');
+      if(!v('date')||!v('size')||!v('name')||(!v('email')&&!v('phone'))||(v('email')&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email')))){err.textContent=D.req;return;}
+      err.textContent='';
+      var q=new URLSearchParams(location.search),utm=[];
+      ['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(q.get(k))utm.push(k+'='+q.get(k));});
+      var vals=[v('date'),v('size'),v('space'),v('food'),v('budget'),v('name'),v('email'),v('phone'),v('allergies'),v('message'),
+        location.pathname+(utm.length?'?'+utm.join('&'):'')];
+      var lines=[D.intro];
+      vals.forEach(function(x,i){if(x)lines.push(D.labels[i]+': '+x);});
+      var text=lines.join('\n');
+      try{var p={method:method,space:v('space'),group_size:v('size')};
+        if(window.lfTrack)lfTrack('private_event_enquiry',p);
+        else if(window.gtag)gtag('event','private_event_enquiry',p);}catch(_e){}
+      if(method==='email')location.href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent(D.subject)+'&body='+encodeURIComponent(text);
+      else window.open('https://wa.me/420724188537?text='+encodeURIComponent(text),'_blank','noopener');
+    });
+  })();
+  </script>
+  <!-- lf-enquiry:end -->
   <h2>FAQ</h2>
   <dl class="faq">
     <dt>How many guests can Lost &amp; Found host for a private event?</dt><dd>Up to about 80 guests across three spaces: the bar counter (7 seats), the main floor (around 25) and the basement lounge (50+). You can book one space or the whole bar.</dd>

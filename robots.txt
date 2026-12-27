@@ -41,6 +41,7 @@ User-agent: BingPreview
 User-agent: Meta-ExternalAgent
 User-agent: Meta-ExternalFetcher
 User-agent: FacebookBot
+User-agent: meta-webindexer
 User-agent: Amazonbot
 User-agent: MistralAI-User
 User-agent: DuckAssistBot

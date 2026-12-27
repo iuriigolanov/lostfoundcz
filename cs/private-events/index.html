@@ -122,6 +122,72 @@ strong,b{font-weight:600}
   <p>Žádný fixní balíček, protože žádné dvě akce nejsou stejné. Cena závisí na dni, počtu hostů, prostorech a tom, jestli chcete i jídlo. Vyzkoušejte <a href="/cs/catering-calculator/">kalkulačku akce a cateringu</a> pro okamžitý odhad, podívejte se na <a href="/cs/menu/">menu a ceny</a>, nebo nám napište termín a počet hostů a vrátíme se s jasnou cenovou nabídkou — nezávazně.</p>
   <div class="posters" style="margin:26px 0"><img src="/img/bar-sign.webp" alt="Barový pult s neonovým nápisem Lost &amp; Found" loading="lazy" decoding="async"><img src="/img/bar-2.webp" alt="Hlavní sál a bar Lost &amp; Found" loading="lazy" decoding="async"><img src="/img/cellar-hw.webp" alt="Klenutý sklepní lounge s neony" loading="lazy" decoding="async"></div>
   <h2>Časté dotazy</h2>
+
+  <!-- lf-enquiry:start -->
+  <style>
+.lf-enquiry{margin:34px 0;padding:26px;border:1px solid var(--line,rgba(200,85,181,.25));border-radius:18px;background:rgba(255,255,255,.02)}
+.lf-enquiry p{color:var(--muted,#9aa0b5)}
+.lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.lf-grid label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.lf-grid .full{grid-column:1/-1}
+.lf-grid input,.lf-grid select,.lf-grid textarea{background:#0b0714;color:inherit;border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:11px 12px;font:inherit;font-weight:400;width:100%}
+.lf-grid input:focus,.lf-grid select:focus,.lf-grid textarea:focus{outline:2px solid var(--cyan,#00C8E0);outline-offset:1px}
+.lf-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.lf-actions button{cursor:pointer;border:0;font:inherit}
+.lf-err{color:#ff8fa3;min-height:1.4em;margin-top:10px}
+.lf-note{font-size:12.5px;margin-top:8px}
+@media(max-width:640px){.lf-grid{grid-template-columns:1fr}.lf-enquiry{padding:20px 16px}}
+</style>
+  <section class="lf-enquiry" id="enquiry">
+    <h2>Poptávka soukromé akce</h2>
+    <p>Napište nám to podstatné — odpovíme s dostupností a jasnou nabídkou. Formulář otevře WhatsApp (nebo váš e-mail) s předvyplněným textem; na webu se nic neukládá.</p>
+    <form class="lf-grid" id="lf-enquiry-form" novalidate>
+      <label>Datum akce *<input type="date" name="date" required></label>
+      <label>Počet hostů *<input type="number" name="size" min="1" max="200" inputmode="numeric" required></label>
+      <label>Prostor<select name="space"><option>Celý bar (až ~80)</option><option>Suterénní lounge (50+)</option><option>Hlavní patro (~25)</option><option>Stůl / barový pult</option><option>Zatím nevím</option></select></label>
+      <label>Jídlo<select name="food"><option>Bez jídla</option><option>Snacky / jednohubky</option><option>Večeře pro skupinu</option><option>Catering po celý večer</option><option>Zatím nevím</option></select></label>
+      <label>Rozpočet (celkem)<select name="budget"><option>Do 10 000 Kč</option><option>10 000–25 000 Kč</option><option>25 000–50 000 Kč</option><option>50 000+ Kč</option><option>Zatím nevím</option></select></label>
+      <label>Vaše jméno *<input type="text" name="name" autocomplete="name" required></label>
+      <label>E-mail<input type="email" name="email" autocomplete="email"></label>
+      <label>Telefon / WhatsApp<input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="full">Alergie / stravovací potřeby<input type="text" name="allergies"></label>
+      <label class="full">Zpráva (příležitost, čas, DJ, cokoli dalšího)<textarea name="message" rows="4"></textarea></label>
+      <div class="lf-actions full">
+        <button type="submit" class="btn btn-p" data-method="whatsapp">💬 Odeslat přes WhatsApp</button>
+        <button type="submit" class="btn btn-g" data-method="email">✉️ Odeslat e-mailem</button>
+      </div>
+      <p class="lf-err full" id="lf-enquiry-err" role="alert" aria-live="polite"></p>
+      <p class="lf-note full">Odesláním nám tyto údaje předáte přes WhatsApp/e-mail. Viz <a href="/privacy.html">Privacy Policy</a>.</p>
+    </form>
+  </section>
+  <script>
+  (function(){
+    var D={"intro": "Dobrý den, Lost & Found! Poptávka soukromé akce:", "labels": ["Datum", "Hosté", "Prostor", "Jídlo", "Rozpočet", "Jméno", "E-mail", "Telefon", "Alergie", "Zpráva", "Zdroj"], "subject": "Poptávka soukromé akce — Lost & Found Bar Prague", "req": "Vyplňte prosím datum, počet hostů a jméno a k tomu e-mail nebo telefon.", "lang": "cs"},f=document.getElementById('lf-enquiry-form');if(!f)return;
+    var dateEl=f.elements.date;dateEl.min=new Date().toISOString().slice(0,10);
+    var method='whatsapp';
+    f.addEventListener('click',function(e){var b=e.target.closest('button[data-method]');if(b)method=b.dataset.method;});
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var v=function(n){return (f.elements[n].value||'').trim();};
+      var err=document.getElementById('lf-enquiry-err');
+      if(!v('date')||!v('size')||!v('name')||(!v('email')&&!v('phone'))||(v('email')&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email')))){err.textContent=D.req;return;}
+      err.textContent='';
+      var q=new URLSearchParams(location.search),utm=[];
+      ['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(q.get(k))utm.push(k+'='+q.get(k));});
+      var vals=[v('date'),v('size'),v('space'),v('food'),v('budget'),v('name'),v('email'),v('phone'),v('allergies'),v('message'),
+        location.pathname+(utm.length?'?'+utm.join('&'):'')];
+      var lines=[D.intro];
+      vals.forEach(function(x,i){if(x)lines.push(D.labels[i]+': '+x);});
+      var text=lines.join('\n');
+      try{var p={method:method,space:v('space'),group_size:v('size')};
+        if(window.lfTrack)lfTrack('private_event_enquiry',p);
+        else if(window.gtag)gtag('event','private_event_enquiry',p);}catch(_e){}
+      if(method==='email')location.href='mailto:info@lostfoundcz.com?subject='+encodeURIComponent(D.subject)+'&body='+encodeURIComponent(text);
+      else window.open('https://wa.me/420724188537?text='+encodeURIComponent(text),'_blank','noopener');
+    });
+  })();
+  </script>
+  <!-- lf-enquiry:end -->
   <dl class="faq">
     <dt>Kolik hostů se vejde na soukromou akci v Lost &amp; Found?</dt><dd>Až zhruba 80 hostů ve třech prostorech: barový pult (7 míst), hlavní sál (kolem 25) a sklepní lounge (50+). Rezervovat lze jeden prostor, nebo celý bar.</dd>
     <dt>Kde podnik najdete?</dt><dd>Žitná 1764/11, Nové Město, Praha 1 — asi 5 minut pěšky od Václavského náměstí. Nejbližší metro: Karlovo náměstí (linka B, 3 minuty), I. P. Pavlova (linka C) a Muzeum (linka A).</dd>
