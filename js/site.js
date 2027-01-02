@@ -44,13 +44,10 @@ document.addEventListener('click', function(e){
 (function(){var b=document.getElementById("peMore"),o=document.getElementById("peOlder");if(!b||!o)return;b.addEventListener("click",function(){o.classList.add("pe-open");b.style.display="none";});})();
 (function(){function t(n,p){try{if(typeof gtag==='function')gtag('event',n,p||{});}catch(e){}}document.querySelectorAll('a[href="#finder"]').forEach(function(a){a.addEventListener('click',function(){t('finder_open',{cta_location:(a.className||'link').trim()});});});document.querySelectorAll('[data-poster]').forEach(function(el){el.addEventListener('click',function(){t('poster_open',{poster:el.getAttribute('data-poster')});});});})();
 (function(){try{var p=location.pathname;var onCS=/^\/cs(\/|$)/.test(p),onDE=/^\/de(\/|$)/.test(p),onUA=/^\/ua(\/|$)/.test(p);var L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'']).map(function(s){return(s||'').toLowerCase();});var wDE=L.some(function(l){return l.indexOf('de')===0;}),wCS=L.some(function(l){return l.indexOf('cs')===0||l.indexOf('cz')===0;}),wUK=L.some(function(l){return l.indexOf('uk')===0;});var t=null;if(wUK&&!onUA)t={h:'/ua/',x:'Переглянути цю сторінку українською →',k:'uk'};else if(wDE&&!onDE)t={h:'/de/',x:'Diese Seite auf Deutsch anzeigen →',k:'de'};else if(wCS&&!onCS)t={h:'/cs/',x:'Zobrazit tuto stránku česky →',k:'cs'};if(!t)return;try{if(localStorage.getItem('lf-lh-'+t.k)==='1')return;}catch(e){}var LF_FLAG={cs:'<svg viewBox=\"0 0 60 40\" width=\"18\" height=\"12\" style=\"vertical-align:-2px;margin-right:7px;border-radius:2px\" aria-hidden=\"true\"><path fill=\"#fff\" d=\"M0 0h60v20H0z\"/><path fill=\"#D7141A\" d=\"M0 20h60v20H0z\"/><path fill=\"#11457E\" d=\"M0 0l30 20L0 40z\"/></svg>',de:'<svg viewBox=\"0 0 5 3\" width=\"18\" height=\"12\" style=\"vertical-align:-2px;margin-right:7px;border-radius:2px\" aria-hidden=\"true\"><rect width=\"5\" height=\"3\" fill=\"#000\"/><rect width=\"5\" height=\"2\" y=\"1\" fill=\"#D00\"/><rect width=\"5\" height=\"1\" y=\"2\" fill=\"#FFCE00\"/></svg>',uk:'<svg viewBox=\"0 0 60 40\" width=\"18\" height=\"12\" style=\"vertical-align:-2px;margin-right:7px;border-radius:2px\" aria-hidden=\"true\"><rect width=\"60\" height=\"20\" fill=\"#0057B7\"/><rect y=\"20\" width=\"60\" height=\"20\" fill=\"#FFD700\"/></svg>'};var b=document.createElement('div');b.id='lf-lang-bar';var a=document.createElement('a');a.href=t.h;a.innerHTML=(LF_FLAG[t.k]||'')+t.x;var c=document.createElement('button');c.className='lf-x';c.setAttribute('aria-label','Close');c.textContent='×';c.onclick=function(){b.parentNode&&b.parentNode.removeChild(b);try{localStorage.setItem('lf-lh-'+t.k,'1');}catch(e){}};b.appendChild(a);b.appendChild(c);document.body.insertBefore(b,document.body.firstChild);}catch(e){}})();
-/* open-now status (v1.30). Usual hours: Su-Tu 18-00, We-Th 17-01, Fr-Sa 17-03 (Europe/Prague).
-   Special Dec 2026: 23rd 16-01, 24-26th 16-03, 27-29th 17-00, 30th 16-01, 31st 16-05. */
+/* open-now status. Usual hours: Su-Tu 18-00, We-Th 17-01, Fr-Sa 17-03 (Europe/Prague). */
 (function(){try{
 var el=document.getElementById('scStatus');if(!el)return;
 var HB={0:[18,24],1:[18,24],2:[18,24],3:[17,25],4:[17,25],5:[17,27],6:[17,27]};
-var SP={'2026-12-23':[16,25],'2026-12-24':[16,27],'2026-12-25':[16,27],'2026-12-26':[16,27],
-'2026-12-27':[17,24],'2026-12-28':[17,24],'2026-12-29':[17,24],'2026-12-30':[16,25],'2026-12-31':[16,29]};
 var L=(document.documentElement.lang||'en').slice(0,2);
 var T={en:{o:'Open now · till ',s:'Closing soon · till ',c:'Closed · opens ',t:'today ',m:'tomorrow '},
 cs:{o:'Otevřeno · do ',s:'Brzy zavíráme · do ',c:'Zavřeno · otevíráme ',t:'dnes v ',m:'zítra v '},
@@ -61,7 +58,7 @@ function hh(h){h=h%24;return(h<10?'0':'')+h+':00';}
 function shift(y,m,d,off){ /* shift [open,close] for Prague date (y,m,d)+off days; close>24 = after midnight */
  var u=new Date(Date.UTC(y,m-1,d+off));
  var iso=u.toISOString().slice(0,10);
- return SP[iso]||HB[u.getUTCDay()];
+ return HB[u.getUTCDay()];
 }
 function upd(){
  var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
@@ -192,9 +189,3 @@ upd();setInterval(upd,60000);
   setActive(0);
 })();
 
-/* holiday hours block: visible only 12-31 Dec 2026 (Europe/Prague) */
-(function(){try{
-var el=document.querySelector('.holiday-hours');if(!el)return;
-var q=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-if(q>='2026-12-12'&&q<='2026-12-31')el.classList.add('on');
-}catch(e){}})();
